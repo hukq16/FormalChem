@@ -181,8 +181,11 @@ domain_file_schema:
       description: Must equal the `name` of the layer whose `id` matches `layer`.
     - key: entries
       type: list
-      min_items: 1
-      description: List of module records, each conforming to `entry_schema`.
+      min_items: 0
+      description: >
+        List of remaining unformalized module records, each conforming to
+        `entry_schema`. May be empty (`[]`) once all catalog targets for a
+        domain have been formalized or closed.
   uniqueness: >
     Entry `id` values are unique across the whole catalog, not merely within a
     domain file.
