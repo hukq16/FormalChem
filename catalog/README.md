@@ -1,9 +1,14 @@
 # FormalChem Foundation Catalog
 
-This directory is the roadmap of classic chemistry theorem modules that have
-**not yet been formalized in Lean 4**. It is the work board: every entry is a
-self-contained scientific result that someone can claim, prove, and check into
-the repository. Nothing in this directory is claimed to be proved.
+This directory holds the roadmap of classic chemistry theorem modules that have
+**not yet been formalized in Lean 4**. Each entry is a self-contained scientific
+result that someone can claim, prove, and check into the repository. Nothing in
+this directory is claimed to be proved.
+
+**Version 1 of the catalog is closed.** The 455 in-scope modules have all
+graduated into `ChemPaperLib/`, and the three that did not are marked out of
+scope, so every domain file now carries no active entry. The directory and its
+format remain in place for the targets that come after Version 1.
 
 The machine-readable format is specified in [`schema.yaml`](schema.yaml).
 
@@ -37,9 +42,11 @@ module therefore appears in `PROOFS.md` only.
 
 Version 1 of the catalog launched with **458 modules** (**1,374 key theorem
 targets**) across **20 domains** -- the 19 chemistry domains plus the
-`Composition` interface domain. Two hundred forty-five core chemistry modules have since
-graduated into `ChemPaperLib/`, leaving **213 unclaimed modules** and **639 key
-theorem targets** below.
+`Composition` interface domain. **455** of those modules have since graduated
+into `ChemPaperLib/`. The remaining three, all in `NuclearAndRadiochemistry`,
+concern nuclear reactor criticality and isotope-cascade enrichment and are
+**marked out of scope** for an open chemistry foundation catalog. The catalog
+therefore carries **0 active module targets** and **0 key theorem targets**.
 
 Domains are presented in four logical layers. The layer split is a
 presentation device: it groups domains for readers and for the community
@@ -60,34 +67,34 @@ below).
 
 Every number below is computed directly from `catalog/domains/*.yaml`. Each
 module carries exactly three `key_theorems` targets, so the last column is
-three times the module count. This is the catalog's own enumeration, not a
+three times the module count. After the Version 1 closure every row is zero. This is the catalog's own enumeration, not a
 declaration count: a finished module also registers supporting lemmas and
 helper constructions, and the projected total of kernel-verified declarations
 is the separate, larger estimate given under "Long-term coverage targets".
 
 | Domain | Layer | Catalog Modules | Starter | Intermediate | Hard | Key Theorem Targets (`key_theorems`) |
 |---|---|---|---|---|---|---|
-| AnalyticalChemistry | 3 | 1 | 0 | 0 | 1 | 3 |
-| Biochemistry | 3 | 1 | 0 | 1 | 0 | 3 |
-| ChemicalEngineering | 4 | 9 | 0 | 5 | 4 | 27 |
-| Composition | 1 | 14 | 1 | 7 | 6 | 42 |
+| AnalyticalChemistry | 3 | 0 | 0 | 0 | 0 | 0 |
+| Biochemistry | 3 | 0 | 0 | 0 | 0 | 0 |
+| ChemicalEngineering | 4 | 0 | 0 | 0 | 0 | 0 |
+| Composition | 1 | 0 | 0 | 0 | 0 | 0 |
 | ComputationalChemistry | 3 | 0 | 0 | 0 | 0 | 0 |
-| Dynamics | 1 | 15 | 0 | 7 | 8 | 45 |
-| Electrochemistry | 4 | 11 | 0 | 5 | 6 | 33 |
-| EnvironmentalAndGeochemistry | 4 | 12 | 0 | 6 | 6 | 36 |
-| Foundations | 1 | 5 | 0 | 3 | 2 | 15 |
-| Kinetics | 2 | 19 | 4 | 8 | 7 | 57 |
-| MaterialsAndSolidState | 4 | 9 | 0 | 5 | 4 | 27 |
-| NuclearAndRadiochemistry | 3 | 3 | 0 | 1 | 2 | 9 |
+| Dynamics | 1 | 0 | 0 | 0 | 0 | 0 |
+| Electrochemistry | 4 | 0 | 0 | 0 | 0 | 0 |
+| EnvironmentalAndGeochemistry | 4 | 0 | 0 | 0 | 0 | 0 |
+| Foundations | 1 | 0 | 0 | 0 | 0 | 0 |
+| Kinetics | 2 | 0 | 0 | 0 | 0 | 0 |
+| MaterialsAndSolidState | 4 | 0 | 0 | 0 | 0 | 0 |
+| NuclearAndRadiochemistry | 3 | 0 | 0 | 0 | 0 | 0 |
 | OrganicAndInorganic | 3 | 0 | 0 | 0 | 0 | 0 |
-| PolymerAndSoftMatter | 4 | 14 | 1 | 6 | 7 | 42 |
-| QuantumChemistry | 2 | 22 | 0 | 13 | 9 | 66 |
-| SpectroscopyAndPhotochemistry | 2 | 17 | 0 | 11 | 6 | 51 |
-| StatisticalMechanics | 2 | 20 | 1 | 11 | 8 | 60 |
-| Structure | 2 | 18 | 2 | 10 | 6 | 54 |
-| SurfaceAndCatalysis | 4 | 4 | 0 | 2 | 2 | 12 |
-| Thermodynamics | 2 | 19 | 2 | 11 | 6 | 57 |
-| **Total** | | **213** | **11** | **112** | **90** | **639** |
+| PolymerAndSoftMatter | 4 | 0 | 0 | 0 | 0 | 0 |
+| QuantumChemistry | 2 | 0 | 0 | 0 | 0 | 0 |
+| SpectroscopyAndPhotochemistry | 2 | 0 | 0 | 0 | 0 | 0 |
+| StatisticalMechanics | 2 | 0 | 0 | 0 | 0 | 0 |
+| Structure | 2 | 0 | 0 | 0 | 0 | 0 |
+| SurfaceAndCatalysis | 4 | 0 | 0 | 0 | 0 | 0 |
+| Thermodynamics | 2 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | | **0** | **0** | **0** | **0** | **0** |
 
 ### Difficulty grades
 
@@ -120,11 +127,11 @@ Two theorem counts are quoted per tier, and they measure different things:
 
 ## How to claim and graduate a foundation module
 
-1. **Pick a module.** Choose an entry from a domain file, for example
-   `CAT-THERMO-001` in `catalog/domains/Thermodynamics.yaml`. Open an issue or
-   comment on an existing tracking issue so the claim is visible. Entries that
-   are `Starter` with `prerequisites: ["Mathlib"]` are the easiest entry
-   points.
+1. **Pick a module.** Choose an entry from a domain file. Version 1 left every
+   domain file empty, so the entries to claim are the ones added under "Adding
+   new catalog entries" below. Open an issue or comment on an existing tracking
+   issue so the claim is visible. Entries that are `Starter` with
+   `prerequisites: ["Mathlib"]` are the easiest entry points.
 
 2. **Check the prerequisites.** Every named `ChemPaperLib.*` prerequisite in the
    entry must already be a proved module; entries that also list `Mathlib` add
