@@ -130,17 +130,26 @@ domain_enum_notes: >
   Adding or renaming a catalog domain requires a schema version bump.
 
 catalog_graduation_note: >
-  `Composition` is a target path, not yet a live library namespace: as of this
-  catalog revision there is no `ChemPaperLib/Composition/` directory,
-  `scripts/check_repo.py` does not list `Composition` in its `DOMAINS` set, and
-  `formalization.yaml` does not list it under `domains:`. The first `Composition`
-  module to graduate therefore carries repository changes the other nineteen
-  domains do not need. Its pull request must, in addition to the usual
-  registration steps, add `Composition` to the `DOMAINS` list in
-  `scripts/check_repo.py` and to the `domains:` list in `formalization.yaml`
-  (the two lists must stay identical, because `validate_entries` requires
-  `formalization.yaml` to match `DOMAINS` exactly) and create the
-  `ChemPaperLib/Composition/` directory holding the graduated module.
+  Every one of the twenty domains in `domain_enum` is now a live library
+  namespace, `Composition` included: it carries 18 proved entries and 439
+  theorems in `formalization.yaml`, has its modules under
+  `ChemPaperLib/Composition/`, and appears in the `DOMAINS` list of
+  `scripts/check_repo.py`, in the `domains:` list of `formalization.yaml` and as
+  a constructor of the `Domain` inductive in `ChemPaperLib/Meta/Status.lean`.
+  Graduating a module therefore follows the uniform procedure in
+  [`README.md`](README.md): move the entry out of `catalog/domains/<Domain>.yaml`
+  and register it in `formalization.yaml` as a `core_library` entry with
+  `status: proved` and `axioms: standard_only`, add its `verified_declarations`
+  and a matching row in `PROOFS.md`, and import the new module from
+  `ChemPaperLib.lean` — all in the same pull request, since an entry must never
+  appear in both the catalog and the registry. A module must not graduate into a
+  domain name that is absent from `domain_enum`; introducing a genuinely new
+  domain is a separate change that adds the domain to `domain_enum` here (with a
+  schema version bump), to the `DOMAINS` list in `scripts/check_repo.py`, to the
+  `domains:` list in `formalization.yaml` (both in the same order, because
+  `validate_entries` requires them to match exactly) and to the `Domain`
+  inductive in `ChemPaperLib/Meta/Status.lean`, and creates the
+  `ChemPaperLib/<Domain>/` directory.
 
 id_prefixes:
   Foundations: FOUND

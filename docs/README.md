@@ -12,7 +12,7 @@ FormalChem's documentation is split by responsibility. Each page answers one kin
 
 **Reviewer or sceptic.** [`verification.md`](verification.md) explains what the kernel audit actually proves and what it does not; [`AI-POLICY.md`](../AI-POLICY.md) states the semantic review required in addition to type-checking. [`ComparatorChallenges/`](../ComparatorChallenges/README.md) exists so a headline result can be re-proved from a minimal statement.
 
-**Contributor.** [`CONTRIBUTING.md`](../CONTRIBUTING.md) for the workflow, [`AI-POLICY.md`](../AI-POLICY.md) for the integrity rules, [`domains.md`](domains.md) for where your topic belongs, and the [foundation catalog](../catalog/README.md) for a target you can start on today.
+**Contributor.** [`CONTRIBUTING.md`](../CONTRIBUTING.md) for the workflow, [`AI-POLICY.md`](../AI-POLICY.md) for the integrity rules, [`domains.md`](domains.md) for where your topic belongs, and the [foundation catalog](../catalog/README.md) for how to add a new catalog entry or propose a new module: Version 1 carries no active targets, so the work to claim is the work you record first.
 
 **AI agent.** Read [`AI-POLICY.md`](../AI-POLICY.md) and [`verification.md`](verification.md) before touching anything. The registry in `formalization.yaml` is machine-readable and authoritative; prose documents are derived from it. Work claimed from the [foundation catalog](../catalog/README.md) is subject to the same rules as any other contribution—catalog entries describe intent, and an entry becomes a claim about the repository only when it graduates.
 

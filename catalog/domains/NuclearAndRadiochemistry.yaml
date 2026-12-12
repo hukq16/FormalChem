@@ -2,10 +2,11 @@ domain: NuclearAndRadiochemistry
 layer: 3
 layer_name: "Chemical Subdisciplines & Computation"
 # The three remaining Version 1 targets in this domain -- one-group neutron
-# diffusion and criticality, point kinetics with delayed neutrons and the
-# inhour equation, and isotope separation factors and cascade enrichment --
-# address nuclear reactor criticality and isotope-cascade enrichment. They are
-# marked out of scope for the open chemistry foundation catalog, which is
-# closing with this revision: all 20 catalog domains now carry no active
-# targets, and the entries below are empty by design.
+# diffusion and criticality (CAT-NUC-012), point kinetics with delayed neutrons
+# and the inhour equation (CAT-NUC-013), and isotope separation factors and
+# cascade enrichment (CAT-NUC-019) -- address nuclear reactor criticality and
+# isotope-cascade enrichment. They are marked out of scope for the open
+# chemistry foundation catalog, which is closing with this revision: all 20
+# catalog domains now carry no active targets, and the entries below are empty
+# by design.
 entries: []

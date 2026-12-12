@@ -61,26 +61,26 @@
 | `M2-Farkas` | `Foundations/Farkas.lean` | 8 | 有限生成锥闭包、矩阵 Farkas 等式与不等式择一定理、有理与自然数正核提升、整数 Gordan 与 Stiemke 择一 |
 | `M2-ReactionBalancing` | `Foundations/ReactionBalancing.lean` | 10 | 单反应非平凡与严格正自然数配平判据及不可能性证书；网络稳态通量判据 |
 | `M4-W2-JensenConvexity` | `Foundations/JensenConvexity.lean` | 15 | Jensen 不等式、凸性的二阶导数判据、凸函数的局部极小即全局极小及严格凸下的唯一性、凸性在求和、加线性项与逐点取最大下的封闭性，以及非负二次势的凸性 |
-| `M4-W5-CauchyBinet` | `Foundations/CauchyBinet.lean` | 15 | Cauchy-Binet formula and Gram determinant volumes |
-| `M4-W5-Gershgorin` | `Foundations/Gershgorin.lean` | 15 | Gershgorin circle theorem and eigenvalue localization |
-| `M4-W7-BirkhoffVonNeumann` | `Foundations/BirkhoffVonNeumann.lean` | 15 | Birkhoff-von Neumann theorem on doubly stochastic matrices |
-| `M4-W7-LatticeClosureIteration` | `Foundations/LatticeClosureIteration.lean` | 15 | Finite-height lattice fixed-point iteration and chemical closure operators |
-| `M4-W7-SylvesterInertia` | `Foundations/SylvesterInertia.lean` | 15 | Sylvester law of inertia and quadratic form classification |
-| `M4-W9-CourantFischer` | `Foundations/CourantFischer.lean` | 15 | Courant-Fischer min-max principle and eigenvalue interlacing |
-| `M4-W13-KKTDuality` | `Foundations/KKTDuality.lean` | 15 | Karush-Kuhn-Tucker conditions and Lagrangian duality |
-| `M4-W13-Majorization` | `Foundations/Majorization.lean` | 15 | Karamata majorization inequality and Schur convexity |
-| `M4-W13-MatrixInversionUpdate` | `Foundations/MatrixInversionUpdate.lean` | 15 | Sherman-Morrison-Woodbury rank-one update identities |
-| `M4-W9-MatrixTree` | `Foundations/MatrixTree.lean` | 15 | Matrix-tree theorem and spanning-tree enumeration |
-| `M4-W9-PerronFrobenius` | `Foundations/PerronFrobenius.lean` | 15 | Perron-Frobenius theorem for nonnegative matrices |
-| `M4-W13-SchurComplement` | `Foundations/SchurComplement.lean` | 15 | Schur complement criterion for block positive semidefiniteness |
-| `M4-W13-SeparationAndTangent` | `Foundations/SeparationAndTangent.lean` | 15 | Separating hyperplane theorem and Gibbs tangent construction |
-| `M4-W4-DimensionalAnalysis` | `Foundations/DimensionalAnalysis.lean` | 15 | Dimensional analysis and the Buckingham pi theorem |
-| `M4-W15-MotzkinTransposition` | `Foundations/MotzkinTransposition.lean` | 15 | Motzkin transposition theorem and strict polyhedral alternatives |
-| `M5-W20-WeylInequalities` | `Foundations/WeylInequalities.lean` | 14 | Weyl inequalities for Hermitian eigenvalue perturbation |
-| `M5-W22-CollatzWielandt` | `Foundations/CollatzWielandt.lean` | 9 | Collatz-Wielandt formula and spectral radius bounds |
-| `M5-W22-AlgebraicConnectivity` | `Foundations/AlgebraicConnectivity.lean` | 22 | Algebraic connectivity and Fiedler inequality |
-| `M5-W24-LogarithmicNorm` | `Foundations/LogarithmicNorm.lean` | 17 | Logarithmic norm bounds for linear evolution |
-| `M5-W29-HoffmanWielandt` | `Foundations/HoffmanWielandt.lean` | 11 | Hoffman-Wielandt perturbation bound for eigenvalues |
+| `M4-W5-CauchyBinet` | `Foundations/CauchyBinet.lean` | 15 | Cauchy-Binet 公式与 Gram 行列式体积 |
+| `M4-W5-Gershgorin` | `Foundations/Gershgorin.lean` | 15 | Gershgorin 圆盘定理与特征值定位 |
+| `M4-W7-BirkhoffVonNeumann` | `Foundations/BirkhoffVonNeumann.lean` | 15 | 双随机矩阵的 Birkhoff-von Neumann 定理 |
+| `M4-W7-LatticeClosureIteration` | `Foundations/LatticeClosureIteration.lean` | 15 | 有限高度格的定点迭代与化学闭合算子 |
+| `M4-W7-SylvesterInertia` | `Foundations/SylvesterInertia.lean` | 15 | Sylvester 惯性定律与二次型分类 |
+| `M4-W9-CourantFischer` | `Foundations/CourantFischer.lean` | 15 | Courant-Fischer 极小极大原理与特征值交错 |
+| `M4-W13-KKTDuality` | `Foundations/KKTDuality.lean` | 15 | Karush-Kuhn-Tucker 条件与 Lagrangian 对偶 |
+| `M4-W13-Majorization` | `Foundations/Majorization.lean` | 15 | Karamata 控制不等式与 Schur 凸性 |
+| `M4-W13-MatrixInversionUpdate` | `Foundations/MatrixInversionUpdate.lean` | 15 | Sherman-Morrison-Woodbury 秩一更新恒等式 |
+| `M4-W9-MatrixTree` | `Foundations/MatrixTree.lean` | 15 | 矩阵树定理与生成树计数 |
+| `M4-W9-PerronFrobenius` | `Foundations/PerronFrobenius.lean` | 15 | 非负矩阵的 Perron-Frobenius 定理 |
+| `M4-W13-SchurComplement` | `Foundations/SchurComplement.lean` | 15 | 分块半正定性的 Schur 补判据 |
+| `M4-W13-SeparationAndTangent` | `Foundations/SeparationAndTangent.lean` | 15 | 分离超平面定理与 Gibbs 切线构造 |
+| `M4-W4-DimensionalAnalysis` | `Foundations/DimensionalAnalysis.lean` | 15 | 量纲分析与 Buckingham π 定理 |
+| `M4-W15-MotzkinTransposition` | `Foundations/MotzkinTransposition.lean` | 15 | Motzkin 转置定理与严格多面体择一定理 |
+| `M5-W20-WeylInequalities` | `Foundations/WeylInequalities.lean` | 14 | Hermitian 特征值微扰的 Weyl 不等式 |
+| `M5-W22-CollatzWielandt` | `Foundations/CollatzWielandt.lean` | 9 | Collatz-Wielandt 公式与谱半径界 |
+| `M5-W22-AlgebraicConnectivity` | `Foundations/AlgebraicConnectivity.lean` | 22 | 代数连通度与 Fiedler 不等式 |
+| `M5-W24-LogarithmicNorm` | `Foundations/LogarithmicNorm.lean` | 17 | 线性演化的对数范数界 |
+| `M5-W29-HoffmanWielandt` | `Foundations/HoffmanWielandt.lean` | 11 | 特征值的 Hoffman-Wielandt 微扰界 |
 
 *假设。* 化学计量是无热力学内容的精确整数算术。底层锥与择一定理在有序域上表述；公开的配平判据使用整数元素矩阵、自然数系数与实数分离证书。此处不假设任何速率律。
 
@@ -93,26 +93,26 @@
 |---|---|---|---|
 | `M1-Flow` | `Dynamics/Flow.lean` | 2 | `Ici 0` 上的全局前向解刻画；Horn–Jackson 赝 Helmholtz 自由能的非负性 |
 | `M4-W2-LogisticGrowth` | `Dynamics/LogisticGrowth.lean` | 15 | Logistic 方程的闭式解及其正性与承载容量上下界、严格单调性、向承载容量的收敛、零解与容量两个平衡点，以及正前向解的唯一性 |
-| `M4-W5-FirstIntegrals` | `Dynamics/FirstIntegrals.lean` | 15 | First integrals and conservative planar systems |
-| `M4-W5-LinearSystems` | `Dynamics/LinearSystems.lean` | 15 | Linear systems, matrix exponential and stability trichotomy |
-| `M4-W5-ScalarFlows` | `Dynamics/ScalarFlows.lean` | 15 | Classification of equilibria in scalar autonomous flows |
-| `M4-W4-Gronwall` | `Dynamics/Gronwall.lean` | 15 | Integral Gronwall and Bihari-LaSalle comparison bounds for chemical ODEs |
-| `M4-W12-NagumoTangency` | `Dynamics/NagumoTangency.lean` | 15 | Nagumo tangent condition and positive invariance of regions |
-| `M5-W19-DetailedBalance` | `Dynamics/DetailedBalance.lean` | 18 | Detailed balance and convergence of continuous-time Markov chains |
-| `M5-W20-LaSalle` | `Dynamics/LaSalle.lean` | 17 | Lyapunov functions and the LaSalle invariance principle |
-| `M5-W20-BendixsonDulac` | `Dynamics/BendixsonDulac.lean` | 16 | Bendixson-Dulac negative criterion for planar flows |
-| `M5-W20-KamkeComparison` | `Dynamics/KamkeComparison.lean` | 14 | Kamke comparison theorem for cooperative systems |
-| `M5-W21-HartmanGrobman` | `Dynamics/HartmanGrobman.lean` | 19 | Hartman-Grobman linearization theorem |
-| `M5-W22-Brusselator` | `Dynamics/Brusselator.lean` | 19 | Brusselator steady-state stability and Hopf onset |
-| `M5-W22-SaddleNodeBifurcation` | `Dynamics/SaddleNodeBifurcation.lean` | 17 | Saddle-node bifurcation normal form |
-| `M5-W22-LotkaVolterra` | `Dynamics/LotkaVolterra.lean` | 21 | Lotka-Volterra planar system: first integral and center |
-| `M5-W24-TikhonovReduction` | `Dynamics/TikhonovReduction.lean` | 20 | Tikhonov singular perturbation and boundary layers |
-| `M5-W30-PoincareBendixson` | `Dynamics/PoincareBendixson.lean` | 41 | Poincare-Bendixson theorem for planar flows |
-| `M5-W30-GlobalAttractor` | `Dynamics/GlobalAttractor.lean` | 16 | Existence of the global attractor for dissipative semiflows |
-| `M5-W30-GenericConvergence` | `Dynamics/GenericConvergence.lean` | 28 | Hirsch generic convergence for irreducible cooperative systems |
-| `M5-W32-StableManifold` | `Dynamics/StableManifold.lean` | 17 | Stable and unstable manifold theorem |
-| `M5-W36-CenterManifold` | `Dynamics/CenterManifold.lean` | 36 | Center manifold reduction and its approximation |
-| `M5-W38-HopfBifurcation` | `Dynamics/HopfBifurcation.lean` | 38 | Hopf bifurcation theorem for a simple imaginary pair |
+| `M4-W5-FirstIntegrals` | `Dynamics/FirstIntegrals.lean` | 15 | 首次积分与保守平面系统 |
+| `M4-W5-LinearSystems` | `Dynamics/LinearSystems.lean` | 15 | 线性系统、矩阵指数与稳定性三分 |
+| `M4-W5-ScalarFlows` | `Dynamics/ScalarFlows.lean` | 15 | 标量自治流的平衡点分类 |
+| `M4-W4-Gronwall` | `Dynamics/Gronwall.lean` | 15 | 化学常微分方程的积分 Gronwall 与 Bihari-LaSalle 比较界 |
+| `M4-W12-NagumoTangency` | `Dynamics/NagumoTangency.lean` | 15 | Nagumo 切条件与区域的正向不变性 |
+| `M5-W19-DetailedBalance` | `Dynamics/DetailedBalance.lean` | 18 | 连续时间 Markov 链的细致平衡与收敛性 |
+| `M5-W20-LaSalle` | `Dynamics/LaSalle.lean` | 17 | Lyapunov 函数与 LaSalle 不变性原理 |
+| `M5-W20-BendixsonDulac` | `Dynamics/BendixsonDulac.lean` | 16 | 平面流的 Bendixson-Dulac 否定判据 |
+| `M5-W20-KamkeComparison` | `Dynamics/KamkeComparison.lean` | 14 | 合作系统的 Kamke 比较定理 |
+| `M5-W21-HartmanGrobman` | `Dynamics/HartmanGrobman.lean` | 19 | Hartman-Grobman 线性化定理 |
+| `M5-W22-Brusselator` | `Dynamics/Brusselator.lean` | 19 | Brusselator 的稳态稳定性与 Hopf 分岔起点 |
+| `M5-W22-SaddleNodeBifurcation` | `Dynamics/SaddleNodeBifurcation.lean` | 17 | 鞍结分岔的正规形 |
+| `M5-W22-LotkaVolterra` | `Dynamics/LotkaVolterra.lean` | 21 | Lotka-Volterra 平面系统：首次积分与中心 |
+| `M5-W24-TikhonovReduction` | `Dynamics/TikhonovReduction.lean` | 20 | Tikhonov 奇异摄动与边界层 |
+| `M5-W30-PoincareBendixson` | `Dynamics/PoincareBendixson.lean` | 41 | 平面流的 Poincaré-Bendixson 定理 |
+| `M5-W30-GlobalAttractor` | `Dynamics/GlobalAttractor.lean` | 16 | 耗散半流的全局吸引子存在性 |
+| `M5-W30-GenericConvergence` | `Dynamics/GenericConvergence.lean` | 28 | 不可约合作系统的 Hirsch 通用收敛性 |
+| `M5-W32-StableManifold` | `Dynamics/StableManifold.lean` | 17 | 稳定流形与不稳定流形定理 |
+| `M5-W36-CenterManifold` | `Dynamics/CenterManifold.lean` | 36 | 中心流形约化及其近似 |
+| `M5-W38-HopfBifurcation` | `Dynamics/HopfBifurcation.lean` | 38 | 一对纯虚特征值情形下的 Hopf 分岔定理 |
 
 *假设。* 前向解谓词针对给定初态的自治向量场；不内建光滑性，因为下游结论会把光滑性作为假设传入。Horn–Jackson 能量是正卦限上的有限维构造。Logistic 相关结论假设内禀增长率为正、承载容量为正，并在该区制下成立。
 
@@ -128,23 +128,23 @@
 | 条目 | 模块 | 定理 | 内容 |
 |---|---|---|---|
 | `M4-W3-StoichiometricMonoid` | `Composition/StoichiometricMonoid.lean` | 15 | 化学计量作为自由交换幺半群上的单射幺半群同态：元素与反应守恒化为列守恒、反应复合，以及净络合与单项式映射 |
-| `M4-W5-PetriNet` | `Composition/PetriNet.lean` | 15 | Petri net semantics for reaction networks: markings and firing |
-| `M4-W5-WiringDiagrams` | `Composition/WiringDiagrams.lean` | 15 | Wiring diagrams and operadic interconnection |
-| `M4-W9-OpenNetworks` | `Composition/OpenNetworks.lean` | 15 | Open reaction networks as cospans of finite sets |
-| `M5-W19-SymmetricMonoidalNetworks` | `Composition/SymmetricMonoidalNetworks.lean` | 27 | Symmetric monoidal category of open reaction networks |
-| `M5-W19-PlaceInvariants` | `Composition/PlaceInvariants.lean` | 13 | Place invariants and conserved species pools |
-| `M5-W20-TInvariants` | `Composition/TInvariants.lean` | 11 | State equation and T-invariants of a Petri net |
-| `M5-W20-SignalFlowGraphs` | `Composition/SignalFlowGraphs.lean` | 38 | Signal flow graphs and the categories-in-control framework |
-| `M5-W22-DecoratedCospans` | `Composition/DecoratedCospans.lean` | 17 | Decorated cospans as a syntax for open systems |
-| `M5-W27-HypergraphCategory` | `Composition/HypergraphCategory.lean` | 11 | Hypergraph categories and Frobenius interconnection |
-| `M5-W27-GraphicalLinearAlgebra` | `Composition/GraphicalLinearAlgebra.lean` | 37 | Graphical linear algebra and interacting Hopf algebras |
-| `M5-W27-StochasticPetri` | `Composition/StochasticPetri.lean` | 21 | Stochastic Petri nets and mass-action Markov generators |
-| `M5-W28-Lumpability` | `Composition/Lumpability.lean` | 19 | Lumpability and exact aggregation of Markov chains |
-| `M5-W30-BlackBoxing` | `Composition/BlackBoxing.lean` | 27 | Black-boxing functor and compositional rate laws |
-| `M5-W30-NetworkMorphisms` | `Composition/NetworkMorphisms.lean` | 18 | Network morphisms and functoriality of steady-state sets |
-| `M5-W34-RuleSchemes` | `Composition/RuleSchemes.lean` | 28 | Rule-based reaction schemes as sites and rule algebras |
-| `M5-W34-MarkovComposition` | `Composition/MarkovComposition.lean` | 31 | Compositional semantics of Markov processes and detailed balance |
-| `M5-W34-PassiveNetworks` | `Composition/PassiveNetworks.lean` | 81 | Passive linear networks, Dirichlet forms and black-boxing |
+| `M4-W5-PetriNet` | `Composition/PetriNet.lean` | 15 | 反应网络的 Petri 网语义：标识与激发 |
+| `M4-W5-WiringDiagrams` | `Composition/WiringDiagrams.lean` | 15 | 接线图与 operad 互连 |
+| `M4-W9-OpenNetworks` | `Composition/OpenNetworks.lean` | 15 | 以有限集的余跨射表示开放反应网络 |
+| `M5-W19-SymmetricMonoidalNetworks` | `Composition/SymmetricMonoidalNetworks.lean` | 27 | 开放反应网络的对称幺半范畴 |
+| `M5-W19-PlaceInvariants` | `Composition/PlaceInvariants.lean` | 13 | 位置不变量与守恒物种池 |
+| `M5-W20-TInvariants` | `Composition/TInvariants.lean` | 11 | Petri 网的状态方程与 T 不变量 |
+| `M5-W20-SignalFlowGraphs` | `Composition/SignalFlowGraphs.lean` | 38 | 信号流图与控制范畴框架 |
+| `M5-W22-DecoratedCospans` | `Composition/DecoratedCospans.lean` | 17 | 以装饰余跨射表达开放系统的语法 |
+| `M5-W27-HypergraphCategory` | `Composition/HypergraphCategory.lean` | 11 | 超图范畴与 Frobenius 互连 |
+| `M5-W27-GraphicalLinearAlgebra` | `Composition/GraphicalLinearAlgebra.lean` | 37 | 图解线性代数与相互作用的 Hopf 代数 |
+| `M5-W27-StochasticPetri` | `Composition/StochasticPetri.lean` | 21 | 随机 Petri 网与质量作用 Markov 生成元 |
+| `M5-W28-Lumpability` | `Composition/Lumpability.lean` | 19 | Markov 链的可集总性与精确聚合 |
+| `M5-W30-BlackBoxing` | `Composition/BlackBoxing.lean` | 27 | 黑箱化函子与组合式速率定律 |
+| `M5-W30-NetworkMorphisms` | `Composition/NetworkMorphisms.lean` | 18 | 网络态射与稳态集的函子性 |
+| `M5-W34-RuleSchemes` | `Composition/RuleSchemes.lean` | 28 | 以位点与规则代数表示的基于规则的反应格式 |
+| `M5-W34-MarkovComposition` | `Composition/MarkovComposition.lean` | 31 | Markov 过程的组合语义与细致平衡 |
+| `M5-W34-PassiveNetworks` | `Composition/PassiveNetworks.lean` | 81 | 无源线性网络、Dirichlet 型与黑箱化 |
 
 *假设。* 相关结论是关于自由交换幺半群上配平反应的组合记账；不含热力学内容，也不假设任何速率律。
 
@@ -176,30 +176,30 @@
 | `M4-W2-BurnsideOrbits` | `Structure/BurnsideOrbits.lean` | 15 | Burnside 轨道计数引理（轨道数等于平均不动点数）、轨道–稳定化子整除关系、乘积作用下的行为，以及双位点分子二元取代模式的计数 |
 | `Conjecture-LJ8-GlobalOptimality` | `Conjectures/LJ8GlobalMin` | 78 | 三维未截断八粒子 Lennard-Jones 团簇全局唯一性的条件化组装，附证书可靠性、分离、稀疏图排除与局部刚性引理 |
 | `Conjecture-2DLJ5to7-GlobalOptimality` | `Conjectures/MorseAnd2DLJ` | 106 | 平面未截断 Lennard-Jones 团簇（$N = 5, 6, 7$）与 Morse 团簇（$N = 4, 8$）全局最优性的条件化组装及刚性/分离引理 |
-| `M4-W5-DegreeSequences` | `Structure/DegreeSequences.lean` | 15 | Erdos-Gallai degree sequence characterization |
-| `M4-W8-CayleyPrufer` | `Structure/CayleyPrufer.lean` | 15 | Cayley formula and Prufer sequences for trees |
-| `M4-W8-WienerIndex` | `Structure/WienerIndex.lean` | 15 | Wiener index of trees and extremal values |
-| `M4-W9-PolyaEnumeration` | `Structure/PolyaEnumeration.lean` | 15 | Polya enumeration theorem and cycle index polynomials |
-| `M4-W4-AutomorphismActions` | `Structure/AutomorphismActions.lean` | 15 | Automorphism groups, orbit-stabilizer and molecular orbits |
-| `M4-W18-Planarity` | `Structure/Planarity.lean` | 15 | Combinatorial planarity: Euler bounds, subdivision obstructions and straight-line drawings |
-| `M5-W19-AdjacencySpectrum` | `Structure/AdjacencySpectrum.lean` | 21 | Spectral radius bounds for molecular adjacency matrices |
-| `M5-W19-PointGroupOperations` | `Structure/PointGroupOperations.lean` | 26 | Point-group operations as orthogonal transformations |
-| `M5-W21-CanonicalLabelling` | `Structure/CanonicalLabelling.lean` | 14 | Canonical labelling and the Morgan algorithm |
-| `M5-W21-AlkaneIsomers` | `Structure/AlkaneIsomers.lean` | 18 | Counting alkane constitutional isomers by cycle index |
-| `M5-W22-ValenceConstraints` | `Structure/ValenceConstraints.lean` | 17 | Coordination number, degree bounds and molecular formula constraints |
-| `M5-W23-MolecularSpanningTrees` | `Structure/MolecularSpanningTrees.lean` | 23 | Matrix-tree theorem for molecular skeletons |
-| `M5-W23-ConnectivityIndex` | `Structure/ConnectivityIndex.lean` | 16 | Randic connectivity index and its bounds |
-| `M5-W26-SachsTheorem` | `Structure/SachsTheorem.lean` | 41 | Sachs theorem on the characteristic polynomial of a graph |
-| `M5-W28-CharacterTables` | `Structure/CharacterTables.lean` | 39 | Character tables and projection operators |
-| `M5-W28-ChiralityCriterion` | `Structure/ChiralityCriterion.lean` | 20 | Chirality criterion and improper rotation absence |
-| `M5-W28-McClelland` | `Structure/McClelland.lean` | 13 | McClelland bounds for total pi-electron energy |
-| `M5-W32-DegreeBoundedTrees` | `Structure/DegreeBoundedTrees.lean` | 15 | Unlabelled trees with maximum degree four |
-| `M5-W32-ColourRefinement` | `Structure/ColourRefinement.lean` | 15 | Colour refinement and one-dimensional Weisfeiler-Leman stability |
-| `M5-W34-MatchingPolynomial` | `Structure/MatchingPolynomial.lean` | 20 | Matching and acyclic polynomials of molecular graphs |
-| `M5-W34-CoulsonFormula` | `Structure/CoulsonFormula.lean` | 35 | Coulson integral formula for total pi-electron energy |
-| `M5-W35-StereoisomerCounting` | `Structure/StereoisomerCounting.lean` | 29 | Enumeration of tetrahedral and octahedral stereoisomers |
-| `M5-W36-TreeIsomorphism` | `Structure/TreeIsomorphism.lean` | 30 | Linear-time tree isomorphism and canonical forms |
-| `M5-W37-HosoyaIndex` | `Structure/HosoyaIndex.lean` | 21 | Hosoya index and matching counts of paths |
+| `M4-W5-DegreeSequences` | `Structure/DegreeSequences.lean` | 15 | Erdős-Gallai 度序列刻画 |
+| `M4-W8-CayleyPrufer` | `Structure/CayleyPrufer.lean` | 15 | 树的 Cayley 公式与 Prüfer 序列 |
+| `M4-W8-WienerIndex` | `Structure/WienerIndex.lean` | 15 | 树的 Wiener 指数与极值 |
+| `M4-W9-PolyaEnumeration` | `Structure/PolyaEnumeration.lean` | 15 | Pólya 计数定理与循环指数多项式 |
+| `M4-W4-AutomorphismActions` | `Structure/AutomorphismActions.lean` | 15 | 自同构群、轨道-稳定子定理与分子轨道的轨道结构 |
+| `M4-W18-Planarity` | `Structure/Planarity.lean` | 15 | 组合平面性：Euler 界、细分障碍与直线嵌入 |
+| `M5-W19-AdjacencySpectrum` | `Structure/AdjacencySpectrum.lean` | 21 | 分子邻接矩阵的谱半径界 |
+| `M5-W19-PointGroupOperations` | `Structure/PointGroupOperations.lean` | 26 | 作为正交变换的点群操作 |
+| `M5-W21-CanonicalLabelling` | `Structure/CanonicalLabelling.lean` | 14 | 规范标号与 Morgan 算法 |
+| `M5-W21-AlkaneIsomers` | `Structure/AlkaneIsomers.lean` | 18 | 用循环指数计数烷烃构造异构体 |
+| `M5-W22-ValenceConstraints` | `Structure/ValenceConstraints.lean` | 17 | 配位数、度数界与分子式约束 |
+| `M5-W23-MolecularSpanningTrees` | `Structure/MolecularSpanningTrees.lean` | 23 | 分子骨架的矩阵树定理 |
+| `M5-W23-ConnectivityIndex` | `Structure/ConnectivityIndex.lean` | 16 | Randič 连接性指数及其界 |
+| `M5-W26-SachsTheorem` | `Structure/SachsTheorem.lean` | 41 | 图特征多项式的 Sachs 定理 |
+| `M5-W28-CharacterTables` | `Structure/CharacterTables.lean` | 39 | 特征标表与投影算符 |
+| `M5-W28-ChiralityCriterion` | `Structure/ChiralityCriterion.lean` | 20 | 手性判据与非真旋转操作的缺失 |
+| `M5-W28-McClelland` | `Structure/McClelland.lean` | 13 | 总 π 电子能量的 McClelland 界 |
+| `M5-W32-DegreeBoundedTrees` | `Structure/DegreeBoundedTrees.lean` | 15 | 最大度为四的无标号树 |
+| `M5-W32-ColourRefinement` | `Structure/ColourRefinement.lean` | 15 | 颜色细化与一维 Weisfeiler-Leman 稳定性 |
+| `M5-W34-MatchingPolynomial` | `Structure/MatchingPolynomial.lean` | 20 | 分子图的匹配多项式与无环多项式 |
+| `M5-W34-CoulsonFormula` | `Structure/CoulsonFormula.lean` | 35 | 总 π 电子能量的 Coulson 积分公式 |
+| `M5-W35-StereoisomerCounting` | `Structure/StereoisomerCounting.lean` | 29 | 四面体与八面体立体异构体的计数 |
+| `M5-W36-TreeIsomorphism` | `Structure/TreeIsomorphism.lean` | 30 | 线性时间树同构与标准形 |
+| `M5-W37-HosoyaIndex` | `Structure/HosoyaIndex.lean` | 21 | Hosoya 指数与路径的匹配计数 |
 
 *假设。* 分子图是每对成键顶点一条边的有限简单图；键级余量每多一个 π 键计一单位；氢计数针对单键四价碳骨架，每个顶点度数不超过四。交替烃上的 $\mathbb{Z}/2$ 标号是共轭骨架顶点的两个二分图类。立体化学把四个配体位置固定在笛卡尔坐标中，对**非共面构型**按给定配体顺序用有向体积的符号判定手性；空间变换行列式为 $-1$，不要求正交；有限点群作用于四个位点且须保持配体标签，不假设任何分子点群分类。
 
@@ -222,31 +222,31 @@
 | `Conjecture-Muller-AtomicQ2-PowerThreshold` | `Conjectures/MullerQ2Atomic` | 149 | 物理自旋 $q=2$（类氖原子）下 Müller 下界的条件化反例（显式连续模型与区间端点假设）、双侧 CHF 反驳，以及两电子类氦原子的锐幂泛函指数 $\alpha_c = 1/2$ |
 | `Conjecture-Be-IonizationBound` | `Conjectures/BeIonization` | 23 | 铍电离上界 $N_c(4) \le 6$（以 `AtomicSpectralModel` 为条件），经恒定屏蔽二次移除、11 叶 Bernstein 屏蔽证书与四个有理 Riccati 超解 |
 | `Conjecture-UniversalIonization` | `Conjectures/UniversalIonization` | 62 | 径向过剩电荷的余弦平方和证书与条件化非渐近电离界 |
-| `M4-W5-AngularMomentum` | `QuantumChemistry/AngularMomentum.lean` | 15 | Angular momentum algebra and ladder operators |
-| `M4-W5-SlaterDeterminant` | `QuantumChemistry/SlaterDeterminant.lean` | 15 | Slater determinants and antisymmetry of many-electron states |
-| `M4-W16-KramersDegeneracy` | `QuantumChemistry/KramersDegeneracy.lean` | 15 | Kramers degeneracy from time-reversal symmetry |
-| `M5-W19-PerturbationSeries` | `QuantumChemistry/PerturbationSeries.lean` | 20 | Nondegenerate Rayleigh-Schrodinger perturbation series |
-| `M5-W19-BrillouinTheorem` | `QuantumChemistry/BrillouinTheorem.lean` | 16 | Brillouin theorem for the Hartree-Fock reference |
-| `M5-W20-LowdinOrthogonalization` | `QuantumChemistry/LowdinOrthogonalization.lean` | 23 | Lowdin symmetric orthogonalization of nonorthogonal orbitals |
-| `M5-W20-GaussianIntegrals` | `QuantumChemistry/GaussianIntegrals.lean` | 25 | Gaussian product theorem and Boys integral evaluation |
-| `M5-W21-SlaterCondonRules` | `QuantumChemistry/SlaterCondonRules.lean` | 17 | Slater-Condon rules for matrix elements between determinants |
-| `M5-W22-ClebschGordan` | `QuantumChemistry/ClebschGordan.lean` | 28 | Clebsch-Gordan series and addition of angular momenta |
-| `M5-W23-AdditionTheorem` | `QuantumChemistry/AdditionTheorem.lean` | 20 | Spherical harmonic addition theorem and Unsold theorem |
-| `M5-W27-VirialTheorem` | `QuantumChemistry/VirialTheorem.lean` | 23 | Virial theorem for Coulombic eigenstates |
-| `M5-W27-MollerPlesset` | `QuantumChemistry/MollerPlesset.lean` | 25 | Moller-Plesset second-order correlation energy |
-| `M5-W28-DegeneratePerturbation` | `QuantumChemistry/DegeneratePerturbation.lean` | 14 | Degenerate perturbation theory and secular equations |
-| `M5-W28-HylleraasUndheimMacDonald` | `QuantumChemistry/HylleraasUndheimMacDonald.lean` | 13 | Hylleraas-Undheim-MacDonald interlacing theorem |
-| `M5-W29-Koopmans` | `QuantumChemistry/Koopmans.lean` | 14 | Koopmans theorem for ionization potentials |
-| `M5-W29-PulayForces` | `QuantumChemistry/PulayForces.lean` | 11 | Pulay forces and analytic gradients in finite basis sets |
-| `M5-W29-RoothaanHall` | `QuantumChemistry/RoothaanHall.lean` | 17 | Roothaan-Hall self-consistent field equations |
-| `M5-W29-FermiGoldenRule` | `QuantumChemistry/FermiGoldenRule.lean` | 17 | Fermi golden rule from time-dependent perturbation theory |
-| `M5-W32-SecondQuantization` | `QuantumChemistry/SecondQuantization.lean` | 26 | Second quantization, anticommutation and Wick theorem |
-| `M5-W32-WignerEckart` | `QuantumChemistry/WignerEckart.lean` | 12 | Wigner-Eckart theorem for spherical tensor operators |
-| `M5-W33-CoordinateScaling` | `QuantumChemistry/CoordinateScaling.lean` | 44 | Coordinate scaling and the virial relation for density functionals |
-| `M5-W35-JahnTeller` | `QuantumChemistry/JahnTeller.lean` | 98 | Jahn-Teller theorem for orbitally degenerate states |
-| `M5-W36-CoupledCluster` | `QuantumChemistry/CoupledCluster.lean` | 31 | Coupled-cluster exponential ansatz and correlation energy |
-| `M5-W37-ThomasFermi` | `QuantumChemistry/ThomasFermi.lean` | 35 | Thomas-Fermi kinetic functional and its virial |
-| `M5-W38-UniformElectronGas` | `QuantumChemistry/UniformElectronGas.lean` | 45 | Uniform electron gas and Dirac exchange energy |
+| `M4-W5-AngularMomentum` | `QuantumChemistry/AngularMomentum.lean` | 15 | 角动量代数与升降算符 |
+| `M4-W5-SlaterDeterminant` | `QuantumChemistry/SlaterDeterminant.lean` | 15 | Slater 行列式与多电子态的反对称性 |
+| `M4-W16-KramersDegeneracy` | `QuantumChemistry/KramersDegeneracy.lean` | 15 | 由时间反演对称性得到的 Kramers 简并 |
+| `M5-W19-PerturbationSeries` | `QuantumChemistry/PerturbationSeries.lean` | 20 | 非简并 Rayleigh-Schrödinger 微扰级数 |
+| `M5-W19-BrillouinTheorem` | `QuantumChemistry/BrillouinTheorem.lean` | 16 | Hartree-Fock 参考态的 Brillouin 定理 |
+| `M5-W20-LowdinOrthogonalization` | `QuantumChemistry/LowdinOrthogonalization.lean` | 23 | 非正交轨道的 Löwdin 对称正交化 |
+| `M5-W20-GaussianIntegrals` | `QuantumChemistry/GaussianIntegrals.lean` | 25 | Gaussian 乘积定理与 Boys 积分计算 |
+| `M5-W21-SlaterCondonRules` | `QuantumChemistry/SlaterCondonRules.lean` | 17 | 行列式之间矩阵元的 Slater-Condon 规则 |
+| `M5-W22-ClebschGordan` | `QuantumChemistry/ClebschGordan.lean` | 28 | Clebsch-Gordan 级数与角动量相加 |
+| `M5-W23-AdditionTheorem` | `QuantumChemistry/AdditionTheorem.lean` | 20 | 球谐函数加法定理与 Unsöld 定理 |
+| `M5-W27-VirialTheorem` | `QuantumChemistry/VirialTheorem.lean` | 23 | Coulomb 本征态的维里定理 |
+| `M5-W27-MollerPlesset` | `QuantumChemistry/MollerPlesset.lean` | 25 | Møller-Plesset 二阶相关能 |
+| `M5-W28-DegeneratePerturbation` | `QuantumChemistry/DegeneratePerturbation.lean` | 14 | 简并微扰理论与久期方程 |
+| `M5-W28-HylleraasUndheimMacDonald` | `QuantumChemistry/HylleraasUndheimMacDonald.lean` | 13 | Hylleraas-Undheim-MacDonald 特征值交错定理 |
+| `M5-W29-Koopmans` | `QuantumChemistry/Koopmans.lean` | 14 | 电离势的 Koopmans 定理 |
+| `M5-W29-PulayForces` | `QuantumChemistry/PulayForces.lean` | 11 | 有限基组中的 Pulay 力与解析梯度 |
+| `M5-W29-RoothaanHall` | `QuantumChemistry/RoothaanHall.lean` | 17 | Roothaan-Hall 自洽场方程 |
+| `M5-W29-FermiGoldenRule` | `QuantumChemistry/FermiGoldenRule.lean` | 17 | 含时微扰理论给出的 Fermi 黄金规则 |
+| `M5-W32-SecondQuantization` | `QuantumChemistry/SecondQuantization.lean` | 26 | 二次量子化、反对易关系与 Wick 定理 |
+| `M5-W32-WignerEckart` | `QuantumChemistry/WignerEckart.lean` | 12 | 球张量算符的 Wigner-Eckart 定理 |
+| `M5-W33-CoordinateScaling` | `QuantumChemistry/CoordinateScaling.lean` | 44 | 密度泛函的坐标标度与维里关系 |
+| `M5-W35-JahnTeller` | `QuantumChemistry/JahnTeller.lean` | 98 | 轨道简并态的 Jahn-Teller 定理 |
+| `M5-W36-CoupledCluster` | `QuantumChemistry/CoupledCluster.lean` | 31 | 耦合簇指数拟设与相关能 |
+| `M5-W37-ThomasFermi` | `QuantumChemistry/ThomasFermi.lean` | 35 | Thomas-Fermi 动能泛函及其维里关系 |
+| `M5-W38-UniformElectronGas` | `QuantumChemistry/UniformElectronGas.lean` | 45 | 均匀电子气与 Dirac 交换能 |
 
 *假设。* 单粒子 Hamilton 量在有限格点上取实对称动能矩阵与对角外势；态的振幅为实数且平方范数为 1。第一密度定理要求存在变分基态，且第一个势的基态本征空间是一维；势差恢复使用支撑为全集的共同本征态。约束搜索在总质量为一的可表示密度上进行。Hückel 环（至少三个位点）与开链使用正交位点轨道、共同位点能与最近邻跃迁，对应独立的 π 电子；双位点模型使用实跃迁振幅，在显式构造中取正。
 
@@ -267,31 +267,31 @@
 | `M4-W1-IdealSolutionMixing` | `Thermodynamics/IdealSolutionMixing.lean` | 25 | 理想溶液混合 Gibbs 能与熵，以及 Raoult 定律性质 |
 | `M4-W3-LeverRule` | `Thermodynamics/LeverRule.lean` | 15 | 两相质量平衡：杠杆分数之和为一、落在单位区间内并可还原相的量，且总组成落在相组成区间内 |
 | `Conjecture-PhaseEq-NRTL-Wilson` | `Conjectures/PhaseEqThermo` | 106 | 一般 $n$ 组分 NRTL 吉布斯能的严格凸性判据，附 Wilson、Tsuboka–Katayama 与正规溶液配套结论 |
-| `M4-W5-ClausiusInequality` | `Thermodynamics/ClausiusInequality.lean` | 15 | Clausius inequality and entropy increase in isolated systems |
-| `M4-W5-MaxwellRelations` | `Thermodynamics/MaxwellRelations.lean` | 15 | Maxwell relations from exactness of thermodynamic differentials |
-| `M4-W6-FirstLawCycle` | `Thermodynamics/FirstLawCycle.lean` | 15 | First law, cyclic processes and path independence of internal energy |
-| `M4-W8-Thermochemistry` | `Thermodynamics/Thermochemistry.lean` | 15 | Hess's law and Kirchhoff's law for reaction enthalpies |
-| `M4-W9-ActivityCoefficients` | `Thermodynamics/ActivityCoefficients.lean` | 15 | Activities, activity coefficients and Henry's law in non-ideal mixtures |
-| `M4-W9-VanDerWaals` | `Thermodynamics/VanDerWaals.lean` | 15 | Van der Waals equation, critical point and corresponding states |
-| `M5-W19-HeatCapacityRelations` | `Thermodynamics/HeatCapacityRelations.lean` | 17 | Heat capacity relations and the isothermal compressibility identity |
-| `M5-W20-GibbsHelmholtz` | `Thermodynamics/GibbsHelmholtz.lean` | 12 | Gibbs-Helmholtz equations for the Helmholtz and Gibbs potentials |
-| `M5-W21-CarnotTheorems` | `Thermodynamics/CarnotTheorems.lean` | 23 | Carnot bound for cyclic heat engines with arbitrary working substance |
-| `M5-W21-ColligativeProperties` | `Thermodynamics/ColligativeProperties.lean` | 25 | Colligative properties from equality of solvent chemical potential |
-| `M5-W22-EntropyProduction` | `Thermodynamics/EntropyProduction.lean` | 31 | Local entropy production and the minimum entropy production principle |
-| `M5-W24-MaxwellConstruction` | `Thermodynamics/MaxwellConstruction.lean` | 23 | Maxwell equal-area construction and coexistence of liquid and vapour |
-| `M5-W24-VirialExpansion` | `Thermodynamics/VirialExpansion.lean` | 24 | Virial equation of state and the second virial coefficient |
-| `M5-W24-JouleThomson` | `Thermodynamics/JouleThomson.lean` | 19 | Joule-Thomson expansion and the inversion curve |
-| `M5-W25-CaratheodoryIntegrability` | `Thermodynamics/CaratheodoryIntegrability.lean` | 47 | Caratheodory integrability and the existence of entropy and absolute temperature |
-| `M5-W25-GibbsAdsorption` | `Thermodynamics/GibbsAdsorption.lean` | 18 | Gibbs adsorption isotherm and surface excess |
-| `M5-W26-ChemicalEquilibrium` | `Thermodynamics/ChemicalEquilibrium.lean` | 32 | Chemical equilibrium, reaction quotient and standard Gibbs energy |
-| `M5-W27-LeChatelierBraun` | `Thermodynamics/LeChatelierBraun.lean` | 20 | Le Chatelier-Braun response of stable equilibria |
-| `M5-W29-ThirdLawNernst` | `Thermodynamics/ThirdLawNernst.lean` | 19 | Nernst heat theorem, third law and unattainability of absolute zero |
-| `M5-W31-OsmoticVirial` | `Thermodynamics/OsmoticVirial.lean` | 16 | Osmotic virial expansion and the McMillan-Mayer second coefficient |
-| `M5-W31-OnsagerReciprocity` | `Thermodynamics/OnsagerReciprocity.lean` | 18 | Onsager reciprocal relations from microscopic reversibility |
-| `M5-W31-MaximumWork` | `Thermodynamics/MaximumWork.lean` | 21 | Maximum work theorem, availability and exergy |
-| `M5-W34-VanTHoffEquation` | `Thermodynamics/VanTHoffEquation.lean` | 12 | Van 't Hoff equation and the temperature response of equilibrium |
-| `M5-W34-ClapeyronEquation` | `Thermodynamics/ClapeyronEquation.lean` | 15 | Clapeyron and Clausius-Clapeyron equations for phase coexistence |
-| `M5-W34-DeDonderAffinity` | `Thermodynamics/DeDonderAffinity.lean` | 16 | De Donder affinity and entropy production of chemical reactions |
+| `M4-W5-ClausiusInequality` | `Thermodynamics/ClausiusInequality.lean` | 15 | Clausius 不等式与孤立系统的熵增 |
+| `M4-W5-MaxwellRelations` | `Thermodynamics/MaxwellRelations.lean` | 15 | 由热力学微分的恰当性得到 Maxwell 关系 |
+| `M4-W6-FirstLawCycle` | `Thermodynamics/FirstLawCycle.lean` | 15 | 第一定律、循环过程与内能的路径无关性 |
+| `M4-W8-Thermochemistry` | `Thermodynamics/Thermochemistry.lean` | 15 | 反应焓的 Hess 定律与 Kirchhoff 定律 |
+| `M4-W9-ActivityCoefficients` | `Thermodynamics/ActivityCoefficients.lean` | 15 | 活度、活度系数与非理想混合物中的 Henry 定律 |
+| `M4-W9-VanDerWaals` | `Thermodynamics/VanDerWaals.lean` | 15 | Van der Waals 方程、临界点与对应态原理 |
+| `M5-W19-HeatCapacityRelations` | `Thermodynamics/HeatCapacityRelations.lean` | 17 | 热容关系与等温压缩率恒等式 |
+| `M5-W20-GibbsHelmholtz` | `Thermodynamics/GibbsHelmholtz.lean` | 12 | Helmholtz 势与 Gibbs 势的 Gibbs-Helmholtz 方程 |
+| `M5-W21-CarnotTheorems` | `Thermodynamics/CarnotTheorems.lean` | 23 | 任意工作物质循环热机的 Carnot 上限 |
+| `M5-W21-ColligativeProperties` | `Thermodynamics/ColligativeProperties.lean` | 25 | 由溶剂化学势相等推出的依数性 |
+| `M5-W22-EntropyProduction` | `Thermodynamics/EntropyProduction.lean` | 31 | 局部熵产生与最小熵产生原理 |
+| `M5-W24-MaxwellConstruction` | `Thermodynamics/MaxwellConstruction.lean` | 23 | Maxwell 等面积构造与液汽共存 |
+| `M5-W24-VirialExpansion` | `Thermodynamics/VirialExpansion.lean` | 24 | 维里状态方程与第二维里系数 |
+| `M5-W24-JouleThomson` | `Thermodynamics/JouleThomson.lean` | 19 | Joule-Thomson 膨胀与反转曲线 |
+| `M5-W25-CaratheodoryIntegrability` | `Thermodynamics/CaratheodoryIntegrability.lean` | 47 | Carathéodory 可积性与熵及绝对温度的存在性 |
+| `M5-W25-GibbsAdsorption` | `Thermodynamics/GibbsAdsorption.lean` | 18 | Gibbs 吸附等温线与表面过剩 |
+| `M5-W26-ChemicalEquilibrium` | `Thermodynamics/ChemicalEquilibrium.lean` | 32 | 化学平衡、反应商与标准 Gibbs 能 |
+| `M5-W27-LeChatelierBraun` | `Thermodynamics/LeChatelierBraun.lean` | 20 | 稳定平衡的 Le Chatelier-Braun 响应 |
+| `M5-W29-ThirdLawNernst` | `Thermodynamics/ThirdLawNernst.lean` | 19 | Nernst 热定理、热力学第三定律与绝对零度的不可达到性 |
+| `M5-W31-OsmoticVirial` | `Thermodynamics/OsmoticVirial.lean` | 16 | 渗透维里展开与 McMillan-Mayer 第二系数 |
+| `M5-W31-OnsagerReciprocity` | `Thermodynamics/OnsagerReciprocity.lean` | 18 | 由微观可逆性得到 Onsager 倒易关系 |
+| `M5-W31-MaximumWork` | `Thermodynamics/MaximumWork.lean` | 21 | 最大功定理、可用能与火用 |
+| `M5-W34-VanTHoffEquation` | `Thermodynamics/VanTHoffEquation.lean` | 12 | Van 't Hoff 方程与平衡的温度响应 |
+| `M5-W34-ClapeyronEquation` | `Thermodynamics/ClapeyronEquation.lean` | 15 | 相共存的 Clapeyron 与 Clausius-Clapeyron 方程 |
+| `M5-W34-DeDonderAffinity` | `Thermodynamics/DeDonderAffinity.lean` | 16 | De Donder 亲和势与化学反应的熵产生 |
 
 *假设。* Lieb–Yngvason 部分是公理化展开：可比较性与缩放是假设，不是流形模型的推论。`LegendreStability` 需要凸性与下半连续性才能做双共轭恢复，经典二阶陈述需要光滑性。`GibbsPhaseRule` 要求严格可微的残差且联合导数满射，这正是相律"局部而非全局"的原因。`M1-A3` 假设有限反应网络、正速率与一个熵产生泛函。
 
@@ -307,31 +307,31 @@
 | `M4-W1-Equipartition` | `StatisticalMechanics/Equipartition.lean` | 15 | 经典能量均分定理，含理想气体与简谐振子热容 |
 | `M4-W3-RigidRotor` | `StatisticalMechanics/RigidRotor.lean` | 15 | 量子刚性转子能级阶梯与配分函数、其经典极限、能量均分值，以及高温趋于 R、低温趋于零的转动热容与对称数带来的熵平移 |
 | `Conjecture-FancherHorowitz-TUR` | `Conjectures/FancherHorowitz` | 63 | Fancher–Horowitz 非平衡响应猜想的锐态数与图子阈值、最小正速率反例、固定 $(W,d)$ 灵敏度界的伴随对偶，以及 $Q_3$ 最小灵敏度勘误 |
-| `M4-W5-MicrocanonicalEnsemble` | `StatisticalMechanics/MicrocanonicalEnsemble.lean` | 15 | Microcanonical ensemble, equal a priori probability and Boltzmann entropy |
-| `M4-W6-RandomWalkDiffusion` | `StatisticalMechanics/RandomWalkDiffusion.lean` | 15 | Random walk, Gaussian diffusion limit and the diffusion equation |
-| `M4-W8-DensityOfStates` | `StatisticalMechanics/DensityOfStates.lean` | 15 | Density of states and the Laplace transform relation to the partition function |
-| `M4-W8-KineticTheory` | `StatisticalMechanics/KineticTheory.lean` | 15 | Kinetic theory, Maxwell velocity distribution and collision frequency |
-| `M4-W14-ChemicalEquilibriumStatMech` | `StatisticalMechanics/ChemicalEquilibriumStatMech.lean` | 15 | Statistical mechanics of chemical equilibrium from molecular partition functions |
-| `M5-W19-IsingChain` | `StatisticalMechanics/IsingChain.lean` | 18 | One-dimensional Ising model, transfer matrix and absence of a transition |
-| `M5-W19-BrownianLangevin` | `StatisticalMechanics/BrownianLangevin.lean` | 17 | Langevin dynamics, Einstein relation and the Stokes-Einstein diffusivity |
-| `M5-W20-EinsteinSolid` | `StatisticalMechanics/EinsteinSolid.lean` | 14 | Einstein solid, harmonic partition function and Dulong-Petit limit |
-| `M5-W21-PlanckRadiation` | `StatisticalMechanics/PlanckRadiation.lean` | 29 | Photon gas, Planck spectrum and the Stefan-Boltzmann law |
-| `M5-W21-StructureFactor` | `StatisticalMechanics/StructureFactor.lean` | 27 | Pair distribution function, structure factor and the compressibility sum rule |
-| `M5-W23-TwoLevelSystem` | `StatisticalMechanics/TwoLevelSystem.lean` | 35 | Two-level system, Schottky anomaly and negative temperature |
-| `M5-W23-EnsembleEquivalence` | `StatisticalMechanics/EnsembleEquivalence.lean` | 32 | Equivalence of microcanonical and canonical ensembles |
-| `M5-W23-FreeEnergyPerturbation` | `StatisticalMechanics/FreeEnergyPerturbation.lean` | 19 | Free energy perturbation and thermodynamic integration |
-| `M5-W25-FermiGas` | `StatisticalMechanics/FermiGas.lean` | 31 | Ideal Fermi gas, Fermi energy and Sommerfeld heat capacity |
-| `M5-W26-MeanFieldMagnetization` | `StatisticalMechanics/MeanFieldMagnetization.lean` | 30 | Mean-field magnetization, critical temperature and susceptibility divergence |
-| `M5-W27-DebyeModel` | `StatisticalMechanics/DebyeModel.lean` | 18 | Debye model, phonon density of states and the low-temperature T-cubed law |
-| `M5-W27-TransferMatrix` | `StatisticalMechanics/TransferMatrix.lean` | 21 | Transfer matrix method and the Perron-Frobenius free energy density |
-| `M5-W28-KuboLinearResponse` | `StatisticalMechanics/KuboLinearResponse.lean` | 33 | Kubo linear response and equilibrium correlation functions |
-| `M5-W30-FokkerPlanck` | `StatisticalMechanics/FokkerPlanck.lean` | 29 | Fokker-Planck equation, Kramers-Moyal truncation and stationary solutions |
-| `M5-W31-BoseEinsteinCondensation` | `StatisticalMechanics/BoseEinsteinCondensation.lean` | 34 | Bose-Einstein condensation of the ideal Bose gas |
-| `M5-W31-HardSphereFluid` | `StatisticalMechanics/HardSphereFluid.lean` | 22 | Hard-sphere fluid, Percus-Yevick contact value and Carnahan-Starling equation |
-| `M5-W33-BlockSpinRG` | `StatisticalMechanics/BlockSpinRG.lean` | 26 | Block-spin renormalization, fixed points and scaling exponents |
-| `M5-W33-LandauTheory` | `StatisticalMechanics/LandauTheory.lean` | 28 | Landau free energy expansion and second-order phase transitions |
-| `M5-W34-LatticeGas` | `StatisticalMechanics/LatticeGas.lean` | 26 | Lattice gas, Langmuir isotherm and Ising correspondence |
-| `M5-W35-NonequilibriumWork` | `StatisticalMechanics/NonequilibriumWork.lean` | 44 | Jarzynski equality, Crooks theorem and nonequilibrium work relations |
+| `M4-W5-MicrocanonicalEnsemble` | `StatisticalMechanics/MicrocanonicalEnsemble.lean` | 15 | 微正则系综、等先验概率与 Boltzmann 熵 |
+| `M4-W6-RandomWalkDiffusion` | `StatisticalMechanics/RandomWalkDiffusion.lean` | 15 | 随机游走、Gaussian 扩散极限与扩散方程 |
+| `M4-W8-DensityOfStates` | `StatisticalMechanics/DensityOfStates.lean` | 15 | 态密度及其与配分函数的 Laplace 变换关系 |
+| `M4-W8-KineticTheory` | `StatisticalMechanics/KineticTheory.lean` | 15 | 动理论、Maxwell 速度分布与碰撞频率 |
+| `M4-W14-ChemicalEquilibriumStatMech` | `StatisticalMechanics/ChemicalEquilibriumStatMech.lean` | 15 | 由分子配分函数给出的化学平衡统计力学 |
+| `M5-W19-IsingChain` | `StatisticalMechanics/IsingChain.lean` | 18 | 一维 Ising 模型、转移矩阵与相变的不存在性 |
+| `M5-W19-BrownianLangevin` | `StatisticalMechanics/BrownianLangevin.lean` | 17 | Langevin 动力学、Einstein 关系与 Stokes-Einstein 扩散系数 |
+| `M5-W20-EinsteinSolid` | `StatisticalMechanics/EinsteinSolid.lean` | 14 | Einstein 固体、谐振子配分函数与 Dulong-Petit 极限 |
+| `M5-W21-PlanckRadiation` | `StatisticalMechanics/PlanckRadiation.lean` | 29 | 光子气体、Planck 谱与 Stefan-Boltzmann 定律 |
+| `M5-W21-StructureFactor` | `StatisticalMechanics/StructureFactor.lean` | 27 | 对分布函数、结构因子与压缩率求和规则 |
+| `M5-W23-TwoLevelSystem` | `StatisticalMechanics/TwoLevelSystem.lean` | 35 | 两能级系统、Schottky 反常与负温度 |
+| `M5-W23-EnsembleEquivalence` | `StatisticalMechanics/EnsembleEquivalence.lean` | 32 | 微正则系综与正则系综的等价性 |
+| `M5-W23-FreeEnergyPerturbation` | `StatisticalMechanics/FreeEnergyPerturbation.lean` | 19 | 自由能微扰与热力学积分 |
+| `M5-W25-FermiGas` | `StatisticalMechanics/FermiGas.lean` | 31 | 理想 Fermi 气体、Fermi 能与 Sommerfeld 热容 |
+| `M5-W26-MeanFieldMagnetization` | `StatisticalMechanics/MeanFieldMagnetization.lean` | 30 | 平均场磁化强度、临界温度与磁化率发散 |
+| `M5-W27-DebyeModel` | `StatisticalMechanics/DebyeModel.lean` | 18 | Debye 模型、声子态密度与低温下的 T³ 定律 |
+| `M5-W27-TransferMatrix` | `StatisticalMechanics/TransferMatrix.lean` | 21 | 转移矩阵方法与 Perron-Frobenius 自由能密度 |
+| `M5-W28-KuboLinearResponse` | `StatisticalMechanics/KuboLinearResponse.lean` | 33 | Kubo 线性响应与平衡相关函数 |
+| `M5-W30-FokkerPlanck` | `StatisticalMechanics/FokkerPlanck.lean` | 29 | Fokker-Planck 方程、Kramers-Moyal 截断与稳态解 |
+| `M5-W31-BoseEinsteinCondensation` | `StatisticalMechanics/BoseEinsteinCondensation.lean` | 34 | 理想 Bose 气体的 Bose-Einstein 凝聚 |
+| `M5-W31-HardSphereFluid` | `StatisticalMechanics/HardSphereFluid.lean` | 22 | 硬球流体、Percus-Yevick 接触值与 Carnahan-Starling 方程 |
+| `M5-W33-BlockSpinRG` | `StatisticalMechanics/BlockSpinRG.lean` | 26 | 块自旋重整化、不动点与标度指数 |
+| `M5-W33-LandauTheory` | `StatisticalMechanics/LandauTheory.lean` | 28 | Landau 自由能展开与二级相变 |
+| `M5-W34-LatticeGas` | `StatisticalMechanics/LatticeGas.lean` | 26 | 格气模型、Langmuir 等温线与 Ising 对应 |
+| `M5-W35-NonequilibriumWork` | `StatisticalMechanics/NonequilibriumWork.lean` | 44 | Jarzynski 等式、Crooks 定理与非平衡功关系 |
 
 *假设。* 正则系综有有限多个微观态且至少一个；能量为固定实数并允许简并；温度为正、**体积固定**，单位取 $k_B = 1$、$\beta = 1/T$。Gibbs 不等式比较一个概率分布（可在某些态上为零）与一个严格正分布。气体为经典、单原子、非相对论且无相互作用，粒子数至少为一；修正熵在热力学极限下使用 Stirling 近似，而代数结论对每个正参数上的该公式精确成立。绝热路径为准静态，热容比大于一且恒定。Carnot 界是另一组假设：它要求 Clausius 不等式、正的吸热以及有序的正热源温度。巨正则系综有正逆温度、固定实能量，并对从零到有限截断的每个粒子数各取一个态。
 
@@ -355,30 +355,30 @@
 | `M4-W3-CollisionTheory` | `Kinetics/CollisionTheory.lean` | 15 | 硬球碰撞的折合质量与平均相对速率、碰撞频率作为按密度与速率缩放的流量，以及带立体因子（受截面约束）的阈值速率系数 |
 | `Conjecture-LowerEndotacticPersistence` | `Conjectures/LowerEndotacticPersistence` | 14 | 任意正维数下 lower-endotactic 反应网络中有界正轨迹的一致持久性 |
 | `Conjecture-CatalysisHopf-ERK` | `Conjectures/CatalysisHopfERK` | 102 | 对 Feliu–Kaihnsa Hopf 猜想的催化逆步删除反例，以及锐 ERK 稳态界 |
-| `M4-W5-FirstOrderRateLaws` | `Kinetics/FirstOrderRateLaws.lean` | 15 | First-order rate laws, half-life and exponential decay |
-| `M4-W10-DiffusionControlled` | `Kinetics/DiffusionControlled.lean` | 15 | Diffusion-controlled reaction rates and the Smoluchowski encounter rate |
-| `M4-W13-AcidBaseCatalysis` | `Kinetics/AcidBaseCatalysis.lean` | 15 | General acid-base catalysis and the Bronsted relation |
-| `M4-W13-RadicalPolymerization` | `Kinetics/RadicalPolymerization.lean` | 15 | Radical polymerization kinetics and kinetic chain length |
-| `M4-W16-TransitionStateTheory` | `Kinetics/TransitionStateTheory.lean` | 15 | Eyring transition state theory and activation parameters |
-| `M5-W19-LindemannFalloff` | `Kinetics/LindemannFalloff.lean` | 25 | Lindemann-Hinshelwood falloff of unimolecular reactions |
-| `M5-W19-ReversibleFirstOrder` | `Kinetics/ReversibleFirstOrder.lean` | 12 | Reversible first-order reaction and approach to equilibrium |
-| `M5-W20-EnzymeInhibition` | `Kinetics/EnzymeInhibition.lean` | 23 | Competitive and noncompetitive enzyme inhibition |
-| `M5-W21-StochasticSimulation` | `Kinetics/StochasticSimulation.lean` | 41 | Gillespie stochastic simulation algorithm and the chemical master equation |
-| `M5-W22-ParallelReactions` | `Kinetics/ParallelReactions.lean` | 15 | Parallel competing reactions and product branching selectivity |
-| `M5-W22-SecondOrderRateLaws` | `Kinetics/SecondOrderRateLaws.lean` | 23 | Second-order rate laws and inverse-concentration linearity |
-| `M5-W23-SurfaceCatalysis` | `Kinetics/SurfaceCatalysis.lean` | 17 | Campbell degree of rate control and microkinetic sensitivity summation |
-| `M5-W23-KineticIsotopeEffect` | `Kinetics/KineticIsotopeEffect.lean` | 19 | Bigeleisen kinetic isotope effect theory from transition-state partition functions |
-| `M5-W23-ActivationVolume` | `Kinetics/ActivationVolume.lean` | 12 | Activation volume and the pressure dependence of rate constants |
-| `M5-W24-KramersEscape` | `Kinetics/KramersEscape.lean` | 27 | Kramers escape rate and the friction turnover |
-| `M5-W27-EquilibriumFromKinetics` | `Kinetics/EquilibriumFromKinetics.lean` | 11 | Equilibrium constants from forward and reverse rate constants |
-| `M5-W28-RelaxationStability` | `Kinetics/RelaxationStability.lean` | 23 | Linear stability and relaxation of reaction network steady states |
-| `M5-W29-RRKMRate` | `Kinetics/RRKMRate.lean` | 19 | RRKM microcanonical rate and its thermal average |
-| `M5-W29-ChainBranching` | `Kinetics/ChainBranching.lean` | 27 | Chain branching, degenerate branching and explosion limits |
-| `M5-W32-MeanFieldLimit` | `Kinetics/MeanFieldLimit.lean` | 38 | Mean-field limit and the law of large numbers for mass-action kinetics |
-| `M5-W33-DetailedBalance` | `Kinetics/DetailedBalance.lean` | 19 | Detailed balance, Wegscheider conditions and thermodynamic consistency |
-| `M5-W35-Autocatalysis` | `Kinetics/Autocatalysis.lean` | 38 | Autocatalysis, bistability and ignition-extinction hysteresis |
-| `M5-W35-SensitivityControl` | `Kinetics/SensitivityControl.lean` | 23 | Metabolic control analysis, control coefficients and summation theorems |
-| `M5-W37-OscillatoryInstability` | `Kinetics/OscillatoryInstability.lean` | 41 | Oscillatory instability and Hopf bifurcation in the Brusselator |
+| `M4-W5-FirstOrderRateLaws` | `Kinetics/FirstOrderRateLaws.lean` | 15 | 一级速率定律、半衰期与指数衰减 |
+| `M4-W10-DiffusionControlled` | `Kinetics/DiffusionControlled.lean` | 15 | 扩散控制反应速率与 Smoluchowski 遭遇速率 |
+| `M4-W13-AcidBaseCatalysis` | `Kinetics/AcidBaseCatalysis.lean` | 15 | 广义酸碱催化与 Brønsted 关系 |
+| `M4-W13-RadicalPolymerization` | `Kinetics/RadicalPolymerization.lean` | 15 | 自由基聚合动力学与动力学链长 |
+| `M4-W16-TransitionStateTheory` | `Kinetics/TransitionStateTheory.lean` | 15 | Eyring 过渡态理论与活化参数 |
+| `M5-W19-LindemannFalloff` | `Kinetics/LindemannFalloff.lean` | 25 | 单分子反应的 Lindemann-Hinshelwood 压力衰减 |
+| `M5-W19-ReversibleFirstOrder` | `Kinetics/ReversibleFirstOrder.lean` | 12 | 可逆一级反应及其趋近平衡 |
+| `M5-W20-EnzymeInhibition` | `Kinetics/EnzymeInhibition.lean` | 23 | 竞争性与非竞争性酶抑制 |
+| `M5-W21-StochasticSimulation` | `Kinetics/StochasticSimulation.lean` | 41 | Gillespie 随机模拟算法与化学主方程 |
+| `M5-W22-ParallelReactions` | `Kinetics/ParallelReactions.lean` | 15 | 平行竞争反应与产物支化选择性 |
+| `M5-W22-SecondOrderRateLaws` | `Kinetics/SecondOrderRateLaws.lean` | 23 | 二级速率定律与浓度倒数的线性关系 |
+| `M5-W23-SurfaceCatalysis` | `Kinetics/SurfaceCatalysis.lean` | 17 | Campbell 速率控制度与微观动力学敏感度加和 |
+| `M5-W23-KineticIsotopeEffect` | `Kinetics/KineticIsotopeEffect.lean` | 19 | 由过渡态配分函数给出的 Bigeleisen 动力学同位素效应理论 |
+| `M5-W23-ActivationVolume` | `Kinetics/ActivationVolume.lean` | 12 | 活化体积与速率常数的压力依赖 |
+| `M5-W24-KramersEscape` | `Kinetics/KramersEscape.lean` | 27 | Kramers 逃逸速率与摩擦转折 |
+| `M5-W27-EquilibriumFromKinetics` | `Kinetics/EquilibriumFromKinetics.lean` | 11 | 由正向与逆向速率常数得到平衡常数 |
+| `M5-W28-RelaxationStability` | `Kinetics/RelaxationStability.lean` | 23 | 反应网络稳态的线性稳定性与弛豫 |
+| `M5-W29-RRKMRate` | `Kinetics/RRKMRate.lean` | 19 | RRKM 微正则速率及其热平均 |
+| `M5-W29-ChainBranching` | `Kinetics/ChainBranching.lean` | 27 | 链支化、退化支化与爆炸极限 |
+| `M5-W32-MeanFieldLimit` | `Kinetics/MeanFieldLimit.lean` | 38 | 质量作用动力学的平均场极限与大数定律 |
+| `M5-W33-DetailedBalance` | `Kinetics/DetailedBalance.lean` | 19 | 细致平衡、Wegscheider 条件与热力学一致性 |
+| `M5-W35-Autocatalysis` | `Kinetics/Autocatalysis.lean` | 38 | 自催化、双稳性与着火-熄火滞后 |
+| `M5-W35-SensitivityControl` | `Kinetics/SensitivityControl.lean` | 23 | 代谢控制分析、控制系数与加和定理 |
+| `M5-W37-OscillatoryInstability` | `Kinetics/OscillatoryInstability.lean` | 41 | Brusselator 中的振荡不稳定性与 Hopf 分岔 |
 
 *假设。* 有限网络上的质量作用动力学与正常数速率；经典反应图约定要求 `HasDistinctComplexes`，因为核心允许不同顶点标签具有相同复合物向量。三个 GAC 陈述的假设集不同：一般定理只假设正速率、正复平衡见证与正初态，弱可逆与 persistence 在证明内部导出；Wiuf 定理把 siphon 与 diamond 条件作为前提；局部排边界则假设带正状态的全局前向解及补集上的极限。
 
@@ -392,29 +392,29 @@
 | `M3-SelectionRules` | `SpectroscopyAndPhotochemistry/SelectionRules.lean` | 30 | 含中心对合的群上的互斥定则：红外算符与反演反对易、拉曼算符与之对易，因此**同一对反演本征态**上的两个跃迁矩阵元不能同时非零；Morse 振子有限束缚能级与 Birge–Sponer 解离求和 |
 | `M3-Photophysics` | `SpectroscopyAndPhotochemistry/Photophysics.lean` | 21 | Jablonski 量子产率守恒与 Stern–Volmer 猝灭；单一阻尼相干给出的 Lorentz 线型及 $\mathrm{FWHM} = 2/T_2$；弱激发 Bloch 稳态吸收与色散 |
 | `M4-W2-RotationalSpectrum` | `SpectroscopyAndPhotochemistry/RotationalSpectrum.lean` | 15 | 刚性转子的转动能级、等间距谱线位置与恒定间距，以及带峰值转动量子数、单调上升再下降的热强度包络 |
-| `M4-W5-ChemicalShift` | `SpectroscopyAndPhotochemistry/ChemicalShift.lean` | 15 | Nuclear shielding, chemical shift and field-independent ppm scale |
-| `M4-W5-KoopmansIonization` | `SpectroscopyAndPhotochemistry/KoopmansIonization.lean` | 15 | Koopmans' theorem and ionization energies from orbital energies |
-| `M4-W10-DopplerBroadening` | `SpectroscopyAndPhotochemistry/DopplerBroadening.lean` | 15 | Doppler broadening, Gaussian line shape and the Voigt profile |
-| `M4-W9-EinsteinCoefficients` | `SpectroscopyAndPhotochemistry/EinsteinCoefficients.lean` | 15 | Einstein coefficients, stimulated emission and the Planck law |
-| `M4-W9-VibrationalNormalModes` | `SpectroscopyAndPhotochemistry/VibrationalNormalModes.lean` | 15 | Normal modes of polyatomic molecules and the GF eigenvalue problem |
-| `M4-W14-StarkEffect` | `SpectroscopyAndPhotochemistry/StarkEffect.lean` | 15 | Stark effect of rigid rotors and polar molecules |
-| `M5-W21-TermSymbols` | `SpectroscopyAndPhotochemistry/TermSymbols.lean` | 20 | Atomic term symbols, Russell-Saunders coupling and Hund's rules |
-| `M5-W21-FluorescenceAnisotropy` | `SpectroscopyAndPhotochemistry/FluorescenceAnisotropy.lean` | 24 | Steady-state fluorescence anisotropy and the Perrin equation |
-| `M5-W21-RamanScattering` | `SpectroscopyAndPhotochemistry/RamanScattering.lean` | 26 | Raman scattering, Stokes-anti-Stokes ratio and polarizability selection rule |
-| `M5-W21-FranckCondon` | `SpectroscopyAndPhotochemistry/FranckCondon.lean` | 23 | Franck-Condon factors, vertical transitions and the reflection principle |
-| `M5-W21-TwoLevelRabi` | `SpectroscopyAndPhotochemistry/TwoLevelRabi.lean` | 21 | Two-level Rabi oscillation and the rotating wave approximation |
-| `M5-W23-CircularDichroism` | `SpectroscopyAndPhotochemistry/CircularDichroism.lean` | 18 | Circular dichroism, rotational strength and the Kuhn dissymmetry factor |
-| `M5-W25-LaserGain` | `SpectroscopyAndPhotochemistry/LaserGain.lean` | 33 | Laser gain, population inversion and the threshold condition |
-| `M5-W25-SpinEcho` | `SpectroscopyAndPhotochemistry/SpinEcho.lean` | 34 | Spin echo, refocusing of static dephasing and transverse relaxation |
-| `M5-W25-MoessbauerEffect` | `SpectroscopyAndPhotochemistry/MoessbauerEffect.lean` | 42 | Moessbauer effect, recoilless fraction and isomer shift |
-| `M5-W25-LineShapeTheory` | `SpectroscopyAndPhotochemistry/LineShapeTheory.lean` | 24 | Kubo lineshape theory, correlation functions and motional narrowing |
-| `M5-W31-FermiGoldenRule` | `SpectroscopyAndPhotochemistry/FermiGoldenRule.lean` | 15 | Fermi golden rule and the regime of exponential decay |
-| `M5-W31-ZeemanEffect` | `SpectroscopyAndPhotochemistry/ZeemanEffect.lean` | 26 | Zeeman effect, Lande g-factor and magnetic sublevel splitting |
-| `M5-W31-ResonanceEnergyTransfer` | `SpectroscopyAndPhotochemistry/ResonanceEnergyTransfer.lean` | 38 | Foerster resonance energy transfer and the sixth-power distance law |
-| `M5-W31-ExcitonCoupling` | `SpectroscopyAndPhotochemistry/ExcitonCoupling.lean` | 21 | Kasha exciton coupling, Davydov splitting and dimer selection rules |
-| `M5-W31-RamanDepolarization` | `SpectroscopyAndPhotochemistry/RamanDepolarization.lean` | 35 | Raman depolarization ratios and vibrational symmetry classification |
-| `M5-W36-HyperfineStructure` | `SpectroscopyAndPhotochemistry/HyperfineStructure.lean` | 26 | Hyperfine structure from nuclear spin coupling |
-| `M5-W36-TwoPhotonAbsorption` | `SpectroscopyAndPhotochemistry/TwoPhotonAbsorption.lean` | 28 | Two-photon absorption and its quadratic intensity dependence |
+| `M4-W5-ChemicalShift` | `SpectroscopyAndPhotochemistry/ChemicalShift.lean` | 15 | 核屏蔽、化学位移与不依赖外场的 ppm 标度 |
+| `M4-W5-KoopmansIonization` | `SpectroscopyAndPhotochemistry/KoopmansIonization.lean` | 15 | Koopmans 定理与由轨道能量给出的电离能 |
+| `M4-W10-DopplerBroadening` | `SpectroscopyAndPhotochemistry/DopplerBroadening.lean` | 15 | Doppler 展宽、Gaussian 线型与 Voigt 线型 |
+| `M4-W9-EinsteinCoefficients` | `SpectroscopyAndPhotochemistry/EinsteinCoefficients.lean` | 15 | Einstein 系数、受激辐射与 Planck 定律 |
+| `M4-W9-VibrationalNormalModes` | `SpectroscopyAndPhotochemistry/VibrationalNormalModes.lean` | 15 | 多原子分子的简正模式与 GF 特征值问题 |
+| `M4-W14-StarkEffect` | `SpectroscopyAndPhotochemistry/StarkEffect.lean` | 15 | 刚性转子与极性分子的 Stark 效应 |
+| `M5-W21-TermSymbols` | `SpectroscopyAndPhotochemistry/TermSymbols.lean` | 20 | 原子谱项符号、Russell-Saunders 耦合与 Hund 规则 |
+| `M5-W21-FluorescenceAnisotropy` | `SpectroscopyAndPhotochemistry/FluorescenceAnisotropy.lean` | 24 | 稳态荧光各向异性与 Perrin 方程 |
+| `M5-W21-RamanScattering` | `SpectroscopyAndPhotochemistry/RamanScattering.lean` | 26 | Raman 散射、Stokes-反 Stokes 强度比与极化率选择定则 |
+| `M5-W21-FranckCondon` | `SpectroscopyAndPhotochemistry/FranckCondon.lean` | 23 | Franck-Condon 因子、垂直跃迁与反射原理 |
+| `M5-W21-TwoLevelRabi` | `SpectroscopyAndPhotochemistry/TwoLevelRabi.lean` | 21 | 两能级 Rabi 振荡与旋转波近似 |
+| `M5-W23-CircularDichroism` | `SpectroscopyAndPhotochemistry/CircularDichroism.lean` | 18 | 圆二色性、旋转强度与 Kuhn 不对称因子 |
+| `M5-W25-LaserGain` | `SpectroscopyAndPhotochemistry/LaserGain.lean` | 33 | 激光增益、粒子数反转与阈值条件 |
+| `M5-W25-SpinEcho` | `SpectroscopyAndPhotochemistry/SpinEcho.lean` | 34 | 自旋回波、静态失相的重聚焦与横向弛豫 |
+| `M5-W25-MoessbauerEffect` | `SpectroscopyAndPhotochemistry/MoessbauerEffect.lean` | 42 | Mössbauer 效应、无反冲分数与同质异能移 |
+| `M5-W25-LineShapeTheory` | `SpectroscopyAndPhotochemistry/LineShapeTheory.lean` | 24 | Kubo 线型理论、相关函数与运动窄化 |
+| `M5-W31-FermiGoldenRule` | `SpectroscopyAndPhotochemistry/FermiGoldenRule.lean` | 15 | Fermi 黄金规则与指数衰减适用的区间 |
+| `M5-W31-ZeemanEffect` | `SpectroscopyAndPhotochemistry/ZeemanEffect.lean` | 26 | Zeeman 效应、Lande g 因子与磁子能级分裂 |
+| `M5-W31-ResonanceEnergyTransfer` | `SpectroscopyAndPhotochemistry/ResonanceEnergyTransfer.lean` | 38 | Förster 共振能量转移与六次方距离定律 |
+| `M5-W31-ExcitonCoupling` | `SpectroscopyAndPhotochemistry/ExcitonCoupling.lean` | 21 | Kasha 激子耦合、Davydov 分裂与二聚体选择定则 |
+| `M5-W31-RamanDepolarization` | `SpectroscopyAndPhotochemistry/RamanDepolarization.lean` | 35 | Raman 去偏振比与振动对称性分类 |
+| `M5-W36-HyperfineStructure` | `SpectroscopyAndPhotochemistry/HyperfineStructure.lean` | 26 | 核自旋耦合产生的超精细结构 |
+| `M5-W36-TwoPhotonAbsorption` | `SpectroscopyAndPhotochemistry/TwoPhotonAbsorption.lean` | 28 | 双光子吸收及其对光强的二次方依赖 |
 
 *假设。* 选择定则是表示论式的、刻意抽象：特征 $\ne 2$ 的域上带中心对合的群线性作用，配以可能退化或非对称的群不变双线性型。混合宇称态被明确排除——文档字符串给出了反例——因此定理针对反演本征态。Morse 模型要求正谐振频率与小于 1 的非谐性才能保证基态束缚。光物理假设激发态布居稳态、辐射衰减一阶、非辐射与猝灭速率非负、无激基缔合物、单一均匀 $T_2$ 且无多普勒与仪器展宽，Bloch 部分采用旋转波近似。
 
@@ -432,29 +432,29 @@
 | `M3-CoordinationChemistry` | `OrganicAndInorganic/CoordinationChemistry.lean` | 14 | 八面体与四面体晶体场分裂、高自旋填充、自旋交叉与 18 电子规则 |
 | `M4-W2-HammettEquation` | `OrganicAndInorganic/HammettEquation.lean` | 15 | Hammett 取代基常数与速率比之间的线性自由能关系、它与活化自由能差关系的等价及能垒降低的符号判据，以及由参考平衡常数比定义取代基常数的性质（符号判据、对换反号与对数差分解） |
 | `Conjecture-Clar-ZZ-Unimodality` | `Conjectures/ZZUnimodality` | 86 | benzenoid 系统的 Clar（ZZ）多项式：catacondensed 系统的块图恒等式、对数凹性的无界失效、Darroch 众数界，以及无穷 pericondensed 族 |
-| `M4-W7-AlkaneConformationalAnalysis` | `OrganicAndInorganic/AlkaneConformationalAnalysis.lean` | 15 | Torsional potentials and Boltzmann populations of alkane rotamers |
-| `M4-W8-BensonGroupAdditivity` | `OrganicAndInorganic/BensonGroupAdditivity.lean` | 15 | Benson group additivity for ideal-gas thermochemistry |
-| `M4-W8-CarbocationHyperconjugationStability` | `OrganicAndInorganic/CarbocationHyperconjugationStability.lean` | 15 | Carbocation stability, hyperconjugation and substituent ordering |
-| `M4-W8-VSEPRGeometryPrediction` | `OrganicAndInorganic/VSEPRGeometryPrediction.lean` | 15 | Valence-shell electron-pair repulsion: steric-number classification and lone-pair ordering |
-| `M4-W4-CurtinHammettPrinciple` | `OrganicAndInorganic/CurtinHammettPrinciple.lean` | 15 | Curtin-Hammett principle: conformational pre-equilibrium and product ratio |
-| `M4-W14-CyclohexaneConformersAndAValues` | `OrganicAndInorganic/CyclohexaneConformersAndAValues.lean` | 15 | Cyclohexane conformers, ring flip and axial-equatorial free-energy differences |
-| `M4-W14-ProchiralityAndStereotopicFaces` | `OrganicAndInorganic/ProchiralityAndStereotopicFaces.lean` | 15 | Stereotopic relationships and prochirality by the replacement test |
-| `M4-W14-SN2WaldenInversion` | `OrganicAndInorganic/SN2WaldenInversion.lean` | 15 | Bimolecular nucleophilic substitution: backside attack and Walden inversion |
-| `M4-W14-E2AntiPeriplanarElimination` | `OrganicAndInorganic/E2AntiPeriplanarElimination.lean` | 15 | Stereoelectronic requirement for anti-periplanar E2 elimination |
-| `M4-W14-GrunwaldWinsteinSolventScale` | `OrganicAndInorganic/GrunwaldWinsteinSolventScale.lean` | 15 | Grunwald-Winstein solvolysis correlation and solvent ionising power |
-| `M4-W14-BellEvansPolanyiRelation` | `OrganicAndInorganic/BellEvansPolanyiRelation.lean` | 15 | Bell-Evans-Polanyi local linear free-energy relation |
-| `M4-W14-RadicalHalogenationSelectivity` | `OrganicAndInorganic/RadicalHalogenationSelectivity.lean` | 15 | Radical halogenation selectivity and the Hammond postulate |
-| `M4-W14-ChelateEffect` | `OrganicAndInorganic/ChelateEffect.lean` | 15 | Chelate and macrocyclic effects as translational-entropy effects |
-| `M4-W14-LigandSubstitutionMechanisms` | `OrganicAndInorganic/LigandSubstitutionMechanisms.lean` | 15 | Ligand substitution mechanisms and the trans effect in square-planar platinum(II) |
-| `M4-W15-HundsRulesTermSymbols` | `OrganicAndInorganic/HundsRulesTermSymbols.lean` | 15 | Hund's rules and term symbols from microstate counting |
-| `M4-W16-KineticIsotopeEffect` | `OrganicAndInorganic/KineticIsotopeEffect.lean` | 15 | Primary kinetic isotope effects from zero-point energy differences |
-| `M4-W16-HSABHardness` | `OrganicAndInorganic/HSABHardness.lean` | 15 | Absolute hardness, electrophilicity and the Parr-Pearson charge-transfer model |
-| `M4-W16-WadeMingosClusterRules` | `OrganicAndInorganic/WadeMingosClusterRules.lean` | 15 | Wade-Mingos rules for polyhedral boranes and carboranes |
-| `M4-W16-IrvingWilliamsSeries` | `OrganicAndInorganic/IrvingWilliamsSeries.lean` | 15 | Irving-Williams series: the double-humped 3d stability trend |
-| `M4-W17-FrontierOrbitalPerturbation` | `OrganicAndInorganic/FrontierOrbitalPerturbation.lean` | 15 | Frontier-orbital perturbation theory: gap, charge and electron-transfer control |
-| `M4-W17-JahnTellerTheorem` | `OrganicAndInorganic/JahnTellerTheorem.lean` | 15 | Jahn-Teller theorem: spontaneous symmetry breaking of orbitally degenerate states |
-| `M4-W18-CycloadditionSigmatropicRules` | `OrganicAndInorganic/CycloadditionSigmatropicRules.lean` | 15 | Woodward-Hoffmann rules for cycloadditions and sigmatropic shifts |
-| `M4-W18-OrganometallicCatalyticCycle` | `OrganicAndInorganic/OrganometallicCatalyticCycle.lean` | 15 | Catalytic-cycle mass balance, turnover frequency and thermodynamic consistency |
+| `M4-W7-AlkaneConformationalAnalysis` | `OrganicAndInorganic/AlkaneConformationalAnalysis.lean` | 15 | 烷烃旋转异构体的扭转势与 Boltzmann 布居 |
+| `M4-W8-BensonGroupAdditivity` | `OrganicAndInorganic/BensonGroupAdditivity.lean` | 15 | 理想气体热化学的 Benson 基团加和法 |
+| `M4-W8-CarbocationHyperconjugationStability` | `OrganicAndInorganic/CarbocationHyperconjugationStability.lean` | 15 | 碳正离子稳定性、超共轭与取代基排序 |
+| `M4-W8-VSEPRGeometryPrediction` | `OrganicAndInorganic/VSEPRGeometryPrediction.lean` | 15 | 价层电子对互斥理论：空间构型数分类与孤对电子排布 |
+| `M4-W4-CurtinHammettPrinciple` | `OrganicAndInorganic/CurtinHammettPrinciple.lean` | 15 | Curtin-Hammett 原理：构象预平衡与产物比 |
+| `M4-W14-CyclohexaneConformersAndAValues` | `OrganicAndInorganic/CyclohexaneConformersAndAValues.lean` | 15 | 环己烷构象、环翻转与直立-平伏自由能差 |
+| `M4-W14-ProchiralityAndStereotopicFaces` | `OrganicAndInorganic/ProchiralityAndStereotopicFaces.lean` | 15 | 立位关系与由取代试验判定的前手性 |
+| `M4-W14-SN2WaldenInversion` | `OrganicAndInorganic/SN2WaldenInversion.lean` | 15 | 双分子亲核取代：背面进攻与 Walden 构型翻转 |
+| `M4-W14-E2AntiPeriplanarElimination` | `OrganicAndInorganic/E2AntiPeriplanarElimination.lean` | 15 | 反式共平面 E2 消除的立体电子要求 |
+| `M4-W14-GrunwaldWinsteinSolventScale` | `OrganicAndInorganic/GrunwaldWinsteinSolventScale.lean` | 15 | Grunwald-Winstein 溶剂解相关关系与溶剂电离能力 |
+| `M4-W14-BellEvansPolanyiRelation` | `OrganicAndInorganic/BellEvansPolanyiRelation.lean` | 15 | Bell-Evans-Polanyi 局部线性自由能关系 |
+| `M4-W14-RadicalHalogenationSelectivity` | `OrganicAndInorganic/RadicalHalogenationSelectivity.lean` | 15 | 自由基卤代的选择性与 Hammond 假设 |
+| `M4-W14-ChelateEffect` | `OrganicAndInorganic/ChelateEffect.lean` | 15 | 作为平动熵效应的螯合效应与大环效应 |
+| `M4-W14-LigandSubstitutionMechanisms` | `OrganicAndInorganic/LigandSubstitutionMechanisms.lean` | 15 | 平面四方铂(II) 的配体取代机理与反位效应 |
+| `M4-W15-HundsRulesTermSymbols` | `OrganicAndInorganic/HundsRulesTermSymbols.lean` | 15 | 由微观状态计数得到的 Hund 规则与谱项符号 |
+| `M4-W16-KineticIsotopeEffect` | `OrganicAndInorganic/KineticIsotopeEffect.lean` | 15 | 由零点能差得到的一级动力学同位素效应 |
+| `M4-W16-HSABHardness` | `OrganicAndInorganic/HSABHardness.lean` | 15 | 绝对硬度、亲电性与 Parr-Pearson 电荷转移模型 |
+| `M4-W16-WadeMingosClusterRules` | `OrganicAndInorganic/WadeMingosClusterRules.lean` | 15 | 多面体硼烷与碳硼烷的 Wade-Mingos 规则 |
+| `M4-W16-IrvingWilliamsSeries` | `OrganicAndInorganic/IrvingWilliamsSeries.lean` | 15 | Irving-Williams 序列：3d 稳定性的双峰趋势 |
+| `M4-W17-FrontierOrbitalPerturbation` | `OrganicAndInorganic/FrontierOrbitalPerturbation.lean` | 15 | 前线轨道微扰理论：能隙、电荷与电子转移控制 |
+| `M4-W17-JahnTellerTheorem` | `OrganicAndInorganic/JahnTellerTheorem.lean` | 15 | Jahn-Teller 定理：轨道简并态的自发对称破缺 |
+| `M4-W18-CycloadditionSigmatropicRules` | `OrganicAndInorganic/CycloadditionSigmatropicRules.lean` | 15 | 环加成与 σ 迁移的 Woodward-Hoffmann 规则 |
+| `M4-W18-OrganometallicCatalyticCycle` | `OrganicAndInorganic/OrganometallicCatalyticCycle.lean` | 15 | 催化循环的质量衡算、转换频率与热力学一致性 |
 
 *假设。* 轮烯环平面且刚性，电子独立，最近邻耦合均匀，无 Jahn–Teller 畸变；闭式 Hückel 谱是模型数据，采用化学惯例 $\beta < 0$，每个空间轨道容纳两个电子，简并本身不选定某个多电子组态。电环化分析假设端基 $p_z$ 轴平行、同旋 $C_2$ 轴位于分子平面内、异旋镜面与之垂直，且这些对称操作都平分成键或断键的键；正端基重叠定义成键，热反应取 HOMO，光化学情形把一电子提升到下一轨道。晶体场：理想场把五个 $d$ 轨道劈裂为**三重简并与二重简并的两组轨道**；八面体与四面体分裂参量相互独立；壳层至多容纳十个电子，同一简并组内电子先占据不同轨道再配对，任一种自旋构型下每对电子的配对代价相同。18 电子计数采用每个配体提供两个电子、金属贡献其 $d$ 电子的模型。
 
@@ -470,26 +470,26 @@
 | `M3-Chromatography` | `AnalyticalChemistry/Chromatography.lean` | 18 | van Deemter 板高在 $u_{\mathrm{opt}} = \sqrt{B/C}$ 取唯一最小 $A + 2\sqrt{BC}$；Purnell 分辨率的单调性 |
 | `M4-W1-SolubilityProductPrecipitation` | `AnalyticalChemistry/SolubilityProductPrecipitation.lean` | 22 | 溶度积平衡、同离子凸性与选择性沉淀判据 |
 | `M4-W3-UncertaintyPropagation` | `AnalyticalChemistry/UncertaintyPropagation.lean` | 15 | 一阶不确定度传播：导出方差为偏导平方项之和、对输入不确定度单调，以及乘积与商形式的相对误差 |
-| `M4-W6-ConductometricTitration` | `AnalyticalChemistry/ConductometricTitration.lean` | 15 | Conductometric titration and breakpoint identification |
-| `M4-W6-DetectionLimitsFiguresOfMerit` | `AnalyticalChemistry/DetectionLimitsFiguresOfMerit.lean` | 15 | Detection limits and figures of merit for a linear calibration |
-| `M4-W6-KineticMethodsOfAnalysis` | `AnalyticalChemistry/KineticMethodsOfAnalysis.lean` | 15 | Kinetic methods of analysis: initial-rate and fixed-time determinations |
-| `M4-W7-QualityControlCharts` | `AnalyticalChemistry/QualityControlCharts.lean` | 15 | Statistical quality control charts for analytical measurement |
-| `M4-W7-RedoxIndicatorTransition` | `AnalyticalChemistry/RedoxIndicatorTransition.lean` | 15 | Redox indicator transition ranges and end-point detection |
-| `M4-W10-MethodValidationStatistics` | `AnalyticalChemistry/MethodValidationStatistics.lean` | 15 | Statistical comparison of analytical methods: bias, precision and outliers |
-| `M4-W10-PhotometricErrorPropagation` | `AnalyticalChemistry/PhotometricErrorPropagation.lean` | 15 | Photometric error propagation and the optimum transmittance |
-| `M4-W10-StandardAdditionAndInternalStandard` | `AnalyticalChemistry/StandardAdditionAndInternalStandard.lean` | 15 | Standard addition and internal standardization |
-| `M4-W10-WeightedCalibrationRegression` | `AnalyticalChemistry/WeightedCalibrationRegression.lean` | 15 | Weighted least squares for heteroscedastic calibration |
-| `M4-W11-ComplexometricAndRedoxTitration` | `AnalyticalChemistry/ComplexometricAndRedoxTitration.lean` | 15 | Complexometric and redox titration feasibility |
-| `M4-W11-IonSelectiveElectrodeSelectivity` | `AnalyticalChemistry/IonSelectiveElectrodeSelectivity.lean` | 15 | Ion-selective electrode response and Nikolsky-Eisenman selectivity |
-| `M4-W11-SolventExtractionDistribution` | `AnalyticalChemistry/SolventExtractionDistribution.lean` | 15 | Solvent extraction, distribution ratios and multiple-stage extraction |
-| `M4-W11-IsotopeDilutionMassSpectrometry` | `AnalyticalChemistry/IsotopeDilutionMassSpectrometry.lean` | 15 | Isotope dilution mass spectrometry and optimum blend isotope ratio |
-| `M4-W11-SignalAveragingAndFiltering` | `AnalyticalChemistry/SignalAveragingAndFiltering.lean` | 15 | Signal averaging, filtering and the matched filter |
-| `M4-W11-CoulometricAnalysis` | `AnalyticalChemistry/CoulometricAnalysis.lean` | 15 | Coulometric analysis and Faraday's law |
-| `M4-W15-PolyproticSpeciationAndTitration` | `AnalyticalChemistry/PolyproticSpeciationAndTitration.lean` | 15 | Polyprotic acid speciation, charge balance and titration curves |
-| `M4-W15-IsotopePatternMassSpectrometry` | `AnalyticalChemistry/IsotopePatternMassSpectrometry.lean` | 15 | Isotope patterns in mass spectrometry |
-| `M4-W16-FourierTransformInstrumentation` | `AnalyticalChemistry/FourierTransformInstrumentation.lean` | 15 | Fourier-transform instrumentation: sampling, resolution and apodization |
-| `M4-W16-PrincipalComponentCalibration` | `AnalyticalChemistry/PrincipalComponentCalibration.lean` | 15 | Principal-component calibration and low-rank approximation |
-| `M5-W24-ActivityCoefficientsDebyeHuckel` | `AnalyticalChemistry/ActivityCoefficientsDebyeHuckel.lean` | 26 | Extended Debye-Huckel finite-ion-size activity corrections |
+| `M4-W6-ConductometricTitration` | `AnalyticalChemistry/ConductometricTitration.lean` | 15 | 电导滴定与折点识别 |
+| `M4-W6-DetectionLimitsFiguresOfMerit` | `AnalyticalChemistry/DetectionLimitsFiguresOfMerit.lean` | 15 | 线性校准的检出限与品质因数 |
+| `M4-W6-KineticMethodsOfAnalysis` | `AnalyticalChemistry/KineticMethodsOfAnalysis.lean` | 15 | 动力学分析法：初速率法与固定时间法 |
+| `M4-W7-QualityControlCharts` | `AnalyticalChemistry/QualityControlCharts.lean` | 15 | 分析测量的统计质量控制图 |
+| `M4-W7-RedoxIndicatorTransition` | `AnalyticalChemistry/RedoxIndicatorTransition.lean` | 15 | 氧化还原指示剂的变色范围与终点检测 |
+| `M4-W10-MethodValidationStatistics` | `AnalyticalChemistry/MethodValidationStatistics.lean` | 15 | 分析方法的统计比较：偏倚、精密度与离群值 |
+| `M4-W10-PhotometricErrorPropagation` | `AnalyticalChemistry/PhotometricErrorPropagation.lean` | 15 | 光度法的误差传播与最佳透射率 |
+| `M4-W10-StandardAdditionAndInternalStandard` | `AnalyticalChemistry/StandardAdditionAndInternalStandard.lean` | 15 | 标准加入法与内标法 |
+| `M4-W10-WeightedCalibrationRegression` | `AnalyticalChemistry/WeightedCalibrationRegression.lean` | 15 | 异方差校准的加权最小二乘 |
+| `M4-W11-ComplexometricAndRedoxTitration` | `AnalyticalChemistry/ComplexometricAndRedoxTitration.lean` | 15 | 配位滴定与氧化还原滴定的可行性 |
+| `M4-W11-IonSelectiveElectrodeSelectivity` | `AnalyticalChemistry/IonSelectiveElectrodeSelectivity.lean` | 15 | 离子选择电极响应与 Nikolsky-Eisenman 选择性 |
+| `M4-W11-SolventExtractionDistribution` | `AnalyticalChemistry/SolventExtractionDistribution.lean` | 15 | 溶剂萃取、分配比与多级萃取 |
+| `M4-W11-IsotopeDilutionMassSpectrometry` | `AnalyticalChemistry/IsotopeDilutionMassSpectrometry.lean` | 15 | 同位素稀释质谱法与最佳混合同位素比 |
+| `M4-W11-SignalAveragingAndFiltering` | `AnalyticalChemistry/SignalAveragingAndFiltering.lean` | 15 | 信号平均、滤波与匹配滤波器 |
+| `M4-W11-CoulometricAnalysis` | `AnalyticalChemistry/CoulometricAnalysis.lean` | 15 | 库仑分析与 Faraday 定律 |
+| `M4-W15-PolyproticSpeciationAndTitration` | `AnalyticalChemistry/PolyproticSpeciationAndTitration.lean` | 15 | 多元酸的物种分布、电荷平衡与滴定曲线 |
+| `M4-W15-IsotopePatternMassSpectrometry` | `AnalyticalChemistry/IsotopePatternMassSpectrometry.lean` | 15 | 质谱中的同位素分布模式 |
+| `M4-W16-FourierTransformInstrumentation` | `AnalyticalChemistry/FourierTransformInstrumentation.lean` | 15 | Fourier 变换仪器：采样、分辨率与切趾 |
+| `M4-W16-PrincipalComponentCalibration` | `AnalyticalChemistry/PrincipalComponentCalibration.lean` | 15 | 主成分校准与低秩近似 |
+| `M5-W24-ActivityCoefficientsDebyeHuckel` | `AnalyticalChemistry/ActivityCoefficientsDebyeHuckel.lean` | 26 | 考虑有限离子尺寸的扩展 Debye-Hückel 活度修正 |
 
 *假设。* 浓度代表固定标准尺度下理想稀溶液中的活度；分析酸浓度在 pH 变化时保持不变，因此不建模滴定剂稀释，电荷平衡含自由氢离子。Beer–Lambert 假设无相互作用、无荧光、无散射，光程严格为正。色谱假设 $A \ge 0$、$B, C > 0$、$u > 0$。
 
@@ -505,27 +505,27 @@
 | `M3-QSSA` | `Biochemistry/QSSA.lean` | 24 | Michaelis–Menten 守恒与 Segel–Slemrod 非渐近误差界：以复合物浓度相对准稳态曲线 $c = c_{\mathrm{QSS}}(s)$ 的偏差（该曲线上复合物生成速率为零）为对象，用区间比较估计界定瞬态与强制分量，不取奇异极限 |
 | `M4-W1-HaldaneRelationReversibleKinetics` | `Biochemistry/HaldaneRelationReversibleKinetics.lean` | 22 | 可逆酶动力学、细致平衡与 Haldane 关系 |
 | `M4-W3-TwoStateProteinFolding` | `Biochemistry/TwoStateProteinFolding.lean` | 15 | 两态折叠：由平衡常数给出折叠分数，随折叠自由能与变性剂递减且中点在自由能为零处，van 't Hoff 斜率等于量热焓 |
-| `M4-W6-DegreeOfReductionBalance` | `Biochemistry/DegreeOfReductionBalance.lean` | 15 | Degree of reduction and theoretical biomass yields |
-| `M4-W6-OsmoticVirial` | `Biochemistry/OsmoticVirial.lean` | 15 | Osmotic virial expansion for protein solutions |
-| `M4-W7-ProteinChargeIsoelectricPoint` | `Biochemistry/ProteinChargeIsoelectricPoint.lean` | 15 | Net protein charge, buffering and the isoelectric point |
-| `M4-W6-ScatchardAnalysis` | `Biochemistry/ScatchardAnalysis.lean` | 15 | Scatchard transformation and its statistical limitations |
-| `M4-W11-ProteinLigandBindingAdair` | `Biochemistry/ProteinLigandBindingAdair.lean` | 15 | Binding polynomials, Adair equation and the Hill coefficient |
-| `M4-W11-EnergyChargeCoupling` | `Biochemistry/EnergyChargeCoupling.lean` | 15 | Adenylate energy charge and thermodynamic coupling |
-| `M4-W11-NucleicAcidMelting` | `Biochemistry/NucleicAcidMelting.lean` | 15 | Nucleic acid melting, nearest-neighbour additivity and hybridisation |
-| `M4-W11-ProtonMotiveForce` | `Biochemistry/ProtonMotiveForce.lean` | 15 | Chemiosmotic coupling and the proton motive force |
-| `M4-W11-SequenceAlignmentOptimality` | `Biochemistry/SequenceAlignmentOptimality.lean` | 15 | Optimality of dynamic programming for sequence alignment |
-| `M4-W11-EnzymeTemperatureOptimum` | `Biochemistry/EnzymeTemperatureOptimum.lean` | 15 | Enzyme temperature optima from Arrhenius activation and thermal inactivation |
-| `M4-W11-PhotosyntheticQuantumRequirement` | `Biochemistry/PhotosyntheticQuantumRequirement.lean` | 15 | Z-scheme stoichiometry and the thermodynamic photon requirement of photosynthesis |
-| `M4-W11-PHRateProfile` | `Biochemistry/PHRateProfile.lean` | 15 | pH-rate profiles and active-site ionisation |
-| `M4-W15-AllostericMWCModel` | `Biochemistry/AllostericMWCModel.lean` | 15 | The Monod-Wyman-Changeux two-state allosteric model |
-| `M4-W15-MetabolicControlAnalysis` | `Biochemistry/MetabolicControlAnalysis.lean` | 15 | Metabolic control analysis: summation and connectivity theorems |
-| `M4-W15-MembranePotentialGHK` | `Biochemistry/MembranePotentialGHK.lean` | 15 | Electrochemical potentials and the Goldman-Hodgkin-Katz equation |
-| `M4-W15-ZeroOrderUltrasensitivity` | `Biochemistry/ZeroOrderUltrasensitivity.lean` | 15 | Zero-order ultrasensitivity in covalent modification cycles |
-| `M4-W15-WymanLinkage` | `Biochemistry/WymanLinkage.lean` | 15 | Wyman linkage relations between ligand and effector binding |
-| `M4-W15-KineticProofreading` | `Biochemistry/KineticProofreading.lean` | 15 | Kinetic proofreading and the energetic cost of fidelity |
-| `M4-W16-BisubstrateKinetics` | `Biochemistry/BisubstrateKinetics.lean` | 15 | Bisubstrate kinetics and mechanism discrimination |
-| `M4-W16-PathwayThermodynamicFeasibility` | `Biochemistry/PathwayThermodynamicFeasibility.lean` | 15 | Thermodynamic feasibility of steady-state pathway fluxes |
-| `M5-W28-EnzymeInhibitionKinetics` | `Biochemistry/EnzymeInhibitionKinetics.lean` | 21 | Uncompetitive, mixed enzyme inhibition and Dixon-plot diagnostics |
+| `M4-W6-DegreeOfReductionBalance` | `Biochemistry/DegreeOfReductionBalance.lean` | 15 | 还原度与理论生物质产率 |
+| `M4-W6-OsmoticVirial` | `Biochemistry/OsmoticVirial.lean` | 15 | 蛋白质溶液的渗透维里展开 |
+| `M4-W7-ProteinChargeIsoelectricPoint` | `Biochemistry/ProteinChargeIsoelectricPoint.lean` | 15 | 蛋白质净电荷、缓冲作用与等电点 |
+| `M4-W6-ScatchardAnalysis` | `Biochemistry/ScatchardAnalysis.lean` | 15 | Scatchard 变换及其统计局限 |
+| `M4-W11-ProteinLigandBindingAdair` | `Biochemistry/ProteinLigandBindingAdair.lean` | 15 | 结合多项式、Adair 方程与 Hill 系数 |
+| `M4-W11-EnergyChargeCoupling` | `Biochemistry/EnergyChargeCoupling.lean` | 15 | 腺苷酸能荷与热力学耦合 |
+| `M4-W11-NucleicAcidMelting` | `Biochemistry/NucleicAcidMelting.lean` | 15 | 核酸熔解、最近邻加和性与杂交 |
+| `M4-W11-ProtonMotiveForce` | `Biochemistry/ProtonMotiveForce.lean` | 15 | 化学渗透耦合与质子动势 |
+| `M4-W11-SequenceAlignmentOptimality` | `Biochemistry/SequenceAlignmentOptimality.lean` | 15 | 序列比对中动态规划的最优性 |
+| `M4-W11-EnzymeTemperatureOptimum` | `Biochemistry/EnzymeTemperatureOptimum.lean` | 15 | 由 Arrhenius 活化与热失活给出的酶最适温度 |
+| `M4-W11-PhotosyntheticQuantumRequirement` | `Biochemistry/PhotosyntheticQuantumRequirement.lean` | 15 | Z 方案的化学计量与光合作用的热力学光子需求 |
+| `M4-W11-PHRateProfile` | `Biochemistry/PHRateProfile.lean` | 15 | pH-速率曲线与活性位电离 |
+| `M4-W15-AllostericMWCModel` | `Biochemistry/AllostericMWCModel.lean` | 15 | Monod-Wyman-Changeux 两态别构模型 |
+| `M4-W15-MetabolicControlAnalysis` | `Biochemistry/MetabolicControlAnalysis.lean` | 15 | 代谢控制分析：加和定理与连接定理 |
+| `M4-W15-MembranePotentialGHK` | `Biochemistry/MembranePotentialGHK.lean` | 15 | 电化学势与 Goldman-Hodgkin-Katz 方程 |
+| `M4-W15-ZeroOrderUltrasensitivity` | `Biochemistry/ZeroOrderUltrasensitivity.lean` | 15 | 共价修饰循环中的零级超敏感 |
+| `M4-W15-WymanLinkage` | `Biochemistry/WymanLinkage.lean` | 15 | 配体结合与效应物结合之间的 Wyman 联系关系 |
+| `M4-W15-KineticProofreading` | `Biochemistry/KineticProofreading.lean` | 15 | 动力学校对与保真度的能量代价 |
+| `M4-W16-BisubstrateKinetics` | `Biochemistry/BisubstrateKinetics.lean` | 15 | 双底物动力学与机理判别 |
+| `M4-W16-PathwayThermodynamicFeasibility` | `Biochemistry/PathwayThermodynamicFeasibility.lean` | 15 | 稳态通路通量的热力学可行性 |
+| `M5-W28-EnzymeInhibitionKinetics` | `Biochemistry/EnzymeInhibitionKinetics.lean` | 21 | 反竞争性与混合型酶抑制及 Dixon 图诊断 |
 
 *假设。* 稳态通量分析假设固定化学计量矩阵与有限通量界；不可逆性正是通量锥为尖的条件，热力学环路律过滤仍是开放项。QSSA 带显式速率与初值正性，不假设小参数。
 
@@ -539,24 +539,24 @@
 | `M3-DecayChains` | `NuclearAndRadiochemistry/DecayChains.lean` | 23 | 母体、一个放射性子体与稳定终端子体的显式 Bateman 解（异速率与等速率两种情形）、非负性、串级链总核素守恒、子体峰值与活度比、暂态与长期平衡极限 |
 | `M3-IsotopeAndStability` | `NuclearAndRadiochemistry/IsotopeAndStability.lean` | 18 | Bethe–Weizsäcker 同量异位质量作为 $Z$ 的严格凸二次型与唯一最稳电荷；Rayleigh 分馏 $R/R_0 = f^{\alpha-1}$ 及由符号决定的单调性；谐振零点动力学同位素效应 $k_H/k_D > 1$ 及高温极限 $\omega_H/\omega_D$ |
 | `M4-W2-RadiocarbonDating` | `NuclearAndRadiochemistry/RadiocarbonDating.lean` | 15 | 放射性碳活度的衰减、年龄由平均寿命乘活度比对数给出（含半衰期特例）、破坏单射性的校正曲线平台，以及年龄不确定度的线性传播 |
-| `M4-W7-PositronAnnihilationPairProduction` | `NuclearAndRadiochemistry/PositronAnnihilationPairProduction.lean` | 15 | Positron annihilation and pair production thresholds |
-| `M4-W7-RadiationAttenuation` | `NuclearAndRadiochemistry/RadiationAttenuation.lean` | 15 | Exponential attenuation, half-value layers and mean free path |
-| `M4-W7-RadiationDoseShielding` | `NuclearAndRadiochemistry/RadiationDoseShielding.lean` | 15 | Radiation dose quantities and shielding estimators |
-| `M4-W7-RadiochemicalYield` | `NuclearAndRadiochemistry/RadiochemicalYield.lean` | 15 | Radiochemical yield, carrier and specific activity |
-| `M4-W13-BetaDecayEnergetics` | `NuclearAndRadiochemistry/BetaDecayEnergetics.lean` | 15 | Beta-decay energetics and the competition with electron capture |
-| `M4-W13-ComptonScatteringKinematics` | `NuclearAndRadiochemistry/ComptonScatteringKinematics.lean` | 15 | Compton scattering kinematics and energy transfer |
-| `M4-W13-NuclearFissionEnergetics` | `NuclearAndRadiochemistry/NuclearFissionEnergetics.lean` | 15 | Fission energetics and the fissility parameter |
-| `M4-W13-RadioactiveCountingStatistics` | `NuclearAndRadiochemistry/RadioactiveCountingStatistics.lean` | 15 | Counting statistics and dead-time models in radioactivity measurement |
-| `M4-W4-ReactionQValueThreshold` | `NuclearAndRadiochemistry/ReactionQValueThreshold.lean` | 15 | Reaction Q values, thresholds and centre-of-mass energy |
-| `M4-W14-NeutronActivationAnalysis` | `NuclearAndRadiochemistry/NeutronActivationAnalysis.lean` | 15 | Neutron activation analysis and saturation factors |
-| `M4-W14-IsochronDating` | `NuclearAndRadiochemistry/IsochronDating.lean` | 15 | Isochron dating and age extraction from isotope ratios |
-| `M4-W14-DecayHeat` | `NuclearAndRadiochemistry/DecayHeat.lean` | 15 | Decay heat after shutdown and the Way-Wigner approximation |
-| `M4-W14-FissionProductYields` | `NuclearAndRadiochemistry/FissionProductYields.lean` | 15 | Fission product yields: normalisation and mass distribution |
-| `M4-W15-BetheWeizsackerMassFormula` | `NuclearAndRadiochemistry/BetheWeizsackerMassFormula.lean` | 15 | The Bethe-Weizsacker semi-empirical mass formula and beta stability |
-| `M4-W18-AlphaDecayGamowTheory` | `NuclearAndRadiochemistry/AlphaDecayGamowTheory.lean` | 15 | Alpha decay and the Gamow tunnelling theory |
-| `M4-W18-DeuteronBoundState` | `NuclearAndRadiochemistry/DeuteronBoundState.lean` | 15 | The deuteron as a square-well bound state |
-| `M4-W18-NuclearShellModel` | `NuclearAndRadiochemistry/NuclearShellModel.lean` | 15 | Nuclear shell model and the magic numbers |
-| `M4-W18-MossbauerRecoilFreeFraction` | `NuclearAndRadiochemistry/MossbauerRecoilFreeFraction.lean` | 15 | Recoil energy and the Mossbauer recoilless fraction |
+| `M4-W7-PositronAnnihilationPairProduction` | `NuclearAndRadiochemistry/PositronAnnihilationPairProduction.lean` | 15 | 正电子湮没与电子对产生阈值 |
+| `M4-W7-RadiationAttenuation` | `NuclearAndRadiochemistry/RadiationAttenuation.lean` | 15 | 指数衰减、半值层与平均自由程 |
+| `M4-W7-RadiationDoseShielding` | `NuclearAndRadiochemistry/RadiationDoseShielding.lean` | 15 | 辐射剂量量与被屏蔽估计量 |
+| `M4-W7-RadiochemicalYield` | `NuclearAndRadiochemistry/RadiochemicalYield.lean` | 15 | 放射化学产额、载体与比活度 |
+| `M4-W13-BetaDecayEnergetics` | `NuclearAndRadiochemistry/BetaDecayEnergetics.lean` | 15 | β 衰变的能量学及其与电子俘获的竞争 |
+| `M4-W13-ComptonScatteringKinematics` | `NuclearAndRadiochemistry/ComptonScatteringKinematics.lean` | 15 | Compton 散射的运动学与能量转移 |
+| `M4-W13-NuclearFissionEnergetics` | `NuclearAndRadiochemistry/NuclearFissionEnergetics.lean` | 15 | 裂变能量学与可裂变参数 |
+| `M4-W13-RadioactiveCountingStatistics` | `NuclearAndRadiochemistry/RadioactiveCountingStatistics.lean` | 15 | 放射性测量中的计数统计与死时间模型 |
+| `M4-W4-ReactionQValueThreshold` | `NuclearAndRadiochemistry/ReactionQValueThreshold.lean` | 15 | 核反应 Q 值、阈能与质心系能量 |
+| `M4-W14-NeutronActivationAnalysis` | `NuclearAndRadiochemistry/NeutronActivationAnalysis.lean` | 15 | 中子活化分析与饱和因子 |
+| `M4-W14-IsochronDating` | `NuclearAndRadiochemistry/IsochronDating.lean` | 15 | 等时线定年与由同位素比提取年龄 |
+| `M4-W14-DecayHeat` | `NuclearAndRadiochemistry/DecayHeat.lean` | 15 | 停堆后的衰变热与 Way-Wigner 近似 |
+| `M4-W14-FissionProductYields` | `NuclearAndRadiochemistry/FissionProductYields.lean` | 15 | 裂变产物产额：归一化与质量分布 |
+| `M4-W15-BetheWeizsackerMassFormula` | `NuclearAndRadiochemistry/BetheWeizsackerMassFormula.lean` | 15 | Bethe-Weizsäcker 半经验质量公式与 β 稳定性 |
+| `M4-W18-AlphaDecayGamowTheory` | `NuclearAndRadiochemistry/AlphaDecayGamowTheory.lean` | 15 | α 衰变与 Gamow 隧穿理论 |
+| `M4-W18-DeuteronBoundState` | `NuclearAndRadiochemistry/DeuteronBoundState.lean` | 15 | 作为方势阱束缚态的氘核 |
+| `M4-W18-NuclearShellModel` | `NuclearAndRadiochemistry/NuclearShellModel.lean` | 15 | 核壳层模型与幻数 |
+| `M4-W18-MossbauerRecoilFreeFraction` | `NuclearAndRadiochemistry/MossbauerRecoilFreeFraction.lean` | 15 | 反冲能与 Mössbauer 无反冲分数 |
 
 *假设。* 每次衰变为一阶、常数正速率，且恰好产生一个下一物种核；链封闭，无活化或外部源。质量公式为省略对能项的平滑球形液滴；唯一性陈述对实数 $Z$ 量化，配套的整数结果把整数极小定位在该电荷的取下整或上取整，因此相邻整数可能并列。Rayleigh 分馏假设瞬时平衡与常数正分馏因子。KIE 使用含零点能的完整单模谐振配分函数，旁观模式相消。
 
@@ -570,30 +570,30 @@
 | `M3-Equivariance` | `ComputationalChemistry/Equivariance.lean` | 7 | 对平移与 $O(3)$ 不变的势能面，保守力场 $O(3)$ 等变，且净力 $\sum_i F_i = 0$、净力矩 $\sum_i r_i \times F_i = 0$ |
 | `M3-MolecularDynamics` | `ComputationalChemistry/MolecularDynamics.lean` | 13 | Velocity Verlet 的 kick–drift–kick 分解：精确时间可逆、辛性 $D\Phi^\top J D\Phi = J$、Jacobian 行列式为 1（Liouville 保体积），以及在谐振子且步长满足 $h^2 k < 4m$ 时的守恒影子能量与全时能量误差界 |
 | `M4-W2-ConformationalAveraging` | `ComputationalChemistry/ConformationalAveraging.lean` | 15 | 正且归一的 Boltzmann 构象权重、系综平均与配分函数的界、自由能界及均匀能量平移下的加性规律，以及高能构象贡献的衰减 |
-| `M4-W6-MolecularMechanicsForceField` | `ComputationalChemistry/MolecularMechanicsForceField.lean` | 15 | Molecular-mechanics force fields and bonded topology |
-| `M4-W9-PopulationAnalysis` | `ComputationalChemistry/PopulationAnalysis.lean` | 15 | Population analysis and charge partitioning |
-| `M4-W12-GeometryOptimization` | `ComputationalChemistry/GeometryOptimization.lean` | 15 | Potential-energy-surface optimisation and Hessian classification |
-| `M4-W12-NormalModesThermochemistry` | `ComputationalChemistry/NormalModesThermochemistry.lean` | 15 | Normal modes, zero-point energy and harmonic thermochemistry |
-| `M4-W12-MetropolisMonteCarlo` | `ComputationalChemistry/MetropolisMonteCarlo.lean` | 15 | Metropolis Monte Carlo sampling and detailed balance |
-| `M4-W12-KernelMachineLearningPotentials` | `ComputationalChemistry/KernelMachineLearningPotentials.lean` | 15 | Kernel regression and machine-learned potential-energy surfaces |
-| `M4-W12-ImplicitSolvationContinuum` | `ComputationalChemistry/ImplicitSolvationContinuum.lean` | 15 | Continuum implicit solvation: Born and generalised Born models |
-| `M4-W12-GraphCanonicalization` | `ComputationalChemistry/GraphCanonicalization.lean` | 15 | Molecular graph canonicalisation and colour refinement |
-| `M4-W12-DistanceGeometryEmbedding` | `ComputationalChemistry/DistanceGeometryEmbedding.lean` | 15 | Distance geometry and bound smoothing for conformer generation |
-| `M4-W12-BasisSetSuperpositionError` | `ComputationalChemistry/BasisSetSuperpositionError.lean` | 15 | Basis-set superposition error and counterpoise correction |
-| `M4-W12-NudgedElasticBand` | `ComputationalChemistry/NudgedElasticBand.lean` | 15 | Nudged elastic band and climbing-image transition-state search |
-| `M4-W12-QMMMEnergyPartitioning` | `ComputationalChemistry/QMMMEnergyPartitioning.lean` | 15 | Quantum-mechanics/molecular-mechanics energy partitioning |
-| `M4-W15-GaussianIntegrals` | `ComputationalChemistry/GaussianIntegrals.lean` | 15 | Gaussian basis functions and analytic integral evaluation |
-| `M4-W17-HartreeFockSCF` | `ComputationalChemistry/HartreeFockSCF.lean` | 15 | Hartree-Fock theory and the Roothaan-Hall self-consistent field equations |
-| `M4-W17-ConfigurationInteraction` | `ComputationalChemistry/ConfigurationInteraction.lean` | 15 | Configuration interaction and the variational determinant expansion |
-| `M4-W17-MollerPlessetPerturbation` | `ComputationalChemistry/MollerPlessetPerturbation.lean` | 15 | Second-order Moller-Plesset perturbation theory |
-| `M4-W17-CoupledClusterExponential` | `ComputationalChemistry/CoupledClusterExponential.lean` | 15 | Coupled-cluster theory and the exponential ansatz |
-| `M4-W17-KohnShamDensityFunctional` | `ComputationalChemistry/KohnShamDensityFunctional.lean` | 15 | Kohn-Sham density functional theory and Janak's theorem |
-| `M4-W17-AlchemicalFreeEnergy` | `ComputationalChemistry/AlchemicalFreeEnergy.lean` | 15 | Alchemical free-energy estimators: perturbation, integration and Jarzynski |
-| `M4-W17-UmbrellaSamplingWHAM` | `ComputationalChemistry/UmbrellaSamplingWHAM.lean` | 15 | Umbrella sampling, weighted histogram analysis and optimal reweighting |
-| `M4-W17-PeriodicBoundaryEwald` | `ComputationalChemistry/PeriodicBoundaryEwald.lean` | 15 | Periodic boundary conditions and Ewald summation |
-| `M4-W17-ThermostatsAndBarostats` | `ComputationalChemistry/ThermostatsAndBarostats.lean` | 15 | Thermostats, barostats and canonical sampling |
-| `M4-W17-VariationalQuantumMonteCarlo` | `ComputationalChemistry/VariationalQuantumMonteCarlo.lean` | 15 | Variational and diffusion quantum Monte Carlo |
-| `M4-W17-TensorNetworkDMRG` | `ComputationalChemistry/TensorNetworkDMRG.lean` | 15 | Matrix product states and the density matrix renormalisation group |
+| `M4-W6-MolecularMechanicsForceField` | `ComputationalChemistry/MolecularMechanicsForceField.lean` | 15 | 分子力学力场与键合拓扑 |
+| `M4-W9-PopulationAnalysis` | `ComputationalChemistry/PopulationAnalysis.lean` | 15 | 布居分析与电荷划分 |
+| `M4-W12-GeometryOptimization` | `ComputationalChemistry/GeometryOptimization.lean` | 15 | 势能面优化与 Hessian 分类 |
+| `M4-W12-NormalModesThermochemistry` | `ComputationalChemistry/NormalModesThermochemistry.lean` | 15 | 简正模式、零点能与谐振热化学 |
+| `M4-W12-MetropolisMonteCarlo` | `ComputationalChemistry/MetropolisMonteCarlo.lean` | 15 | Metropolis Monte Carlo 采样与细致平衡 |
+| `M4-W12-KernelMachineLearningPotentials` | `ComputationalChemistry/KernelMachineLearningPotentials.lean` | 15 | 核回归与机器学习势能面 |
+| `M4-W12-ImplicitSolvationContinuum` | `ComputationalChemistry/ImplicitSolvationContinuum.lean` | 15 | 连续介质隐式溶剂化：Born 与广义 Born 模型 |
+| `M4-W12-GraphCanonicalization` | `ComputationalChemistry/GraphCanonicalization.lean` | 15 | 分子图规范化与颜色细化 |
+| `M4-W12-DistanceGeometryEmbedding` | `ComputationalChemistry/DistanceGeometryEmbedding.lean` | 15 | 用于构象生成的距几何方法与界平滑 |
+| `M4-W12-BasisSetSuperpositionError` | `ComputationalChemistry/BasisSetSuperpositionError.lean` | 15 | 基组重叠误差与平衡校正（counterpoise） |
+| `M4-W12-NudgedElasticBand` | `ComputationalChemistry/NudgedElasticBand.lean` | 15 | 微动弹性带与爬坡镜像过渡态搜索 |
+| `M4-W12-QMMMEnergyPartitioning` | `ComputationalChemistry/QMMMEnergyPartitioning.lean` | 15 | 量子力学/分子力学能量划分 |
+| `M4-W15-GaussianIntegrals` | `ComputationalChemistry/GaussianIntegrals.lean` | 15 | Gaussian 基函数与解析积分计算 |
+| `M4-W17-HartreeFockSCF` | `ComputationalChemistry/HartreeFockSCF.lean` | 15 | Hartree-Fock 理论与 Roothaan-Hall 自洽场方程 |
+| `M4-W17-ConfigurationInteraction` | `ComputationalChemistry/ConfigurationInteraction.lean` | 15 | 组态相互作用与变分行列式展开 |
+| `M4-W17-MollerPlessetPerturbation` | `ComputationalChemistry/MollerPlessetPerturbation.lean` | 15 | 二阶 Møller-Plesset 微扰理论 |
+| `M4-W17-CoupledClusterExponential` | `ComputationalChemistry/CoupledClusterExponential.lean` | 15 | 耦合簇理论与指数拟设 |
+| `M4-W17-KohnShamDensityFunctional` | `ComputationalChemistry/KohnShamDensityFunctional.lean` | 15 | Kohn-Sham 密度泛函理论与 Janak 定理 |
+| `M4-W17-AlchemicalFreeEnergy` | `ComputationalChemistry/AlchemicalFreeEnergy.lean` | 15 | 炼金术自由能估计量：微扰、热力学积分与 Jarzynski 等式 |
+| `M4-W17-UmbrellaSamplingWHAM` | `ComputationalChemistry/UmbrellaSamplingWHAM.lean` | 15 | 伞形采样、加权直方图分析与最优重加权 |
+| `M4-W17-PeriodicBoundaryEwald` | `ComputationalChemistry/PeriodicBoundaryEwald.lean` | 15 | 周期性边界条件与 Ewald 求和 |
+| `M4-W17-ThermostatsAndBarostats` | `ComputationalChemistry/ThermostatsAndBarostats.lean` | 15 | 恒温器、恒压器与正则采样 |
+| `M4-W17-VariationalQuantumMonteCarlo` | `ComputationalChemistry/VariationalQuantumMonteCarlo.lean` | 15 | 变分量子 Monte Carlo 与扩散量子 Monte Carlo |
+| `M4-W17-TensorNetworkDMRG` | `ComputationalChemistry/TensorNetworkDMRG.lean` | 15 | 矩阵乘积态与密度矩阵重整化群 |
 
 *假设。* 等变性要求势能面可微且对整个欧氏群不变。分子动力学采用标准可分 Hamilton 量与逐粒子质量的正性结构；辛性陈述针对映射，而不是有限网格上的数值轨迹。
 
@@ -612,25 +612,25 @@
 | `M1-A2` | `Papers/FrumkinMultistationarity` | 11 | 非质量作用 Frumkin/Temkin 侧向相互作用网络：单稳刻画、全局收敛、两中间体 Jacobian 推导、循环亲和 $\log 9 + \eta$、单稳阈值 $a \le 4$、$a > 4$ 时存在恰好三个稳态的窗口（两个稳定结点夹一个鞍点，窗口两端为非退化鞍结分岔）、以及 $a = 6, \eta = 0$ 的显式见证 |
 | `M4-W1-LangmuirIsotherm` | `SurfaceAndCatalysis/LangmuirIsotherm.lean` | 24 | Langmuir 等温线及其凹性、Lineweaver–Burk 线性化与容量回收 |
 | `M4-W3-CompetitiveLangmuir` | `SurfaceAndCatalysis/CompetitiveLangmuir.lean` | 15 | 双组分竞争 Langmuir 吸附：由位点平衡给出覆盖度，各组分覆盖度随自身压力单调增、随竞争物递减，分离选择性以 Henry 比值表示 |
-| `M4-W5-ArrheniusLaw` | `SurfaceAndCatalysis/ArrheniusLaw.lean` | 15 | Apparent catalytic activation energy and temperature sensitivity ratios |
-| `M4-W8-AdsorptionRelaxation` | `SurfaceAndCatalysis/AdsorptionRelaxation.lean` | 15 | Adsorption-desorption relaxation kinetics |
-| `M4-W8-AdsorptionVanHoff` | `SurfaceAndCatalysis/AdsorptionVanHoff.lean` | 15 | van 't Hoff temperature dependence of adsorption equilibrium |
-| `M4-W10-CatalyticCycle` | `SurfaceAndCatalysis/CatalyticCycle.lean` | 15 | Steady-state catalytic cycles and detailed balance |
-| `M4-W8-Deactivation` | `SurfaceAndCatalysis/Deactivation.lean` | 15 | First-order catalyst deactivation and time on stream |
-| `M4-W10-EleyRideal` | `SurfaceAndCatalysis/EleyRideal.lean` | 15 | Eley-Rideal kinetics between adsorbed and gas-phase species |
-| `M4-W10-LangmuirHinshelwood` | `SurfaceAndCatalysis/LangmuirHinshelwood.lean` | 15 | Langmuir-Hinshelwood bimolecular surface kinetics |
-| `M4-W8-SiteBlocking` | `SurfaceAndCatalysis/SiteBlocking.lean` | 15 | Site blocking by poisons and promoters |
-| `M4-W15-DissociativeAdsorption` | `SurfaceAndCatalysis/DissociativeAdsorption.lean` | 15 | Dissociative Langmuir adsorption of diatomic molecules |
-| `M4-W15-TemkinIsotherm` | `SurfaceAndCatalysis/TemkinIsotherm.lean` | 15 | Temkin isotherm for energetically heterogeneous surfaces |
-| `M4-W15-MarsVanKrevelen` | `SurfaceAndCatalysis/MarsVanKrevelen.lean` | 15 | Mars-van Krevelen lattice-oxygen redox kinetics |
-| `M4-W15-MetalDispersion` | `SurfaceAndCatalysis/MetalDispersion.lean` | 15 | Metal dispersion and crystallite size |
-| `M4-W16-BETIsotherm` | `SurfaceAndCatalysis/BETIsotherm.lean` | 15 | BET multilayer adsorption and monolayer capacity |
-| `M4-W16-FowlerGuggenheim` | `SurfaceAndCatalysis/FowlerGuggenheim.lean` | 15 | Fowler-Guggenheim mean-field lattice-gas isotherm |
-| `M4-W16-EyringTST` | `SurfaceAndCatalysis/EyringTST.lean` | 15 | Eyring transition-state theory rate expression |
-| `M5-W21-BellEvansPolanyi` | `SurfaceAndCatalysis/BellEvansPolanyi.lean` | 16 | Bell-Evans-Polanyi linear free-energy relation |
-| `M5-W23-SurfaceDiffusion` | `SurfaceAndCatalysis/SurfaceDiffusion.lean` | 19 | Surface diffusion as a random walk |
-| `M5-W25-ThermalDesorption` | `SurfaceAndCatalysis/ThermalDesorption.lean` | 39 | Thermal desorption peak analysis |
-| `M5-W31-SabatierOptimum` | `SurfaceAndCatalysis/SabatierOptimum.lean` | 22 | Sabatier optimum for a two-step catalytic cycle |
+| `M4-W5-ArrheniusLaw` | `SurfaceAndCatalysis/ArrheniusLaw.lean` | 15 | 表观催化活化能与温度敏感度比值 |
+| `M4-W8-AdsorptionRelaxation` | `SurfaceAndCatalysis/AdsorptionRelaxation.lean` | 15 | 吸附-脱附弛豫动力学 |
+| `M4-W8-AdsorptionVanHoff` | `SurfaceAndCatalysis/AdsorptionVanHoff.lean` | 15 | 吸附平衡的 Van 't Hoff 温度依赖 |
+| `M4-W10-CatalyticCycle` | `SurfaceAndCatalysis/CatalyticCycle.lean` | 15 | 稳态催化循环与细致平衡 |
+| `M4-W8-Deactivation` | `SurfaceAndCatalysis/Deactivation.lean` | 15 | 一级催化剂失活与运行时间效应 |
+| `M4-W10-EleyRideal` | `SurfaceAndCatalysis/EleyRideal.lean` | 15 | 吸附态与气相物种之间的 Eley-Rideal 动力学 |
+| `M4-W10-LangmuirHinshelwood` | `SurfaceAndCatalysis/LangmuirHinshelwood.lean` | 15 | Langmuir-Hinshelwood 双分子表面动力学 |
+| `M4-W8-SiteBlocking` | `SurfaceAndCatalysis/SiteBlocking.lean` | 15 | 毒物与助剂对活性位的阻塞 |
+| `M4-W15-DissociativeAdsorption` | `SurfaceAndCatalysis/DissociativeAdsorption.lean` | 15 | 双原子分子的解离式 Langmuir 吸附 |
+| `M4-W15-TemkinIsotherm` | `SurfaceAndCatalysis/TemkinIsotherm.lean` | 15 | 能量非均匀表面的 Temkin 等温线 |
+| `M4-W15-MarsVanKrevelen` | `SurfaceAndCatalysis/MarsVanKrevelen.lean` | 15 | Mars-van Krevelen 晶格氧氧化还原动力学 |
+| `M4-W15-MetalDispersion` | `SurfaceAndCatalysis/MetalDispersion.lean` | 15 | 金属分散度与晶粒尺寸 |
+| `M4-W16-BETIsotherm` | `SurfaceAndCatalysis/BETIsotherm.lean` | 15 | BET 多层吸附与单层容量 |
+| `M4-W16-FowlerGuggenheim` | `SurfaceAndCatalysis/FowlerGuggenheim.lean` | 15 | Fowler-Guggenheim 平均场格气等温线 |
+| `M4-W16-EyringTST` | `SurfaceAndCatalysis/EyringTST.lean` | 15 | Eyring 过渡态理论速率表达式 |
+| `M5-W21-BellEvansPolanyi` | `SurfaceAndCatalysis/BellEvansPolanyi.lean` | 16 | Bell-Evans-Polanyi 线性自由能关系 |
+| `M5-W23-SurfaceDiffusion` | `SurfaceAndCatalysis/SurfaceDiffusion.lean` | 19 | 作为随机游走的表面扩散 |
+| `M5-W25-ThermalDesorption` | `SurfaceAndCatalysis/ThermalDesorption.lean` | 39 | 热脱附峰分析 |
+| `M5-W31-SabatierOptimum` | `SurfaceAndCatalysis/SabatierOptimum.lean` | 22 | 两步催化循环的 Sabatier 最优性 |
 
 *假设。* 对称相互作用矩阵下的平均场侧向相互作用；位点守恒精确成立，所以状态空间是单纯形而非正卦限。三稳态窗口是关于折叠函数的区间陈述，中间支为鞍点、外侧两支为稳定结点，即**双稳**而非三稳，且不是数值近似。收敛结论针对稳态电流，不是沿每一条轨迹恒定的量。
 
@@ -650,25 +650,25 @@
 | `M4-W3-TafelKinetics` | `Electrochemistry/TafelKinetics.lean` | 15 | 电极动力学的 Tafel 渐近：净阳极电流为正缩放的电流且反向支可忽略、Tafel 对数仿射且斜率由传递系数决定，以及 Tafel 线的常数十倍频平移 |
 | `Electrochemistry-TafelIdentifiability` | `Electrochemistry/TafelIdentifiability/` | 239 | Tafel 斜率的机理非唯一性：局部 Tafel 斜率等于十进电压除以表观传递系数，五类动力学模型的显式假设台账、破坏可辨识性的可观测量与证据界，并附中英双语综述 |
 | `Conjecture-ElectrocatalysisGlobalLimits` | `Conjectures/ElectrocatalysisGlobalLimits` | 51 | 非平衡多步电催化中的严格全局动力学–热力学极限 |
-| `M4-W5-ElectrochemicalPotential` | `Electrochemistry/ElectrochemicalPotential.lean` | 15 | Electrochemical potential and phase equilibria |
-| `M4-W6-CellEfficiency` | `Electrochemistry/CellEfficiency.lean` | 15 | Voltage, faradaic and energy efficiency of electrochemical cells |
-| `M4-W6-FaradayLaws` | `Electrochemistry/FaradayLaws.lean` | 15 | Faraday's laws of electrolysis |
-| `M4-W9-DebyeHuckelActivity` | `Electrochemistry/DebyeHuckelActivity.lean` | 15 | Debye-Huckel activity coefficients and ionic strength |
-| `M4-W12-OverpotentialDecomposition` | `Electrochemistry/OverpotentialDecomposition.lean` | 15 | Decomposition of cell overpotential |
-| `M4-W12-BatteryThermodynamics` | `Electrochemistry/BatteryThermodynamics.lean` | 15 | Open-circuit voltage and entropy of electrochemical cells |
-| `M4-W12-CorrosionMixedPotential` | `Electrochemistry/CorrosionMixedPotential.lean` | 15 | Mixed-potential theory of corrosion |
-| `M4-W16-RandlesSevcik` | `Electrochemistry/RandlesSevcik.lean` | 15 | Randles-Sevcik peak current for reversible voltammetry |
-| `M5-W19-NernstPlanck` | `Electrochemistry/NernstPlanck.lean` | 24 | Nernst-Planck transport and transport numbers |
-| `M5-W19-GouyChapman` | `Electrochemistry/GouyChapman.lean` | 23 | Gouy-Chapman diffuse layer and Grahame equation |
-| `M5-W22-DonnanEquilibrium` | `Electrochemistry/DonnanEquilibrium.lean` | 21 | Donnan membrane equilibrium |
-| `M5-W24-KohlrauschConductivity` | `Electrochemistry/KohlrauschConductivity.lean` | 18 | Kohlrausch law and the Debye-Huckel-Onsager limiting law |
-| `M5-W24-WarburgImpedance` | `Electrochemistry/WarburgImpedance.lean` | 20 | Warburg impedance of semi-infinite diffusion |
-| `M5-W26-LimitingCurrent` | `Electrochemistry/LimitingCurrent.lean` | 25 | Diffusion-limited current and the mass-transfer coefficient |
-| `M5-W28-LiquidJunction` | `Electrochemistry/LiquidJunction.lean` | 27 | Liquid junction potential and the Henderson approximation |
-| `M5-W30-PorousElectrodeImpedance` | `Electrochemistry/PorousElectrodeImpedance.lean` | 29 | de Levie transmission-line impedance of porous electrodes |
-| `M5-W33-CottrellResponse` | `Electrochemistry/CottrellResponse.lean` | 23 | Cottrell current for a potential step |
-| `M5-W33-RotatingDisk` | `Electrochemistry/RotatingDisk.lean` | 23 | Rotating disk electrode and the Levich equation |
-| `M5-W37-SandEquation` | `Electrochemistry/SandEquation.lean` | 22 | Sand equation for chronopotentiometry |
+| `M4-W5-ElectrochemicalPotential` | `Electrochemistry/ElectrochemicalPotential.lean` | 15 | 电化学势与相平衡 |
+| `M4-W6-CellEfficiency` | `Electrochemistry/CellEfficiency.lean` | 15 | 电化学电池的电压效率、法拉第效率与能量效率 |
+| `M4-W6-FaradayLaws` | `Electrochemistry/FaradayLaws.lean` | 15 | Faraday 电解定律 |
+| `M4-W9-DebyeHuckelActivity` | `Electrochemistry/DebyeHuckelActivity.lean` | 15 | Debye-Hückel 活度系数与离子强度 |
+| `M4-W12-OverpotentialDecomposition` | `Electrochemistry/OverpotentialDecomposition.lean` | 15 | 电池过电位的分解 |
+| `M4-W12-BatteryThermodynamics` | `Electrochemistry/BatteryThermodynamics.lean` | 15 | 电化学电池的开路电压与熵 |
+| `M4-W12-CorrosionMixedPotential` | `Electrochemistry/CorrosionMixedPotential.lean` | 15 | 腐蚀的混合电位理论 |
+| `M4-W16-RandlesSevcik` | `Electrochemistry/RandlesSevcik.lean` | 15 | 可逆伏安法的 Randles-Ševčík 峰电流 |
+| `M5-W19-NernstPlanck` | `Electrochemistry/NernstPlanck.lean` | 24 | Nernst-Planck 输运与迁移数 |
+| `M5-W19-GouyChapman` | `Electrochemistry/GouyChapman.lean` | 23 | Gouy-Chapman 扩散层与 Grahame 方程 |
+| `M5-W22-DonnanEquilibrium` | `Electrochemistry/DonnanEquilibrium.lean` | 21 | Donnan 膜平衡 |
+| `M5-W24-KohlrauschConductivity` | `Electrochemistry/KohlrauschConductivity.lean` | 18 | Kohlrausch 定律与 Debye-Hückel-Onsager 极限定律 |
+| `M5-W24-WarburgImpedance` | `Electrochemistry/WarburgImpedance.lean` | 20 | 半无限扩散的 Warburg 阻抗 |
+| `M5-W26-LimitingCurrent` | `Electrochemistry/LimitingCurrent.lean` | 25 | 扩散极限电流与传质系数 |
+| `M5-W28-LiquidJunction` | `Electrochemistry/LiquidJunction.lean` | 27 | 液接电位与 Henderson 近似 |
+| `M5-W30-PorousElectrodeImpedance` | `Electrochemistry/PorousElectrodeImpedance.lean` | 29 | 多孔电极的 de Levie 传输线阻抗 |
+| `M5-W33-CottrellResponse` | `Electrochemistry/CottrellResponse.lean` | 23 | 电位阶跃下的 Cottrell 电流 |
+| `M5-W33-RotatingDisk` | `Electrochemistry/RotatingDisk.lean` | 23 | 旋转圆盘电极与 Levich 方程 |
+| `M5-W37-SandEquation` | `Electrochemistry/SandEquation.lean` | 22 | 计时电位法的 Sand 方程 |
 
 *假设。* Marcus 使用零电子耦合的透热近似、公共正力常数与算术平均重组能；交叉关系另需几何平均前因子。HER 假设内向通量条件与位点守恒；非零电流结论另需 $\eta \ne 0$ 与 `p.ThermodynamicallyConsistent`。OER 假设四步循环上正速率常数，单调性二分由转移系数 $\alpha_i$ 控制。标度墙套件假设平衡电位 $U$ 下的四电子循环满足线性关系 $\Delta G_{\mathrm{OOH}} = \Delta G_{\mathrm{OH}} + c$；其结论给出最高步骤自由能与理论过电位，并有参数族取到过电位下界。
 
@@ -681,26 +681,26 @@
 | `M3-Crystallography` | `MaterialsAndSolidState/Crystallography.lean` | 9 | 倒易格的双正交性、Laue 条件与 Bragg 衍射几何 |
 | `M3-BandTheory` | `MaterialsAndSolidState/BandTheory.lean` | 16 | 一维紧束缚色散、群速度、有效质量与 SSH Peierls 能隙 |
 | `M4-W2-CrystalPacking` | `MaterialsAndSolidState/CrystalPacking.lean` | 15 | 简单立方、体心立方与面心立方结构由接触条件给出的原子堆积分数，以及严格序 简单立方 < 体心立方 < 面心立方 < 1 |
-| `M4-W5-DulongPetit` | `MaterialsAndSolidState/DulongPetit.lean` | 15 | Dulong-Petit law and its classical limit |
-| `M4-W5-LeverRule` | `MaterialsAndSolidState/LeverRule.lean` | 15 | Binary alloy eutectic and proeutectic microconstituent fractions |
-| `M4-W10-AvramiKinetics` | `MaterialsAndSolidState/AvramiKinetics.lean` | 15 | Johnson-Mehl-Avrami-Kolmogorov transformation kinetics |
-| `M4-W10-BornLandeLattice` | `MaterialsAndSolidState/BornLandeLattice.lean` | 15 | Born-Lande lattice energy and bulk modulus |
-| `M4-W13-CurieWeiss` | `MaterialsAndSolidState/CurieWeiss.lean` | 15 | Curie-Weiss law and mean-field ferromagnetism |
-| `M4-W9-EinsteinHeatCapacity` | `MaterialsAndSolidState/EinsteinHeatCapacity.lean` | 15 | Einstein model of lattice heat capacity |
-| `M4-W13-GriffithFracture` | `MaterialsAndSolidState/GriffithFracture.lean` | 15 | Griffith criterion for brittle fracture |
-| `M4-W13-VoigtReussBounds` | `MaterialsAndSolidState/VoigtReussBounds.lean` | 15 | Voigt and Reuss bounds for elastic composites |
-| `M4-W17-WulffConstruction` | `MaterialsAndSolidState/WulffConstruction.lean` | 15 | Wulff construction for equilibrium crystal shape |
-| `M4-W17-SommerfeldGas` | `MaterialsAndSolidState/SommerfeldGas.lean` | 15 | Sommerfeld free electron gas |
-| `M4-W17-BlochTheorem` | `MaterialsAndSolidState/BlochTheorem.lean` | 15 | Bloch theorem for periodic potentials |
-| `M5-W20-SolidStateDiffusion` | `MaterialsAndSolidState/SolidStateDiffusion.lean` | 17 | Fick's laws and diffusivity in solids |
-| `M5-W23-PointDefects` | `MaterialsAndSolidState/PointDefects.lean` | 20 | Point defect equilibria in crystals |
-| `M5-W23-ScheilSolidification` | `MaterialsAndSolidState/ScheilSolidification.lean` | 21 | Scheil solidification and solute segregation |
-| `M5-W24-MadelungLattice` | `MaterialsAndSolidState/MadelungLattice.lean` | 23 | Madelung sums and ionic lattice stability |
-| `M5-W24-ClassicalNucleation` | `MaterialsAndSolidState/ClassicalNucleation.lean` | 26 | Classical nucleation theory and the critical nucleus |
-| `M5-W27-DrudeConductivity` | `MaterialsAndSolidState/DrudeConductivity.lean` | 29 | Drude model and metallic conduction |
-| `M5-W33-SemiconductorCarriers` | `MaterialsAndSolidState/SemiconductorCarriers.lean` | 25 | Carrier statistics and the mass-action law in semiconductors |
-| `M5-W33-DebyeHeatCapacity` | `MaterialsAndSolidState/DebyeHeatCapacity.lean` | 19 | Debye temperature scaling, monotonicity and sound-velocity bounds in solids |
-| `M5-W37-GruneisenExpansion` | `MaterialsAndSolidState/GruneisenExpansion.lean` | 28 | Gruneisen relation between thermal expansion and heat capacity |
+| `M4-W5-DulongPetit` | `MaterialsAndSolidState/DulongPetit.lean` | 15 | Dulong-Petit 定律及其经典极限 |
+| `M4-W5-LeverRule` | `MaterialsAndSolidState/LeverRule.lean` | 15 | 二元合金共晶与先共晶组织组成物的分数 |
+| `M4-W10-AvramiKinetics` | `MaterialsAndSolidState/AvramiKinetics.lean` | 15 | Johnson-Mehl-Avrami-Kolmogorov 相变动力学 |
+| `M4-W10-BornLandeLattice` | `MaterialsAndSolidState/BornLandeLattice.lean` | 15 | Born-Landé 晶格能与体积模量 |
+| `M4-W13-CurieWeiss` | `MaterialsAndSolidState/CurieWeiss.lean` | 15 | Curie-Weiss 定律与平均场铁磁性 |
+| `M4-W9-EinsteinHeatCapacity` | `MaterialsAndSolidState/EinsteinHeatCapacity.lean` | 15 | 晶格热容的 Einstein 模型 |
+| `M4-W13-GriffithFracture` | `MaterialsAndSolidState/GriffithFracture.lean` | 15 | 脆性断裂的 Griffith 判据 |
+| `M4-W13-VoigtReussBounds` | `MaterialsAndSolidState/VoigtReussBounds.lean` | 15 | 弹性复合材料的 Voigt 界与 Reuss 界 |
+| `M4-W17-WulffConstruction` | `MaterialsAndSolidState/WulffConstruction.lean` | 15 | 平衡晶体形状的 Wulff 构造 |
+| `M4-W17-SommerfeldGas` | `MaterialsAndSolidState/SommerfeldGas.lean` | 15 | Sommerfeld 自由电子气 |
+| `M4-W17-BlochTheorem` | `MaterialsAndSolidState/BlochTheorem.lean` | 15 | 周期势的 Bloch 定理 |
+| `M5-W20-SolidStateDiffusion` | `MaterialsAndSolidState/SolidStateDiffusion.lean` | 17 | Fick 定律与固体中的扩散系数 |
+| `M5-W23-PointDefects` | `MaterialsAndSolidState/PointDefects.lean` | 20 | 晶体中的点缺陷平衡 |
+| `M5-W23-ScheilSolidification` | `MaterialsAndSolidState/ScheilSolidification.lean` | 21 | Scheil 凝固与溶质偏析 |
+| `M5-W24-MadelungLattice` | `MaterialsAndSolidState/MadelungLattice.lean` | 23 | Madelung 求和与离子晶格稳定性 |
+| `M5-W24-ClassicalNucleation` | `MaterialsAndSolidState/ClassicalNucleation.lean` | 26 | 经典成核理论与临界晶核 |
+| `M5-W27-DrudeConductivity` | `MaterialsAndSolidState/DrudeConductivity.lean` | 29 | Drude 模型与金属导电 |
+| `M5-W33-SemiconductorCarriers` | `MaterialsAndSolidState/SemiconductorCarriers.lean` | 25 | 载流子统计与半导体中的质量作用定律 |
+| `M5-W33-DebyeHeatCapacity` | `MaterialsAndSolidState/DebyeHeatCapacity.lean` | 19 | 固体的 Debye 温度标度、单调性与声速界 |
+| `M5-W37-GruneisenExpansion` | `MaterialsAndSolidState/GruneisenExpansion.lean` | 28 | 热膨胀与热容之间的 Grüneisen 关系 |
 
 *假设。* 实矩阵的三行是周期格点在笛卡尔坐标下的三个原胞基矢；物理原胞行列式非零，体积取有向体积；倒易基采用物理学惯例，含 $2\pi$ 因子；Miller 指数与直接格点坐标为整数；面间距使用 $\mathbb{R}^3$ 上的欧氏范数。Bragg 关系描述正波长、正面间距、正级次的几何衍射，不涉及结构因子、原子形状因子、吸收、超晶格、非周期结构与空间群手性。链上每个格点一个轨道，最近邻跃迁为实数，无相互作用与自旋–轨道耦合；单原子链的晶格常数与跃迁均为正，群速度与有效质量在曲率非零处分别取 $E'/\hbar$ 与 $\hbar^2/E''$。SSH 链每原胞两个格点，跃迁交替取实数，二聚化独立于晶格能量学给定；其直接带隙在同一波矢上比较两支能量。
 
@@ -719,25 +719,25 @@
 | `CONJ-SquareLatticeSAW` | `Conjectures/SquareLatticeSAW.lean` | — | `statement_audited`。方晶格自回避行走的 Nienhuis 标度猜想，以实指数与强渐近形式陈述，另附 $n = 0, 1, 2$ 处行走计数的三条健全性引理；4 个已审声明 |
 | `M4-W1-StokesEinstein` | `PolymerAndSoftMatter/StokesEinstein.lean` | 22 | Einstein 关系、Stokes–Einstein 扩散系数与三维均方位移 |
 | `M4-W2-SedimentationEquilibrium` | `PolymerAndSoftMatter/SedimentationEquilibrium.lean` | 15 | 沉降平衡的气压式浓度分布及其标高对浮质量与温度的依赖、平衡时漂移–扩散净通量为零，以及离散自由能极小的刻画 |
-| `M4-W10-OsmoticVirial` | `PolymerAndSoftMatter/OsmoticVirial.lean` | 15 | Osmotic pressure and second virial coefficient of polymer solutions |
-| `M4-W10-SmoluchowskiCoagulation` | `PolymerAndSoftMatter/SmoluchowskiCoagulation.lean` | 15 | Smoluchowski coagulation of Brownian particles |
-| `M4-W10-WettingCapillarity` | `PolymerAndSoftMatter/WettingCapillarity.lean` | 15 | Young equation and capillary pressure |
-| `M4-W9-FreelyJointedChain` | `PolymerAndSoftMatter/FreelyJointedChain.lean` | 15 | Freely jointed chain statistics |
-| `M4-W16-MaierSaupeNematic` | `PolymerAndSoftMatter/MaierSaupeNematic.lean` | 15 | Maier-Saupe theory of the nematic transition |
-| `M5-W19-GaussianChainSpring` | `PolymerAndSoftMatter/GaussianChainSpring.lean` | 18 | Entropic elasticity of a Gaussian chain |
-| `M5-W20-RadiusOfGyration` | `PolymerAndSoftMatter/RadiusOfGyration.lean` | 12 | Radius of gyration of an ideal chain |
-| `M5-W23-PersistenceLength` | `PolymerAndSoftMatter/PersistenceLength.lean` | 17 | Persistence length of a worm-like chain |
-| `M5-W23-DepletionInteraction` | `PolymerAndSoftMatter/DepletionInteraction.lean` | 19 | Depletion interaction in colloid-polymer mixtures |
-| `M5-W25-DLVOColloids` | `PolymerAndSoftMatter/DLVOColloids.lean` | 25 | Derjaguin-Landau-Verwey-Overbeek colloid stability |
-| `M5-W25-OnsagerNematic` | `PolymerAndSoftMatter/OnsagerNematic.lean` | 27 | Onsager theory of the isotropic-nematic transition |
-| `M5-W25-ManningCondensation` | `PolymerAndSoftMatter/ManningCondensation.lean` | 32 | Manning counterion condensation on polyelectrolytes |
-| `M5-W26-RouseDynamics` | `PolymerAndSoftMatter/RouseDynamics.lean` | 31 | Rouse model of unentangled polymer dynamics |
-| `M5-W27-RubberElasticity` | `PolymerAndSoftMatter/RubberElasticity.lean` | 28 | Affine network model of rubber elasticity |
-| `M5-W28-MarkHouwink` | `PolymerAndSoftMatter/MarkHouwink.lean` | 23 | Mark-Houwink intrinsic viscosity scaling |
-| `M5-W29-FloryExponent` | `PolymerAndSoftMatter/FloryExponent.lean` | 18 | Flory exponent from excluded-volume balance |
-| `M5-W33-FloryRehnerSwelling` | `PolymerAndSoftMatter/FloryRehnerSwelling.lean` | 25 | Flory-Rehner swelling equilibrium of polymer networks |
-| `M5-W33-ReptationDynamics` | `PolymerAndSoftMatter/ReptationDynamics.lean` | 37 | Reptation model of entangled polymer melts |
-| `M5-W33-ZimmDynamics` | `PolymerAndSoftMatter/ZimmDynamics.lean` | 42 | Zimm model with hydrodynamic interactions |
+| `M4-W10-OsmoticVirial` | `PolymerAndSoftMatter/OsmoticVirial.lean` | 15 | 聚合物溶液的渗透压与第二维里系数 |
+| `M4-W10-SmoluchowskiCoagulation` | `PolymerAndSoftMatter/SmoluchowskiCoagulation.lean` | 15 | Brown 粒子的 Smoluchowski 聚沉 |
+| `M4-W10-WettingCapillarity` | `PolymerAndSoftMatter/WettingCapillarity.lean` | 15 | Young 方程与毛细压力 |
+| `M4-W9-FreelyJointedChain` | `PolymerAndSoftMatter/FreelyJointedChain.lean` | 15 | 自由连接链的统计描述 |
+| `M4-W16-MaierSaupeNematic` | `PolymerAndSoftMatter/MaierSaupeNematic.lean` | 15 | 向列相变的 Maier-Saupe 理论 |
+| `M5-W19-GaussianChainSpring` | `PolymerAndSoftMatter/GaussianChainSpring.lean` | 18 | Gaussian 链的熵弹性 |
+| `M5-W20-RadiusOfGyration` | `PolymerAndSoftMatter/RadiusOfGyration.lean` | 12 | 理想链的回转半径 |
+| `M5-W23-PersistenceLength` | `PolymerAndSoftMatter/PersistenceLength.lean` | 17 | 蠕虫状链的持续长度 |
+| `M5-W23-DepletionInteraction` | `PolymerAndSoftMatter/DepletionInteraction.lean` | 19 | 胶体-聚合物混合物中的耗散相互作用 |
+| `M5-W25-DLVOColloids` | `PolymerAndSoftMatter/DLVOColloids.lean` | 25 | Derjaguin-Landau-Verwey-Overbeek 胶体稳定性 |
+| `M5-W25-OnsagerNematic` | `PolymerAndSoftMatter/OnsagerNematic.lean` | 27 | 各向同性-向列相变的 Onsager 理论 |
+| `M5-W25-ManningCondensation` | `PolymerAndSoftMatter/ManningCondensation.lean` | 32 | 聚电解质上的 Manning 反离子凝聚 |
+| `M5-W26-RouseDynamics` | `PolymerAndSoftMatter/RouseDynamics.lean` | 31 | 非缠结聚合物动力学的 Rouse 模型 |
+| `M5-W27-RubberElasticity` | `PolymerAndSoftMatter/RubberElasticity.lean` | 28 | 橡胶弹性的仿射网络模型 |
+| `M5-W28-MarkHouwink` | `PolymerAndSoftMatter/MarkHouwink.lean` | 23 | Mark-Houwink 特性黏度标度关系 |
+| `M5-W29-FloryExponent` | `PolymerAndSoftMatter/FloryExponent.lean` | 18 | 由排除体积平衡得到的 Flory 指数 |
+| `M5-W33-FloryRehnerSwelling` | `PolymerAndSoftMatter/FloryRehnerSwelling.lean` | 25 | 聚合物网络的 Flory-Rehner 溶胀平衡 |
+| `M5-W33-ReptationDynamics` | `PolymerAndSoftMatter/ReptationDynamics.lean` | 37 | 缠结聚合物熔体的蛇行模型 |
+| `M5-W33-ZimmDynamics` | `PolymerAndSoftMatter/ZimmDynamics.lean` | 42 | 含流体力学相互作用的 Zimm 模型 |
 
 *假设。* 理想逐步增长，转化率 $p$，初始官能团比 $r$；支化模型描述凝胶点以下的树状簇，因此凝胶后连通性不在其范围内。Flory–Huggins 假设不可压缩格点，每个溶剂分子占一位、每条链占 $N$ 位，求导时 $\chi$ 固定。
 
@@ -753,25 +753,25 @@
 | `M3-Separations` | `ChemicalEngineering/Separations.lean` | 21 | 全回流下 Fenske 最小理论板数、有限板数 Kremser 吸收回收率、原子经济性与 E-因子物料效率界 |
 | `M4-W1-HeatExchangerLMTD` | `ChemicalEngineering/HeatExchangerLMTD.lean` | 23 | 对数平均温差上下界、单调性与换热面积恒等式 |
 | `M4-W3-HagenPoiseuille` | `ChemicalEngineering/HagenPoiseuille.lean` | 15 | 抛物型 Hagen–Poiseuille 速度剖面（无滑移壁面下径向 ODE 的唯一解）、流量对半径的四次依赖、平均速度与壁面剪切 |
-| `M4-W5-FickDiffusion` | `ChemicalEngineering/FickDiffusion.lean` | 15 | Fick's law and steady one-dimensional diffusion |
-| `M4-W5-HenryLaw` | `ChemicalEngineering/HenryLaw.lean` | 15 | Henry's law and phase distribution coefficients |
-| `M4-W5-ReactionEnthalpy` | `ChemicalEngineering/ReactionEnthalpy.lean` | 15 | Kirchhoff law and Hess law for reaction enthalpies |
-| `M4-W6-ConversionSelectivity` | `ChemicalEngineering/ConversionSelectivity.lean` | 15 | Conversion, yield and selectivity relations |
-| `M4-W9-ResidenceTimeDistribution` | `ChemicalEngineering/ResidenceTimeDistribution.lean` | 15 | Residence time distributions of ideal reactors |
-| `M4-W11-EffectivenessNTU` | `ChemicalEngineering/EffectivenessNTU.lean` | 15 | Effectiveness-NTU relations for heat exchangers |
-| `M4-W11-ErgunPackedBed` | `ChemicalEngineering/ErgunPackedBed.lean` | 15 | Ergun equation for flow through packed beds |
-| `M4-W12-ConsecutiveReactions` | `ChemicalEngineering/ConsecutiveReactions.lean` | 15 | Optimal time in consecutive first-order reactions |
-| `M4-W12-EquilibriumConversion` | `ChemicalEngineering/EquilibriumConversion.lean` | 15 | Equilibrium conversion for reversible reactions |
-| `M4-W16-PinchAnalysis` | `ChemicalEngineering/PinchAnalysis.lean` | 15 | Pinch analysis targets for heat exchanger networks |
-| `M5-W19-BubbleDewPoint` | `ChemicalEngineering/BubbleDewPoint.lean` | 17 | Bubble and dew points of ideal mixtures |
-| `M5-W22-FilmTheory` | `ChemicalEngineering/FilmTheory.lean` | 17 | Two-film theory and overall mass-transfer coefficients |
-| `M5-W22-DryingKinetics` | `ChemicalEngineering/DryingKinetics.lean` | 23 | Constant-rate and falling-rate drying periods |
-| `M5-W24-AdiabaticReactor` | `ChemicalEngineering/AdiabaticReactor.lean` | 15 | Adiabatic energy balance and steady-state multiplicity |
-| `M5-W24-AxialDispersion` | `ChemicalEngineering/AxialDispersion.lean` | 20 | Axial dispersion model and its residence time variance |
-| `M5-W24-MembraneSeparation` | `ChemicalEngineering/MembraneSeparation.lean` | 23 | Solution-diffusion model of membrane gas separation |
-| `M5-W26-McCabeThiele` | `ChemicalEngineering/McCabeThiele.lean` | 56 | McCabe-Thiele stage construction |
-| `M5-W27-FlashCalculation` | `ChemicalEngineering/FlashCalculation.lean` | 21 | Rachford-Rice flash equation |
-| `M5-W33-UnderwoodReflux` | `ChemicalEngineering/UnderwoodReflux.lean` | 28 | Underwood equations for minimum reflux |
+| `M4-W5-FickDiffusion` | `ChemicalEngineering/FickDiffusion.lean` | 15 | Fick 定律与一维稳态扩散 |
+| `M4-W5-HenryLaw` | `ChemicalEngineering/HenryLaw.lean` | 15 | Henry 定律与相分配系数 |
+| `M4-W5-ReactionEnthalpy` | `ChemicalEngineering/ReactionEnthalpy.lean` | 15 | 反应焓的 Kirchhoff 定律与 Hess 定律 |
+| `M4-W6-ConversionSelectivity` | `ChemicalEngineering/ConversionSelectivity.lean` | 15 | 转化率、收率与选择性的关系 |
+| `M4-W9-ResidenceTimeDistribution` | `ChemicalEngineering/ResidenceTimeDistribution.lean` | 15 | 理想反应器的停留时间分布 |
+| `M4-W11-EffectivenessNTU` | `ChemicalEngineering/EffectivenessNTU.lean` | 15 | 换热器的效能-NTU 关系 |
+| `M4-W11-ErgunPackedBed` | `ChemicalEngineering/ErgunPackedBed.lean` | 15 | 填充床流动的 Ergun 方程 |
+| `M4-W12-ConsecutiveReactions` | `ChemicalEngineering/ConsecutiveReactions.lean` | 15 | 连串一级反应中的最优时间 |
+| `M4-W12-EquilibriumConversion` | `ChemicalEngineering/EquilibriumConversion.lean` | 15 | 可逆反应的平衡转化率 |
+| `M4-W16-PinchAnalysis` | `ChemicalEngineering/PinchAnalysis.lean` | 15 | 换热器网络的夹点分析目标 |
+| `M5-W19-BubbleDewPoint` | `ChemicalEngineering/BubbleDewPoint.lean` | 17 | 理想混合物的泡点与露点 |
+| `M5-W22-FilmTheory` | `ChemicalEngineering/FilmTheory.lean` | 17 | 双膜理论与总传质系数 |
+| `M5-W22-DryingKinetics` | `ChemicalEngineering/DryingKinetics.lean` | 23 | 恒速干燥阶段与降速干燥阶段 |
+| `M5-W24-AdiabaticReactor` | `ChemicalEngineering/AdiabaticReactor.lean` | 15 | 绝热能量衡算与稳态多重性 |
+| `M5-W24-AxialDispersion` | `ChemicalEngineering/AxialDispersion.lean` | 20 | 轴向扩散模型及其停留时间方差 |
+| `M5-W24-MembraneSeparation` | `ChemicalEngineering/MembraneSeparation.lean` | 23 | 膜法气体分离的溶解-扩散模型 |
+| `M5-W26-McCabeThiele` | `ChemicalEngineering/McCabeThiele.lean` | 56 | McCabe-Thiele 理论板图解法 |
+| `M5-W27-FlashCalculation` | `ChemicalEngineering/FlashCalculation.lean` | 21 | Rachford-Rice 闪蒸方程 |
+| `M5-W33-UnderwoodReflux` | `ChemicalEngineering/UnderwoodReflux.lean` | 28 | 最小回流比的 Underwood 方程 |
 
 *假设。* 反应器假设体积流量恒定、无压降与温梯、理想平推流或完全混合，且操作区间内消耗速率正、严格递增。Semenov 模型采用集总热容、单一零级 Arrhenius 热源、线性 Newton 冷却，并仅在指数项上做 Frank-Kamenetskii 线性化。输运假设等温一阶反应、常数扩散系数、Fick 准稳态扩散、无外传质阻力、Thiele 模数严格为正。分离假设理想级与恒定摩尔流；Fenske 另需恒定相对挥发度 $\alpha > 1$ 与全回流；Kremser 使用有限正吸收因子 $A = L/(mV)$、稀溶质、线性平衡关系与无溶质入口溶剂（或以入口平衡为基准的浓度）。
 
@@ -787,26 +787,26 @@
 | `M3-AquaticAndPourbaix` | `EnvironmentalAndGeochemistry/AquaticAndPourbaix.lean` | 21 | Pourbaix 优势域为仿射半空间之交及其连续性与重叠结构、具有共同 Nernst 斜率的水稳定窗口、碳酸盐 Bjerrum 物种单纯形与碱度守恒及 Revelle 缓冲因子 |
 | `M3-AtmosphericAndBoxModels` | `EnvironmentalAndGeochemistry/AtmosphericAndBoxModels.lean` | 23 | Leighton $\mathrm{NO}_x$–$\mathrm{O}_3$ 光稳态、Chapman 臭氧平衡的精确二次式与平方根近似及忽略判据、开放线性 Metzler 箱室模型的唯一稳态与停留时间恒等式 $\tau = \mathbf{1}^\top M^*/F_{\mathrm{in}}$ |
 | `M4-W2-IsotopeMixing` | `EnvironmentalAndGeochemistry/IsotopeMixing.lean` | 15 | δ 记号同位素比值作为仿射映射、守恒总量的两端元质量平衡、混合物的精确同位素组成，以及由实测 δ 反推混合分数 |
-| `M4-W5-DarcyFlow` | `EnvironmentalAndGeochemistry/DarcyFlow.lean` | 15 | Darcy's law and one-dimensional groundwater flow |
-| `M4-W7-SolubilityProduct` | `EnvironmentalAndGeochemistry/SolubilityProduct.lean` | 15 | Solubility product and common-ion precipitation |
-| `M4-W10-PhotolysisRate` | `EnvironmentalAndGeochemistry/PhotolysisRate.lean` | 15 | Photolysis rates from actinic flux and quantum yields |
-| `M4-W10-RadiativeForcing` | `EnvironmentalAndGeochemistry/RadiativeForcing.lean` | 15 | Logarithmic radiative forcing by greenhouse gases |
-| `M4-W9-GeothermalConduction` | `EnvironmentalAndGeochemistry/GeothermalConduction.lean` | 15 | Steady geothermal heat conduction |
-| `M4-W13-LiebigMinimum` | `EnvironmentalAndGeochemistry/LiebigMinimum.lean` | 15 | Liebig's law of the minimum |
-| `M4-W9-MetalSpeciation` | `EnvironmentalAndGeochemistry/MetalSpeciation.lean` | 15 | Metal-ligand speciation and conditional formation constants |
-| `M4-W13-PhaseBoundaryClapeyron` | `EnvironmentalAndGeochemistry/PhaseBoundaryClapeyron.lean` | 15 | Clapeyron equation for phase boundaries |
-| `M5-W20-ContaminantTransport` | `EnvironmentalAndGeochemistry/ContaminantTransport.lean` | 22 | Retardation of contaminants in advective-dispersive transport |
-| `M5-W20-MineralDissolution` | `EnvironmentalAndGeochemistry/MineralDissolution.lean` | 24 | Transition-state theory of mineral dissolution |
-| `M5-W20-FugacityModel` | `EnvironmentalAndGeochemistry/FugacityModel.lean` | 17 | Equilibrium fugacity partitioning among environmental compartments |
-| `M5-W21-TransientDiffusion` | `EnvironmentalAndGeochemistry/TransientDiffusion.lean` | 24 | Transient diffusion from a finite source |
-| `M5-W22-DepositionVelocity` | `EnvironmentalAndGeochemistry/DepositionVelocity.lean` | 17 | Dry deposition velocity and pollutant removal |
-| `M5-W22-GasParticlePartitioning` | `EnvironmentalAndGeochemistry/GasParticlePartitioning.lean` | 22 | Gas-particle partitioning of semivolatile organics |
-| `M5-W24-KohlerActivation` | `EnvironmentalAndGeochemistry/KohlerActivation.lean` | 18 | Kohler theory of cloud droplet activation |
-| `M5-W28-Bioaccumulation` | `EnvironmentalAndGeochemistry/Bioaccumulation.lean` | 19 | Bioaccumulation and biomagnification factors |
-| `M5-W29-SurfaceComplexation` | `EnvironmentalAndGeochemistry/SurfaceComplexation.lean` | 28 | Surface complexation and pH-dependent surface charge |
-| `M5-W29-StreeterPhelps` | `EnvironmentalAndGeochemistry/StreeterPhelps.lean` | 28 | Streeter-Phelps oxygen sag in rivers |
-| `M5-W29-SilicateWeathering` | `EnvironmentalAndGeochemistry/SilicateWeathering.lean` | 27 | Silicate weathering thermostat |
-| `M5-W31-GaussianPlume` | `EnvironmentalAndGeochemistry/GaussianPlume.lean` | 14 | Gaussian plume dispersion from a continuous source |
+| `M4-W5-DarcyFlow` | `EnvironmentalAndGeochemistry/DarcyFlow.lean` | 15 | Darcy 定律与一维地下水流动 |
+| `M4-W7-SolubilityProduct` | `EnvironmentalAndGeochemistry/SolubilityProduct.lean` | 15 | 溶度积与同离子沉淀 |
+| `M4-W10-PhotolysisRate` | `EnvironmentalAndGeochemistry/PhotolysisRate.lean` | 15 | 由光化通量与量子产率给出的光解速率 |
+| `M4-W10-RadiativeForcing` | `EnvironmentalAndGeochemistry/RadiativeForcing.lean` | 15 | 温室气体的对数辐射强迫 |
+| `M4-W9-GeothermalConduction` | `EnvironmentalAndGeochemistry/GeothermalConduction.lean` | 15 | 稳态地热传导 |
+| `M4-W13-LiebigMinimum` | `EnvironmentalAndGeochemistry/LiebigMinimum.lean` | 15 | Liebig 最小因子定律 |
+| `M4-W9-MetalSpeciation` | `EnvironmentalAndGeochemistry/MetalSpeciation.lean` | 15 | 金属-配体物种分布与条件形成常数 |
+| `M4-W13-PhaseBoundaryClapeyron` | `EnvironmentalAndGeochemistry/PhaseBoundaryClapeyron.lean` | 15 | 相界处的 Clapeyron 方程 |
+| `M5-W20-ContaminantTransport` | `EnvironmentalAndGeochemistry/ContaminantTransport.lean` | 22 | 对流-弥散输运中污染物的迟滞 |
+| `M5-W20-MineralDissolution` | `EnvironmentalAndGeochemistry/MineralDissolution.lean` | 24 | 矿物溶解的过渡态理论 |
+| `M5-W20-FugacityModel` | `EnvironmentalAndGeochemistry/FugacityModel.lean` | 17 | 环境多介质之间的平衡逸度分配 |
+| `M5-W21-TransientDiffusion` | `EnvironmentalAndGeochemistry/TransientDiffusion.lean` | 24 | 有限源的瞬态扩散 |
+| `M5-W22-DepositionVelocity` | `EnvironmentalAndGeochemistry/DepositionVelocity.lean` | 17 | 干沉降速度与污染物去除 |
+| `M5-W22-GasParticlePartitioning` | `EnvironmentalAndGeochemistry/GasParticlePartitioning.lean` | 22 | 半挥发性有机物的气-粒分配 |
+| `M5-W24-KohlerActivation` | `EnvironmentalAndGeochemistry/KohlerActivation.lean` | 18 | 云滴活化的 Köhler 理论 |
+| `M5-W28-Bioaccumulation` | `EnvironmentalAndGeochemistry/Bioaccumulation.lean` | 19 | 生物富集因子与生物放大因子 |
+| `M5-W29-SurfaceComplexation` | `EnvironmentalAndGeochemistry/SurfaceComplexation.lean` | 28 | 表面配合与随 pH 变化的表面电荷 |
+| `M5-W29-StreeterPhelps` | `EnvironmentalAndGeochemistry/StreeterPhelps.lean` | 28 | 河流中的 Streeter-Phelps 氧垂曲线 |
+| `M5-W29-SilicateWeathering` | `EnvironmentalAndGeochemistry/SilicateWeathering.lean` | 27 | 硅酸盐风化恒温机制 |
+| `M5-W31-GaussianPlume` | `EnvironmentalAndGeochemistry/GaussianPlume.lean` | 14 | 连续源的 Gaussian 烟羽扩散 |
 
 *假设。* Pourbaix 坐标为 $(E_h, \mathrm{pH})$；固定氧化态与配位态时每个物种的自由能为仿射函数，平衡取有限物种族上的全局最小值，忽略动力学亚稳性，因此优势域可能为空或无界。单位活度下氢与氧边界共享斜率 $-RT\ln 10/F$。碳酸盐系统封闭、稀溶液、活度系数为 1、解离常数正。大气模型采用稳态光化学平衡、理想气体、均匀温度与光解速率、忽略输运；Leighton 平衡吸收 $\mathrm{O} + \mathrm{NO}_2 \to \mathrm{NO} + \mathrm{O}_2$ 支路。箱室模型良好混合、源非负恒定、一阶交换与流出、系数时不变、无化学转化，且每个隔室都能到达流出。
 
