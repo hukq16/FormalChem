@@ -15517,6 +15517,7 @@ entries:
           - ChemPaperLib.ChemicalEngineering.UnderwoodReflux.tendsto_binary_pure_reflux
           - ChemPaperLib.ChemicalEngineering.UnderwoodReflux.binary_example
           - ChemPaperLib.ChemicalEngineering.UnderwoodReflux.ternary_example
+          - ChemPaperLib.ChemicalEngineering.UnderwoodReflux.modelAssumptions_nonempty
   - id: M5-W33-CottrellResponse
     title: "Cottrell current for a potential step"
     domain: Electrochemistry
@@ -15855,6 +15856,7 @@ entries:
           - ChemPaperLib.PolymerAndSoftMatter.ZimmDynamics.ModelAssumptions.mark_houwink
           - ChemPaperLib.PolymerAndSoftMatter.ZimmDynamics.solvent_exponents
           - ChemPaperLib.PolymerAndSoftMatter.ZimmDynamics.worked_example
+          - ChemPaperLib.PolymerAndSoftMatter.ZimmDynamics.modelAssumptions_nonempty
   - id: M5-W33-CoordinateScaling
     title: "Coordinate scaling and the virial relation for density functionals"
     domain: QuantumChemistry

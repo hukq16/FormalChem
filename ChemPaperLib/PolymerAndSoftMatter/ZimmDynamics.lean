@@ -891,4 +891,10 @@ theorem worked_example :
     ring
 
 end
+
+/-- Unconditional realizability witness for `ModelAssumptions` using unit chain and solvent parameters. -/
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨⟨FreelyJointedChain.unitChain, 1, zero_lt_one, 0⟩, 1, zero_lt_one,
+    1, zero_lt_one, 1, zero_lt_one⟩⟩
+
 end ChemPaperLib.PolymerAndSoftMatter.ZimmDynamics

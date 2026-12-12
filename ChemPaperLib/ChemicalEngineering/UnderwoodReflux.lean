@@ -497,4 +497,9 @@ theorem ternary_example :
   · rw [minReflux, hhi]; norm_num [ternaryModel, underwoodSum, Fin.sum_univ_succ]
 
 end
+
+/-- Unconditional realizability witness for three-component Underwood reflux assumptions. -/
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions (Fin 3)) :=
+  ⟨ternaryModel false⟩
+
 end ChemPaperLib.ChemicalEngineering.UnderwoodReflux
