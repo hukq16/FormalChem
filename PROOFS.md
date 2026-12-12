@@ -2,7 +2,7 @@
 
 中文说明见 [`docs/zh-CN/README.md`](docs/zh-CN/README.md)；本索引只维护一份，以免双语副本发生偏差。
 
-> **Current Verified Totals (Core Library + Frontier Papers + Conjectures):** 10,736 distinct kernel-verified theorems across 524 proved entries (9,693 core library, 76 paper, 966 conjecture and 1 comparator theorem) covering all 19/19 scientific chemistry domains plus the `Composition` interface domain. All use the `standard_only` profile. The catalog has 3 remaining entries.
+> **Current Verified Totals (Core Library + Frontier Papers + Conjectures):** 10,736 distinct kernel-verified theorems across 524 proved entries (9,693 core library, 76 paper, 966 conjecture and 1 comparator theorem) covering all 19/19 scientific chemistry domains plus the `Composition` interface domain. All use the `standard_only` profile. All 455 in-scope Version 1 foundation catalog modules have graduated into `ChemPaperLib/`; the three remaining targets—neutron diffusion and criticality, point kinetics with delayed neutrons, and isotope cascade enrichment—are marked out of scope, so the active catalog carries 0 entries.
 
 Every entry listed here is `status: proved` in [`formalization.yaml`](formalization.yaml): its Lean 4 theorems compile with zero `sorry` and pass declaration-ownership and axiom auditing through `scripts/verify_axioms.sh` and `scripts/check_repo.py`. This page is a view of the catalog, not a source; the checker compares the theorem sets exactly and fails on any difference.
 

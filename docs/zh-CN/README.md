@@ -7,7 +7,7 @@ FormalChem 的文档按职责拆分：每页只回答一类问题，不重复其
 
 ## 按角色的阅读路径
 
-**化学与化工研究者。** 先看 [README](../../README.zh-CN.md) 的伴随论文精选表与覆盖表，确认 22 个域里哪些已有验证内容；查阅 [`PAPERS.zh-CN.md`](../../PAPERS.zh-CN.md) 获取 12 篇伴随论文（314 页、Zenodo DOI）与 13 份 `DERIVATION.md` 推导导读；再读 [`domains.md`](domains.md)，看你所在领域的定理以及它们成立的假设。查找具体结论时，可按声明全名检索 [`PROOFS.md`](../../PROOFS.md)（它列出 `proved` 条目的已验证声明）。[地基目录](../../catalog/README.md)按域列出剩余 213 个待认领模块（原始 458 个中已毕业 245 个），[`ROADMAP.zh-CN.md`](../../ROADMAP.zh-CN.md) 说明长期计划。
+**化学与化工研究者。** 先看 [README](../../README.zh-CN.md) 的伴随论文精选表与覆盖表，确认 22 个域里哪些已有验证内容；查阅 [`PAPERS.zh-CN.md`](../../PAPERS.zh-CN.md) 获取 12 篇伴随论文（314 页、Zenodo DOI）与 13 份 `DERIVATION.md` 推导导读；再读 [`domains.md`](domains.md)，看你所在领域的定理以及它们成立的假设。查找具体结论时，可按声明全名检索 [`PROOFS.md`](../../PROOFS.md)（它列出 `proved` 条目的已验证声明）。[地基目录](../../catalog/README.md)记录第一版结项状态（458 个模块中已毕业 455 个，3 个标记为超出范围，已无活跃目标），[`ROADMAP.zh-CN.md`](../../ROADMAP.zh-CN.md) 说明长期计划。
 
 **Lean / Mathlib 使用者。** [`architecture.md`](architecture.md) 说明层次边界与目录结构；[`verification.md`](verification.md) 给出确切的构建与审计命令；[`PROOFS.md`](../../PROOFS.md) 按全名列出 `proved` 条目的已验证声明。
 
@@ -27,7 +27,7 @@ FormalChem 的文档按职责拆分：每页只回答一类问题，不重复其
 | [`domains.md`](domains.md) | 22 个域各自真正证明了什么 |
 | [`glossary.md`](glossary.md) | 这里的化学与 Lean 术语是什么含义 |
 | [`faq.md`](faq.md) | 范围、严谨性、许可与贡献方面的常见问题 |
-| [`../../catalog/README.md`](../../catalog/README.md) | 剩余 213 个待认领地基模块及其认领流程 |
+| [`../../catalog/README.md`](../../catalog/README.md) | 第一版地基目录覆盖了哪些模块、如何毕业，以及第一版之后如何扩展 |
 
 英文原文见 [`docs/`](../README.md)。
 

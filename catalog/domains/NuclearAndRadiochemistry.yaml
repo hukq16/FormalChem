@@ -1,42 +1,11 @@
 domain: NuclearAndRadiochemistry
 layer: 3
 layer_name: "Chemical Subdisciplines & Computation"
-entries:
-  - id: CAT-NUC-012
-    title: "One-group neutron diffusion and criticality"
-    target_path: "ChemPaperLib/NuclearAndRadiochemistry/NeutronDiffusionCriticality.lean"
-    difficulty: Hard
-    prerequisites:
-      - "Mathlib"
-    primary_reference: "Lamarsh, Introduction to Nuclear Reactor Theory (1966), Ch. 5-6"
-    key_theorems:
-      - "The one-group diffusion equation balances leakage, absorption and source, and the infinite-medium multiplication factor is the ratio of production to absorption"
-      - "For a bare homogeneous reactor criticality requires the effective multiplication factor, given by the infinite-medium factor divided by one plus the diffusion area times the geometric buckling, to equal one"
-      - "The flux in a critical bare slab is a cosine whose extrapolated boundary lies beyond the geometric surface by the extrapolation distance"
-    scope_notes: "One-group diffusion theory with a homogenised medium and no reflector; the criticality condition is a necessary balance statement and does not give a transport-accurate eigenvalue."
-
-  - id: CAT-NUC-013
-    title: "Point kinetics with delayed neutrons and the inhour equation"
-    target_path: "ChemPaperLib/NuclearAndRadiochemistry/PointKineticsDelayedNeutrons.lean"
-    difficulty: Hard
-    prerequisites:
-      - "Mathlib"
-    primary_reference: "Hetrick, Dynamics of Nuclear Reactors (1993), Ch. 2"
-    key_theorems:
-      - "The point-kinetics equations couple the neutron density to one delayed precursor group per fission-product family, conserving the total reactivity-weighted population"
-      - "The inhour equation relates a stable reactor period to reactivity through the prompt generation time and the delayed-group fractions and decay constants"
-      - "Prompt criticality occurs at a reactivity equal to the total delayed fraction, and below that threshold the response is governed by the longest delayed-group time constant"
-    scope_notes: "Lumped point reactor with a fixed prompt generation time and group-averaged delayed fractions; spatial effects, feedback and burnup are excluded."
-
-  - id: CAT-NUC-019
-    title: "Isotope separation factors and cascade enrichment"
-    target_path: "ChemPaperLib/NuclearAndRadiochemistry/IsotopeSeparationCascade.lean"
-    difficulty: Intermediate
-    prerequisites:
-      - "Mathlib"
-    primary_reference: "Cohen, The Theory of Isotope Separation as Applied to the Large-Scale Production of U-235 (1951), Ch. 2"
-    key_theorems:
-      - "The single-stage separation factor is the ratio of the abundance ratios after and before the stage, and the enrichment of a stage chain is the product of the stage factors when no streams are mixed"
-      - "The number of stages needed for a given enrichment is the logarithm of the overall abundance-ratio ratio divided by the logarithm of the stage factor"
-      - "Mixing streams of different assay at any point wastes separative work, so the ideal cascade with no such mixing minimises the total separative work for a specified product assay"
-    scope_notes: "Ideal cascade theory with a constant stage separation factor and no holdup; the separative-work statement assumes ideal gas behaviour and negligible stage losses."
+# The three remaining Version 1 targets in this domain -- one-group neutron
+# diffusion and criticality, point kinetics with delayed neutrons and the
+# inhour equation, and isotope separation factors and cascade enrichment --
+# address nuclear reactor criticality and isotope-cascade enrichment. They are
+# marked out of scope for the open chemistry foundation catalog, which is
+# closing with this revision: all 20 catalog domains now carry no active
+# targets, and the entries below are empty by design.
+entries: []
