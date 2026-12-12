@@ -182,4 +182,8 @@ theorem modelAssumptions_bridge (M : ModelAssumptions m n Ksp) (c : ℝ≥0) :
   simpa only [dissolutionProduct, ionProduct_eq] using hsat.symm
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 1 1) :=
+  ⟨⟨by decide, by decide, zero_lt_one⟩⟩
+
 end ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct

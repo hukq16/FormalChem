@@ -523,4 +523,7 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨2, 0, fun _ _ _ => le_rfl, fun _ => by simp⟩⟩
+
 end ChemPaperLib.Foundations.Gershgorin

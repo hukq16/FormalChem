@@ -186,4 +186,15 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨{
+    rho := 1
+    sigma := 0
+    R := 1
+    R_pos := zero_lt_one
+    T := 1
+    T_pos := zero_lt_one
+    Kref := 1
+    Kref_pos := zero_lt_one }⟩
+
 end ChemPaperLib.OrganicAndInorganic.HammettEquation

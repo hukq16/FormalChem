@@ -271,4 +271,7 @@ theorem modelAssumptions_bridge {ν₀ c k T m g : ℝ} (h : ModelAssumptions ν
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 1 1 1 1 1) :=
+  ⟨⟨one_pos, one_pos, one_pos, one_pos, one_pos, one_pos⟩⟩
+
 end ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening

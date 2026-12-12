@@ -296,4 +296,9 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
      M.t_nonneg hn).1⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  exact ⟨⟨1, 1, 2, 2, 1, 1, by norm_num, by norm_num, by norm_num,
+    by norm_num, by norm_num, by norm_num⟩⟩
+
 end ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum

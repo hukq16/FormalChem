@@ -28,6 +28,9 @@ structure ModelAssumptions (K aq org : ℝ) : Prop where
   aqueous_volume_pos : 0 < aq
   organic_volume_pos : 0 < org
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 1 1) :=
+  ⟨⟨zero_lt_one, zero_lt_one, zero_lt_one⟩⟩
+
 /-- The two phase amounts sum to the initial loading. -/
 def AtEquilibrium (K aq org load ca co : ℝ) : Prop :=
   co = K * ca ∧ aq * ca + org * co = load

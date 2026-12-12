@@ -375,5 +375,17 @@ theorem unimolecular_high_pressure_limit {omega : ℝ} (hw : 0 < omega) :
   · exact (ae_restrict_mem measurableSet_Ioi).mono fun E hE =>
       (collisionRate_limit (rate_pos p hE) hw).mul_const _
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  have hInt : IntegrableOn (weight (fun _ => 1) ((1 : ℝ) * 1)⁻¹) (Ioi 0) := by
+    change IntegrableOn (fun E : ℝ => 1 * exp (-((1 * 1 : ℝ)⁻¹) * E)) (Ioi 0)
+    simpa using integrableOn_exp_neg_Ioi 0
+  exact ⟨{ ts := fun _ => 1, rho := fun _ => 1
+           h := 1, barrier := 1, kB := 1, T := 1
+           planck_pos := zero_lt_one, barrier_pos := zero_lt_one
+           boltzmann_pos := zero_lt_one, temperature_pos := zero_lt_one
+           ts_cont := continuous_const, rho_meas := measurable_const
+           ts_pos := fun _ _ => zero_lt_one, rho_pos := fun _ _ => zero_lt_one
+           ts_integrable := hInt, rho_integrable := hInt }⟩
+
 end
 end ChemPaperLib.Kinetics.RRKMRate

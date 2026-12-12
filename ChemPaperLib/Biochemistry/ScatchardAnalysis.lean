@@ -294,4 +294,9 @@ theorem paired_ols_slope_bias {c k : ℝ} (hk : 0 < k) {f e : Fin n → ℝ} (hf
     ⟨j, Finset.mem_univ _, mul_pos (mul_pos (by norm_num) (sq_pos_of_ne_zero he)) (factor j)⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  exact ⟨⟨1, 1, 1, 1 / 2, 1 / 2, zero_lt_one, zero_lt_one,
+    zero_lt_one, by norm_num, rfl⟩⟩
+
 end ChemPaperLib.Biochemistry.ScatchardAnalysis

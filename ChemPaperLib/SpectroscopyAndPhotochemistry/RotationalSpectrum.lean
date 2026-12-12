@@ -368,4 +368,7 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, one_pos, 1, one_pos⟩⟩
+
 end ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum

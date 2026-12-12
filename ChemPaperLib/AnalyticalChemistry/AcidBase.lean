@@ -30,6 +30,9 @@ structure ModelAssumptions (Ka Ca : ℝ) : Prop where
   ka_pos : 0 < Ka
   ca_pos : 0 < Ca
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 1) :=
+  ⟨⟨zero_lt_one, zero_lt_one⟩⟩
+
 def pH (h : ℝ) : ℝ := -Real.logb 10 h
 def pKa (Ka : ℝ) : ℝ := -Real.logb 10 Ka
 def hOfPH (p : ℝ) : ℝ := (10 : ℝ) ^ (-p)

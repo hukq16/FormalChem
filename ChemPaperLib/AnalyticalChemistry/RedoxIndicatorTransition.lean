@@ -31,6 +31,9 @@ structure ModelAssumptions where
   T_pos : 0 < T
   F_pos : 0 < F
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, 1, 1, 1, zero_lt_one, zero_lt_one, zero_lt_one⟩⟩
+
 variable (M : ModelAssumptions) (n : ℕ+)
 
 /-- Reversible half-cell potential, with the ratio measured as Ox over Red. -/

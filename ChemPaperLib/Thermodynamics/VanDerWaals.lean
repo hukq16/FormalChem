@@ -31,6 +31,9 @@ structure ModelAssumptions (a b R : ℝ) : Prop where
   excludedVolume_pos : 0 < b
   gasConstant_pos : 0 < R
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 1 1) :=
+  ⟨⟨one_pos, one_pos, one_pos⟩⟩
+
 def pressure (a b R T V : ℝ) : ℝ := R * T / (V - b) - a / V ^ 2
 
 /-- A physical stationary inflection is specified using the derivatives of the EOS. -/

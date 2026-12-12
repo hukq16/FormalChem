@@ -499,5 +499,8 @@ theorem firstPrinciples_lmtd_witness :
     rw [← duty]
     ring
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨2, by norm_num, 1, zero_lt_one, 1, zero_lt_one, 1, zero_lt_one⟩⟩
+
 end
 end ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD

@@ -269,4 +269,15 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨{
+    cAlpha := 0
+    cEutectic := 1 / 2
+    cBeta := 1
+    c0 := 1 / 4
+    hAlphaEutectic := by norm_num
+    hEutecticBeta := by norm_num
+    hAlphaAlloy := by norm_num
+    hAlloyEutectic := by norm_num }⟩
+
 end ChemPaperLib.MaterialsAndSolidState.LeverRule

@@ -469,4 +469,7 @@ theorem asymptoticallyStable_iff_spectrum (A : Matrix n n ℝ) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions Unit) :=
+  ⟨⟨1, fun _ => 1⟩⟩
+
 end ChemPaperLib.Dynamics.LinearSystems

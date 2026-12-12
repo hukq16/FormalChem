@@ -535,4 +535,10 @@ theorem downstream_recovery {d a u : ℝ} (hd : 0 < d) (ha : 0 < a) (hu : 0 < u)
     (deficit_recovery hd ha l z).comp (tendsto_id.atTop_div_const hu)
 
 end
+
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions 1 2 1 0 1 (trajectory 1 2 1 0)) := by
+  exact ⟨⟨zero_lt_one, zero_lt_one, by norm_num, zero_le_one, le_rfl,
+    trajectory_solves 1 2 1 0⟩⟩
+
 end ChemPaperLib.EnvironmentalAndGeochemistry.StreeterPhelps

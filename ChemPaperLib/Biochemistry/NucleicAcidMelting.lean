@@ -317,4 +317,9 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
   ring
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  refine ⟨⟨-1, -1, 1, 1, 1, by norm_num, zero_lt_one, zero_lt_one, Or.inl rfl, ?_⟩⟩
+  norm_num
+
 end ChemPaperLib.Biochemistry.NucleicAcidMelting

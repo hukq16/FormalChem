@@ -267,4 +267,7 @@ theorem modelAssumptions_bridge {G X : Type*} [Group G] [MulAction G X] [Fintype
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions (Equiv.Perm (Fin 2)) (Fin 2)) :=
+  ⟨⟨⟨0⟩⟩⟩
+
 end ChemPaperLib.Structure.BurnsideOrbits

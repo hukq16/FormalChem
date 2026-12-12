@@ -332,5 +332,18 @@ theorem binary_equal_diffusivities (hp : B.z true = 1) (hm : B.z false = -1)
   rw [binary_one_one_diffusivity B hp hm hs hd, hD]
   simp
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions Bool) := by
+  exact ⟨{
+    z := fun i => if i then 1 else -1
+    D := fun i => if i then 2 else 1
+    R := 1
+    T := 1
+    F := 1
+    charged := by intro i; cases i <;> norm_num
+    diff_pos := by intro i; cases i <;> norm_num
+    gas_pos := one_pos
+    temperature_pos := one_pos
+    faraday_pos := one_pos }⟩
+
 end
 end ChemPaperLib.Electrochemistry.LiquidJunction

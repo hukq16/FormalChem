@@ -224,4 +224,7 @@ theorem modelAssumptions_bridge {acids bases : List ℝ} (h : ModelAssumptions a
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions [4] [9]) :=
+  ⟨⟨List.cons_ne_nil _ _, List.cons_ne_nil _ _⟩⟩
+
 end ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint

@@ -342,4 +342,7 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨2, by norm_num, 1, zero_lt_one, 1, zero_lt_one, by norm_num⟩⟩
+
 end ChemPaperLib.Dynamics.LogisticGrowth

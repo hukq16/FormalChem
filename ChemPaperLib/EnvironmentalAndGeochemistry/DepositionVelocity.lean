@@ -223,4 +223,12 @@ theorem deposition_photolysis_lifetime {a b : ℝ} {σ q light events : ℝ → 
 
 end
 
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions 1 1 1 1 0 (fun _ => 0) (fun _ => 0)
+      (fun _ => 0) (fun _ => 0)) := by
+  refine ⟨⟨zero_lt_one, zero_lt_one, zero_lt_one, zero_lt_one, le_rfl,
+    continuousOn_const, fun _ _ => ⟨by simp, by simp, by simp⟩, ?_⟩⟩
+  intro u _
+  simpa using hasDerivAt_const u (0 : ℝ)
+
 end ChemPaperLib.EnvironmentalAndGeochemistry.DepositionVelocity

@@ -55,6 +55,9 @@ structure ModelAssumptions where
   c : ℝ
   c_pos : 0 < c
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, one_pos, 1, one_pos, 1, one_pos⟩⟩
+
 /-- Reflection doubles the positive half-line integral, where the Gamma formula applies. -/
 private theorem gaussianMomentIntegral {b q : ℝ} (hb : 0 < b) (hq : -1 < q) :
     (∫ x : ℝ, |x| ^ q * boltzWeight b x) =

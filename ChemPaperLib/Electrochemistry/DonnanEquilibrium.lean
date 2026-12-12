@@ -277,6 +277,14 @@ theorem potential_tendsto_zero (R T F q : ℝ) :
   have hl := (Real.continuousAt_log (x := (1 : ℝ)⁻¹) (by norm_num)).tendsto.comp h
   simpa [potential, Function.comp_def] using hl.const_mul (R * T / F)
 
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions 0 0 1 1 1 1 1 (cation 1 1) (anion 1 1)
+      (potential 1 1 1 1 1) 0) := by
+  obtain ⟨hp, hn, hneutral, _⟩ := equilibrium_composition (s := 1) one_pos 1
+  have h := explicit_ion_equilibria (s := 1) (F := 1) one_pos one_ne_zero 0 0 1 1 1 0
+  exact ⟨⟨one_pos, one_pos, one_pos, one_pos, hp, hn, hneutral,
+    by simpa only [zero_add] using h.1, by simpa only [zero_add] using h.2⟩⟩
+
 end
 
 end ChemPaperLib.Electrochemistry.DonnanEquilibrium

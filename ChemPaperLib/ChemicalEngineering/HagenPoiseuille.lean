@@ -262,5 +262,8 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
   · rw [flowRate_eq_hagenPoiseuille]
     positivity
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, zero_lt_one, 1, zero_lt_one, 1, zero_lt_one, 1, zero_lt_one⟩⟩
+
 end
 end ChemPaperLib.ChemicalEngineering.HagenPoiseuille

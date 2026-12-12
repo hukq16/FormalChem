@@ -300,4 +300,7 @@ theorem modelAssumptions_bridge (h : ModelAssumptions A B P) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions (1 : Matrix Unit Unit ℝ) 1 1) :=
+  ⟨⟨Matrix.isHermitian_one, isUnit_one, by simp⟩⟩
+
 end ChemPaperLib.Foundations.SylvesterInertia

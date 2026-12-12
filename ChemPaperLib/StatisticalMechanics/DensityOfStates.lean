@@ -206,6 +206,19 @@ structure ModelAssumptions where
   beta_pos : 0 < beta
   regular : beta ∈ temperatureDomain density
 
+/-- A constant density on positive energies admits every positive inverse temperature. -/
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  have measure_eq : stateMeasure (fun _ => 1) = volume.restrict (Ioi (0 : ℝ)) := by
+    simp [stateMeasure]
+  refine ⟨⟨fun _ => 1, measurable_const, fun _ _ => zero_le_one, ?_, 1, one_pos, ?_⟩⟩
+  · simp [measure_eq, Ne, Measure.restrict_eq_zero]
+  · apply mem_interior_iff_mem_nhds.mpr
+    apply Filter.mem_of_superset (Ioi_mem_nhds (show (0 : ℝ) < 1 from one_pos))
+    intro b hb
+    change Integrable (fun E : ℝ => Real.exp (b * -E)) (stateMeasure (fun _ => 1))
+    rw [measure_eq]
+    simpa only [IntegrableOn, neg_mul, mul_neg] using integrableOn_exp_mul_Ioi (neg_lt_zero.mpr hb) 0
+
 theorem modelAssumptions_bridge (M : ModelAssumptions) :
     0 < 1 / M.beta ∧ 0 < partition M.density M.beta ∧
     meanEnergy M.density M.beta = -deriv (fun t => Real.log (partition M.density t)) M.beta ∧

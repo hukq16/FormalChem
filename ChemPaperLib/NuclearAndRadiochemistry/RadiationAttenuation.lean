@@ -179,4 +179,12 @@ theorem modelAssumptions_bridge (m : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨{
+    mu := 1
+    beam := fun x => 1 * Real.exp (-(1 * x))
+    mu_pos := zero_lt_one
+    incident_pos := by simp
+    balance := (exponential_solves_balance zero_lt_one 1).2 }⟩
+
 end ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation

@@ -300,4 +300,8 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) (hx : IsTrajectory M.fiel
       (M.energyC1.differentiable one_ne_zero) M.annihilates (mem_univ 0) (mem_univ t)
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨fun _ => 0, fun _ => 0, contDiff_const, contDiff_const, fun _ => by simp [lieDerivative]⟩⟩
+
 end ChemPaperLib.Dynamics.FirstIntegrals

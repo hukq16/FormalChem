@@ -266,4 +266,22 @@ theorem log_pankowCoefficient_hasDerivAt (hR : 0 < R) (hT : 0 < T) (hf : 0 < f)
   simpa using ((hasDerivAt_id u).const_add (Real.log (M * gamma))).const_sub (Real.log (R * T * f))
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  refine ⟨{
+    R := 1, T := 1, pRef := 1, gas := 0, liq := 0
+    p := 1 / 2, pL := 1, gamma := 1, x := 1 / 2, f := 1 / 2
+    tsp := 1, M := 1, cg := 1 / 2, cp := 1 / 4
+    R_pos := zero_lt_one, T_pos := zero_lt_one, pRef_pos := zero_lt_one
+    p_pos := by norm_num
+    pL_pos := zero_lt_one, gamma_pos := zero_lt_one
+    x_range := ⟨by norm_num, by norm_num⟩
+    f_range := ⟨by norm_num, by norm_num⟩
+    tsp_pos := zero_lt_one, M_pos := zero_lt_one
+    pure_liquid := by simp [Equilibrium]
+    equilibrium := by simp [Equilibrium]
+    ideal_gas := by norm_num
+    particle_balance := by norm_num
+  }⟩
+
 end ChemPaperLib.EnvironmentalAndGeochemistry.GasParticlePartitioning

@@ -376,4 +376,8 @@ theorem slater_amplitude_closed {n : ℕ} (G H : Fin n → ModelAssumptions) (σ
     overlap_closed_3D (G _).exponent_pos (H _).exponent_pos]
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, one_pos, 0, fun _ => 0⟩⟩
+
 end ChemPaperLib.QuantumChemistry.GaussianIntegrals

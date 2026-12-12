@@ -110,6 +110,11 @@ structure ModelAssumptions (H Cp : ℝ → S → ℝ) (a b : ℝ) : Prop where
   molarDerivative : ∀ T ∈ Ioo a b, ∀ i, HasDerivAt (fun u => H u i) (Cp T i) T
   capacityIntegrable : ∀ i, IntervalIntegrable (fun T => Cp T i) volume a b
 
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions (fun T (_ : Fin 2) => T) (fun _ _ => 1) 1 2) :=
+  ⟨⟨by norm_num, fun _ => continuous_id.continuousOn,
+    fun T _ _ => hasDerivAt_id T, fun _ => intervalIntegrable_const⟩⟩
+
 theorem kirchhoff_hasDerivAt (ν : S → ℝ)
     (hd : ∀ i, HasDerivAt (fun u => H u i) (Cp t i) t) :
     HasDerivAt (fun T => reactionEnthalpy ν (H T)) (ν ⬝ᵥ Cp t) t := by

@@ -372,3 +372,11 @@ theorem modelAssumptions_bridge (M : ModelAssumptions K n) :
   rayleigh_stationary_iff M.hermitian M.nonzero
 
 end ChemPaperLib.Foundations.CourantFischer
+
+namespace ChemPaperLib.Foundations.CourantFischer
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions ℝ Unit) := by
+  refine ⟨⟨1, Matrix.isHermitian_one, PiLp.single 2 () (1 : ℝ), ?_⟩⟩
+  exact fun h => one_ne_zero ((PiLp.single_eq_zero_iff 2 ()).mp h)
+
+end ChemPaperLib.Foundations.CourantFischer

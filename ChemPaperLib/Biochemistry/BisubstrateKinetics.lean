@@ -538,4 +538,8 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  obtain ⟨m, _⟩ := modelAssumptions_satisfiable.1
+  exact ⟨m⟩
+
 end ChemPaperLib.Biochemistry.BisubstrateKinetics

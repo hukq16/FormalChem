@@ -540,3 +540,11 @@ theorem modelAssumptions_bridge {A : Matrix ι ι ℝ} (h : ModelAssumptions A) 
     projector_idempotent (pairing_pos hu hv).ne', primitive_powers_tendsto hp hr hv hu he hl⟩
 
 end ChemPaperLib.Foundations.PerronFrobenius
+
+namespace ChemPaperLib.Foundations.PerronFrobenius
+
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions (Matrix.of (fun _ _ : Unit => (1 : ℝ)))) := by
+  exact ⟨⟨fun _ _ => zero_le_one, 1, Nat.zero_lt_one, by simp⟩⟩
+
+end ChemPaperLib.Foundations.PerronFrobenius

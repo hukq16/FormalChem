@@ -413,4 +413,23 @@ theorem exists_supercriticalTrajectory (hA : 0 < A) (hB : 0 < B) {ambient G init
   exact ⟨e.symm, start, sol, start ▸ bound, limit⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  let water := 4 * Real.pi / 3
+  refine ⟨{
+    γ := 1, M := 1, ρ := 1, R := 1, T := 1, i := 1, n := 1, r := 1
+    dp := 2, waterMoles := water
+    γ_pos := zero_lt_one, M_pos := zero_lt_one, ρ_pos := zero_lt_one
+    R_pos := zero_lt_one, T_pos := zero_lt_one, i_pos := zero_lt_one
+    n_pos := zero_lt_one, r_pos := zero_lt_one
+    stationary := (youngLaplace_iff_stationary ..).2 (by norm_num)
+    water_content := by simp [water]
+    kelvinFactor := Real.exp 2
+    waterActivity := Real.exp (-(1 / water))
+    saturationRatio := Real.exp 2 * Real.exp (-(1 / water))
+    kelvin_law := by norm_num
+    dilute_raoult := by simp
+    equilibrium := rfl
+  }⟩
+
 end ChemPaperLib.EnvironmentalAndGeochemistry.KohlerActivation

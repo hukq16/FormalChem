@@ -35,6 +35,9 @@ structure ModelAssumptions where
   gap_pos : 0 < gap
   k_pos : 0 < k
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, 1, 1, one_pos, one_pos, one_pos⟩⟩
+
 variable (M : ModelAssumptions)
 
 /-- Energy of one spin, with true denoting excitation. -/

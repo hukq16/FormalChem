@@ -323,6 +323,38 @@ structure ModelAssumptions where
   gibbsDuhem : HasDerivAt (fun x => meanNumber Z β x / V) (ρ ^ 2 * κ) μ
   pairCount : numberVariance Z β μ = meanNumber Z β μ * (1 + ρ * ∫ x, totalCorrelation g x)
 
+/-- Equal weights for the empty and two-particle sectors give mean and variance one. -/
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  let sectors : Finset ℕ := {0, 2}
+  let Z : ℕ → ℝ := fun n => if n ∈ sectors then 1 else 0
+  have outside (j : ℕ) (μ : ℝ) (n : ℕ) (hn : n ∉ sectors) : momentTerm Z 1 j μ n = 0 := by
+    simp [momentTerm, Z, hn]
+  have D : GrandDomain Z 1 1 :=
+    ⟨one_pos, fun n => by simp [Z]; split <;> norm_num,
+      by simp [Z, sectors], fun j _ => summable_of_ne_finset_zero (outside j 1)⟩
+  have moments (j : ℕ) : momentSum Z 1 j 0 = (0 : ℝ) ^ j + 2 ^ j := by
+    rw [momentSum, tsum_eq_sum (outside j 0)]
+    simp [sectors, momentTerm, Z]
+  have mean : meanNumber Z 1 0 = 1 := by norm_num [meanNumber, grandPartition, moments]
+  have variance : numberVariance Z 1 0 = 1 := by
+    norm_num [numberVariance, grandPartition, mean, moments]
+  refine ⟨{
+    Z := Z, β := 1, μ := 0, upper := 1, ρ := 1, V := 1, kB := 1, T := 1, κ := 1
+    g := fun _ => 1
+    domain := D
+    interior := one_pos
+    inverseTemperature := by norm_num
+    density_pos := one_pos
+    volume_pos := one_pos
+    boltzmann_pos := one_pos
+    temperature_pos := one_pos
+    correlation_integrable := by
+      change Integrable (fun _ : Space => (1 : ℝ) - 1)
+      simp
+    mean_eq := by simp [mean]
+    gibbsDuhem := by simpa [variance] using meanNumber_hasDerivAt D (μ := 0) one_pos
+    pairCount := by simp [variance, mean, totalCorrelation] }⟩
+
 theorem compressibility_sum_rule (M : ModelAssumptions) :
     structureFactor M.ρ M.g 0 = (numberVariance M.Z M.β M.μ / meanNumber M.Z M.β M.μ : ℝ) ∧
       numberVariance M.Z M.β M.μ / meanNumber M.Z M.β M.μ = M.ρ * M.kB * M.T * M.κ := by

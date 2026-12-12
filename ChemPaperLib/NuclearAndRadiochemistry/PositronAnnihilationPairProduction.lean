@@ -232,4 +232,15 @@ theorem modelAssumptions_bridge (A : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨{
+    m := 1
+    M := 1
+    c := 1
+    u := PiLp.single 2 0 (1 : ℝ)
+    electron_mass_pos := zero_lt_one
+    target_mass_pos := zero_lt_one
+    light_speed_pos := zero_lt_one
+    beam_unit := by simp [PiLp.norm_single] }⟩
+
 end ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction

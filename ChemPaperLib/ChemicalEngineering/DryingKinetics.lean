@@ -317,5 +317,16 @@ theorem totalTime_tendsto_at_equilibrium {v x₀ : ℝ} (hv : 0 < v) (h₀ : d.c
   rw [totalTime_eq d v h₀ ⟨hx, le_of_lt hxc⟩, Real.log_div hc.ne' (sub_pos.mpr hx).ne']
   rfl
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨{ mass := 1, area := 1, equilibrium := 1, critical := 2, surface := 2, bulk := 1
+     transfer := id
+     mass_pos := zero_lt_one
+     area_pos := zero_lt_one
+     equilibrium_nonneg := zero_le_one
+     critical_gt := by norm_num
+     pressure_gt := by norm_num
+     transfer_pos := fun _ hv => hv
+     transfer_increasing := strictMono_id.strictMonoOn _ }⟩
+
 end
 end ChemPaperLib.ChemicalEngineering.DryingKinetics

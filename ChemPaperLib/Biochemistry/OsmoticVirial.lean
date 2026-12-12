@@ -296,4 +296,38 @@ theorem modelAssumptions_bridge :
   · simpa only [massVirial, secondVirial_split m.integrable] using reducedPressure_slope m
 
 end
+
+open Filter MeasureTheory ChemPaperLib.Foundations.Units in
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  have shell : shellDeficit (fun _ => 1) = fun _ => 0 := by
+    funext r
+    simp [shellDeficit]
+  have ideal : logGrand (fun _ => 1) (fun _ => 0) = id := by
+    funext a
+    simp [logGrand, pairCluster]
+  refine ⟨{
+    M := avogadroConstant.value
+    T := 1
+    v := 1
+    mass_pos := avogadroConstant_pos
+    temp_pos := zero_lt_one
+    volume_pos := zero_lt_one
+    weight := fun _ => 1
+    integrable := shell ▸ integrableOn_zero
+    activity := id
+    mu := fun c => -(boltzmannConstant.value * c)
+    pressure := fun c => boltzmannConstant.value * c
+    tail := fun _ => 0
+    pressureTail := fun _ => 0
+    countTail := fun _ => 0
+    activity_zero := tendsto_id.mono_left nhdsWithin_le_nhds
+    pressureTail_zero := tendsto_const_nhds
+    countTail_zero := tendsto_const_nhds
+    tail_value := Eventually.of_forall fun _ => by simp
+    tail_deriv := Eventually.of_forall fun c => by simpa using hasDerivAt_const c (0 : ℝ)
+    solvent_balance := Eventually.of_forall fun _ => by simp
+    solvent_cluster := Eventually.of_forall fun _ => by simp [ideal]
+    particle_count := Eventually.of_forall fun _ => by simp [ideal, avogadroConstant_pos.ne']
+  }⟩
+
 end ChemPaperLib.Biochemistry.OsmoticVirial

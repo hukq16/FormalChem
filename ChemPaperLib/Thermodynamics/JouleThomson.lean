@@ -147,6 +147,29 @@ structure ModelAssumptions (G : Field) (θ : ℝ → ℝ) (lo hi H₀ : ℝ) : P
   temperature_diff : ∀ p ∈ Ioo lo hi, DifferentiableAt ℝ θ p
   capacity_ne : ∀ p ∈ Ioo lo hi, heatCapacity G (θ p, p) ≠ 0
 
+/-- A quadratic Gibbs field has positive heat capacity along the unit isotherm. -/
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions (fun z => -(z.1 ^ 2)) (fun _ => 1) 1 2 1) := by
+  let G : Field := fun z => -(z.1 ^ 2)
+  have enthalpy : gibbsEnthalpy G = fun z => z.1 ^ 2 := by
+    funext z
+    have hd : DifferentiableAt ℝ G z := by unfold G; fun_prop
+    change G z + z.1 * -firstPartial G z = _
+    rw [firstPartial_eq_deriv G z hd]
+    simp [G]
+    ring
+  refine ⟨⟨continuousOn_const, ?_, ?_, fun _ _ => differentiableAt_const _, ?_⟩⟩
+  · intro p _
+    change gibbsEnthalpy G (1, p) = 1
+    rw [enthalpy]
+    norm_num
+  · intro p _
+    fun_prop
+  · intro p _
+    change firstPartial (gibbsEnthalpy G) (1, p) ≠ 0
+    rw [enthalpy, firstPartial_eq_deriv _ _ (by fun_prop)]
+    norm_num
+
 variable {θ : ℝ → ℝ} {lo hi H₀ : ℝ}
 
 private theorem path_slope (M : ModelAssumptions G θ lo hi H₀) {p : ℝ} (hp : p ∈ Ioo lo hi) :

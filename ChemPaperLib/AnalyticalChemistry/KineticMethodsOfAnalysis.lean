@@ -32,6 +32,10 @@ structure ModelAssumptions where
   initial_nonneg : 0 ≤ c 0
   ode : ∀ t, HasDerivAt c (-k * c t) t
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  refine ⟨⟨1, fun t => Real.exp (-t), zero_lt_one, (Real.exp_pos _).le, fun t => ?_⟩⟩
+  simpa using (hasDerivAt_id t).neg.exp
+
 /-- Product concentration measured from the initial baseline. -/
 def change (m : ModelAssumptions) (t : ℝ) : ℝ := m.c 0 - m.c t
 

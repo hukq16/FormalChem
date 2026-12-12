@@ -271,4 +271,7 @@ theorem modelAssumptions_bridge (M : ModelAssumptions ι) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions Unit) :=
+  ⟨⟨fun _ => 0, 1, zero_lt_one, ⟨()⟩⟩⟩
+
 end ChemPaperLib.ComputationalChemistry.ConformationalAveraging

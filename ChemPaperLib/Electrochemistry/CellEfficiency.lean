@@ -201,5 +201,23 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
   rw [polarization_power_balance]
   exact mul_nonneg M.current_pos.le hl
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  exact ⟨{
+    reversible := 4
+    target := 2
+    side := 1
+    current := 3
+    activation := 1
+    ohmic := 1
+    concentration := 1
+    reversible_pos := by norm_num
+    target_nonneg := by norm_num
+    side_nonneg := zero_le_one
+    current_pos := by norm_num
+    current_balance := by norm_num
+    activation_nonneg := zero_le_one
+    ohmic_nonneg := zero_le_one
+    concentration_nonneg := zero_le_one }⟩
+
 end
 end ChemPaperLib.Electrochemistry.CellEfficiency

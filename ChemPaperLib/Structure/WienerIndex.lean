@@ -423,4 +423,9 @@ theorem star_le_tree_le_path (G : SimpleGraph V) (h : G.IsTree) (r : V) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions (SimpleGraph.pathGraph 2)) := by
+  obtain ⟨hc, he⟩ := SimpleGraph.isTree_iff_connected_and_card.mp
+    (SimpleGraph.isTree_pathGraph_add_one 1)
+  exact ⟨⟨hc, he⟩⟩
+
 end ChemPaperLib.Structure.WienerIndex

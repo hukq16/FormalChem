@@ -334,5 +334,19 @@ theorem firstPrinciples_nernst_witness :
     exact ⟨N, K, L, fun _ => rfl, rfl, Set.mem_univ _, rfl, rfl, rfl, rfl,
       (Thermodynamics.entropyProduction_eq_zero_iff K (Set.mem_univ _)).2 (fun _ => rfl)⟩
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  exact ⟨{
+    E0 := 1
+    R := 1
+    T := 1
+    n := 1
+    F := 1
+    Q := 2
+    R_pos := one_pos
+    T_pos := one_pos
+    n_pos := one_pos
+    F_pos := one_pos
+    Q_pos := by norm_num }⟩
+
 end
 end ChemPaperLib.Electrochemistry.NernstEquation

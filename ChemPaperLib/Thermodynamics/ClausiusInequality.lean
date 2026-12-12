@@ -234,6 +234,27 @@ theorem isothermal_path_of_single_exchange {a b : State} (p : HeatPath) (t : Tem
 private def inverseTemperature : Weight :=
   ⟨fun t => 1 / t.val, continuous_const.div continuous_subtype_val (fun t => t.property.ne')⟩
 
+/-- With entropy as state coordinate, admissible ledgers satisfy the reduced-heat bound. -/
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions ℝ) := by
+  refine ⟨{
+    reference := ⟨1, one_pos⟩
+    origin := 0
+    possible := fun a b e => e inverseTemperature ≤ b - a
+    compose := ?_
+    kelvinPlanck := ?_
+    carnot := ?_
+    access := ?_ }⟩
+  · intro a b d e f he hf
+    change e inverseTemperature + f inverseTemperature ≤ d - a
+    linarith
+  · intro a q h
+    simpa [bath, inverseTemperature] using h
+  · intro a t q
+    refine ⟨-q / t.val, by field_simp [t.property.ne'], ?_⟩
+    simp [bath, inverseTemperature, div_eq_mul_inv]
+  · intro x
+    exact ⟨x, by simp [bath, inverseTemperature], by simp [bath, inverseTemperature]⟩
+
 private theorem ledger_inverse (c : List Contact) : ledger c inverseTemperature = reducedHeat c := by
   induction c with
   | nil => rfl

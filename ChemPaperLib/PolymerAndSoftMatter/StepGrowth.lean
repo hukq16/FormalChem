@@ -635,4 +635,8 @@ theorem firstPrinciples_stepGrowth_witness :
   · norm_num [gelPoint, SatisfiesTreeBranchExpectation, floryStockmayerDPw]
 
 end
+
+theorem modelAssumptions_nonempty : ModelAssumptions (1 / 2) (fun _ => 1 / 2) (fun _ => 0) :=
+  ⟨⟨by norm_num, by norm_num⟩, fun _ => rfl, fun _ => rfl⟩
+
 end ChemPaperLib.PolymerAndSoftMatter.StepGrowth

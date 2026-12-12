@@ -199,3 +199,10 @@ theorem modelAssumptions_bridge [DecidableEq T] (A : ModelAssumptions P T) :
   ⟨fires_stateEquation A.execution, pInvariant_conserved A.invariant ⟨A.sequence, A.execution⟩⟩
 
 end ChemPaperLib.Composition.PetriNet
+
+namespace ChemPaperLib.Composition.PetriNet
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions Unit Unit) :=
+  ⟨⟨⟨0, 0⟩, 0, 0, [], .nil _, 0, by simp [IsPInvariant]⟩⟩
+
+end ChemPaperLib.Composition.PetriNet

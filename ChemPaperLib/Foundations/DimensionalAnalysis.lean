@@ -286,4 +286,8 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
     by omega, by omega⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, 1, 1, by simp⟩⟩
+
 end ChemPaperLib.Foundations.DimensionalAnalysis

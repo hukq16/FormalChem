@@ -165,4 +165,8 @@ theorem modelAssumptions_bridge {E S : Type*} [Fintype S] (M : ModelAssumptions 
     rw [elementCount_neg, M.balanced_s, neg_zero]
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions Unit Unit) :=
+  ⟨⟨fun _ _ => 1, 0, 0, elementCount_zero _, elementCount_zero _⟩⟩
+
 end ChemPaperLib.Composition.StoichiometricMonoid

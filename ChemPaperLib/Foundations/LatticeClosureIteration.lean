@@ -226,4 +226,7 @@ theorem closed_sets_dual_iso :
 
 end Polarity
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions (id : Set Unit → Set Unit) 1) :=
+  ⟨⟨monotone_id, by simpa using powerset_height_bound Unit⟩⟩
+
 end ChemPaperLib.Foundations.LatticeClosureIteration

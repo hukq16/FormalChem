@@ -384,5 +384,9 @@ theorem modelAssumptions_bridge (m : ModelAssumptions c k l x) :
   exact ⟨u, hu, hpeak,
     peak_concentration_scaled m.solution m.feed_pos m.first_pos m.second_pos hpeak⟩
 
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions 1 1 2 (solution_exists 1 1 2).choose) :=
+  ⟨⟨zero_lt_one, zero_lt_one, by norm_num, (solution_exists 1 1 2).choose_spec⟩⟩
+
 end
 end ChemPaperLib.ChemicalEngineering.ConsecutiveReactions

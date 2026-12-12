@@ -36,6 +36,9 @@ structure ModelAssumptions where
   hbar_pos : 0 < hbar
   kB_pos : 0 < kB
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, 1, 1, 1, 1, one_pos, one_pos, one_pos, one_pos, one_pos⟩⟩
+
 variable (M : ModelAssumptions)
 
 /-- Density per unit angular frequency on the acoustic band. -/

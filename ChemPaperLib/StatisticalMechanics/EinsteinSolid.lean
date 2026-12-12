@@ -32,6 +32,9 @@ structure ModelAssumptions where
   omega_pos : 0 < omega
   kB_pos : 0 < kB
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, 1, 1, 1, one_pos, one_pos, one_pos, one_pos⟩⟩
+
 variable (M : ModelAssumptions)
 
 /-- Energy of one excitation quantum. -/

@@ -631,5 +631,8 @@ theorem benchmark_minimal_separating_observable (M : ModelAssumptions) :
   · norm_num [benchmarkObservables]
   all_goals simp [benchmarkObservables]
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, 1, 2, 1, one_pos, one_pos, by norm_num, one_pos⟩⟩
+
 end
 end ChemPaperLib.Electrochemistry.TafelIdentifiability

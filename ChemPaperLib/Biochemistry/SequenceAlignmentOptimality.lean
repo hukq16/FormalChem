@@ -520,4 +520,11 @@ theorem modelAssumptions_bridge [IsOrderedAddMonoid R] (h : ModelAssumptions A B
       apply max_eq_left
       cases q <;> first | exact h.openRight_nonpos y | exact h.extendRight_nonpos y
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions Bool Bool Int) := by
+  let scoring : Scoring Bool Bool Int :=
+    ⟨fun x y => if x = y then 1 else -1, fun _ => -2, fun _ => -1,
+      fun _ => -2, fun _ => -1⟩
+  exact ⟨⟨scoring, fun _ => (by decide : (-2 : Int) ≤ 0), fun _ => (by decide : (-1 : Int) ≤ 0),
+    fun _ => (by decide : (-2 : Int) ≤ 0), fun _ => (by decide : (-1 : Int) ≤ 0)⟩⟩
+
 end ChemPaperLib.Biochemistry.SequenceAlignmentOptimality

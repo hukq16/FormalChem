@@ -132,4 +132,8 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) (t : ℝ) :
   refine ⟨integrated_rate_law M.balance t, ?_, log_concentration_hasDerivAt M.balance M.initial_pos t⟩
   simpa using half_life_iff M.balance M.rate_pos M.initial_pos 0 t
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  obtain ⟨c, hc, h₀⟩ := (solution_existsUnique 1 1).exists
+  exact ⟨⟨1, c, zero_lt_one, h₀.symm ▸ zero_lt_one, hc⟩⟩
+
 end ChemPaperLib.Kinetics.FirstOrderRateLaws

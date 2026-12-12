@@ -294,5 +294,14 @@ theorem series_tank_optimal_residence {feed k₁ k₂ : ℝ}
     · rintro rfl
       rfl
 
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions 4 parallelStoich ![2, 1]) := by
+  refine ⟨⟨by norm_num, ?_, ?_⟩⟩
+  · intro e r
+    fin_cases r <;> norm_num [equivalents, parallelStoich, Fin.sum_univ_succ]
+  · rw [parallel_outlet_from_extents]
+    intro i
+    fin_cases i <;> norm_num
+
 end
 end ChemPaperLib.ChemicalEngineering.ConversionSelectivity

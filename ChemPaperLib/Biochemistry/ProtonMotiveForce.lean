@@ -164,4 +164,10 @@ theorem modelAssumptions_bridge (M : ModelAssumptions R T F inside outside oxyge
    permeant_ion_equilibrium_iff one_ne_zero M.faraday_pos M.inside_pos M.outside_pos⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 1 1 1 2 1 1 3 3 0) := by
+  refine ⟨⟨zero_lt_one, zero_lt_one, zero_lt_one, zero_lt_one, by norm_num,
+    zero_lt_one, by norm_num, le_rfl, ?_⟩⟩
+  norm_num
+
 end ChemPaperLib.Biochemistry.ProtonMotiveForce

@@ -207,4 +207,8 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
   simpa [foldingFreeEnergy] using hanti.antitone M.C_nonneg
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, 1, zero_lt_one, 1, zero_lt_one, 1, zero_le_one⟩⟩
+
 end ChemPaperLib.Biochemistry.TwoStateProteinFolding

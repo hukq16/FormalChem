@@ -475,4 +475,10 @@ theorem modelAssumptions_bridge (H : Graph (Fin (n+1)) E) (h : ModelAssumptions 
   ⟨fun e => by simp [Graph.incidence, h.loopless e], treeCount_eq_eigenvalue_product H h.connected⟩
 
 end
+
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions (n := 0) (⟨Empty.elim, Empty.elim⟩ : Graph (Fin 1) Empty)) := by
+  refine ⟨⟨fun e => e.elim, fun u v => congrArg _ ?_⟩⟩
+  exact Subsingleton.elim (α := Fin 1) u v
+
 end ChemPaperLib.Foundations.MatrixTree

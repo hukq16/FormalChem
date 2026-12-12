@@ -239,3 +239,10 @@ theorem average_eq_bound_iff (L : Matrix n n ℝ →ₗ[ℝ] ℝ) {b : ℝ}
     · simp [h σ hpos]
 
 end ChemPaperLib.Foundations.BirkhoffVonNeumann
+
+namespace ChemPaperLib.Foundations.BirkhoffVonNeumann
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions Unit) :=
+  ⟨⟨fun _ _ => 1, fun _ _ => zero_le_one, fun _ => by simp, fun _ => by simp⟩⟩
+
+end ChemPaperLib.Foundations.BirkhoffVonNeumann

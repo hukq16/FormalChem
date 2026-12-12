@@ -239,4 +239,13 @@ theorem modelAssumptions_bridge {d : ℕ} {I c v : ℝ} {X : ℝ → ℝ}
 
 end
 
+theorem modelAssumptions_nonempty : ModelAssumptions 0 1 1 1 (fun t => 1 - Real.exp (-t)) := by
+  refine ⟨zero_lt_one, zero_lt_one, zero_lt_one, by simp, ?_⟩
+  have hvol : extendedVolume 0 1 1 1 = id := by
+    funext t
+    simp [extendedVolume_eq, rateConstant]
+  intro t _
+  rw [hvol, deriv_id]
+  simpa using (((hasDerivAt_id t).neg.exp).const_sub 1).hasDerivWithinAt
+
 end ChemPaperLib.MaterialsAndSolidState.AvramiKinetics

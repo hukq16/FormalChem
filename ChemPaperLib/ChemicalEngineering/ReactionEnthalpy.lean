@@ -432,4 +432,14 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  refine ⟨{ n := 2, nu := ![-1, 1], Cp := fun i _ => ![1, 2] i
+            T0 := 1, H0 := ![3, 1], T1 := 1, T2 := 2
+            T1_lt_T2 := by norm_num
+            cp_continuous := ⟨1, zero_lt_one, fun _ => continuousOn_const⟩
+            deltaCp_pos := ?_, exothermic := ?_ }⟩
+  · intro T _
+    norm_num [deltaCp, Fin.sum_univ_two]
+  · norm_num [reactionEnthalpy, molarEnthalpy, Fin.sum_univ_two]
+
 end ChemPaperLib.ChemicalEngineering.ReactionEnthalpy

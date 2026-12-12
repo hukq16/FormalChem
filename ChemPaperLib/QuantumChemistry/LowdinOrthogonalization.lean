@@ -371,4 +371,10 @@ theorem modelAssumptions_bridge (M : ModelAssumptions 𝕜 E n) :
   exact gram_eq_one_iff_orthonormal.mpr hx
 
 end
+
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions ℂ (EuclideanSpace ℂ (Fin 2)) 2) := by
+  let b := EuclideanSpace.basisFun (Fin 2) ℂ
+  exact ⟨⟨b, b.orthonormal.linearIndependent⟩⟩
+
 end ChemPaperLib.QuantumChemistry.LowdinOrthogonalization

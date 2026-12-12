@@ -125,4 +125,8 @@ theorem modelAssumptions_bridge {n : ℕ} (M : ModelAssumptions (R := R) n) :
     slaterDeterminant_scale_orbital M.psi M.occupied 2⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions (R := ℤ) 1) :=
+  ⟨⟨fun _ _ => 1, 0⟩⟩
+
 end ChemPaperLib.QuantumChemistry.DeterminantExpansion

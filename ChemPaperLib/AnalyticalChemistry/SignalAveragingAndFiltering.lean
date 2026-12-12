@@ -1,3 +1,4 @@
+import Mathlib.Probability.Distributions.Gaussian.Real
 import Mathlib.Probability.Moments.Variance
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.Tactic
@@ -39,6 +40,15 @@ structure ModelAssumptions (μ : Measure Ω) (e : Fin n → Ω → ℝ) (σ : �
   centered : ∀ i, ∫ ω, e i ω ∂μ = 0
   independent : Pairwise fun i j => IndepFun (e i) (e j) μ
   common_variance : ∀ i, variance (e i) μ = σ ^ 2
+
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions (Measure.pi fun _ : Fin 2 => gaussianReal 0 1)
+      (fun i w => w i) 1) := by
+  have law (i : Fin 2) := (measurePreserving_eval (fun _ : Fin 2 => gaussianReal 0 1) i).hasLaw
+  refine ⟨⟨by decide, zero_lt_one, fun i => (law i).memLp (memLp_id_gaussianReal 2),
+    fun i => (law i).integral_eq.trans integral_id_gaussianReal, ?_, fun i => ?_⟩⟩
+  · exact fun _ _ hij => (iIndepFun_pi (X := fun _ => id) (fun _ => aemeasurable_id)).indepFun hij
+  · simpa using (law i).variance_eq.trans variance_id_gaussianReal
 
 /-- Output on one window of noisy signal samples. -/
 def filtered (w s : Fin n → ℝ) (e : Fin n → Ω → ℝ) (ω : Ω) : ℝ :=

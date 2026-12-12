@@ -32,6 +32,10 @@ structure ModelAssumptions (n : ℕ) where
   N : Fin n → ℝ
   N_pos : ∀ i, 0 < N i
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 2) :=
+  ⟨⟨by decide, 1, one_pos, 1, one_pos, fun _ => 1, fun _ => one_pos,
+    fun _ => 1, fun _ => one_pos⟩⟩
+
 noncomputable def moleFraction {n : ℕ} (N : Fin n → ℝ) (i : Fin n) : ℝ :=
   N i / ∑ j, N j
 

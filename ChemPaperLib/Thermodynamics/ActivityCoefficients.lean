@@ -97,6 +97,10 @@ structure ModelAssumptions {k : ℕ} (G : Amounts k → ℝ) (D : Set (Amounts k
   differentiable : DifferentiableOn ℝ G D
   thermal_pos : 0 < rt
 
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions (fun _ : Amounts 2 => 0) univ 1) :=
+  ⟨⟨isOpen_univ, fun _ _ _ _ => (mul_zero _).symm, differentiableOn_const 0, one_pos⟩⟩
+
 variable {k : ℕ} {G : Amounts k → ℝ} {D : Set (Amounts k)} {rt : ℝ}
 
 private lemma expandPartial (n v : Amounts k) :

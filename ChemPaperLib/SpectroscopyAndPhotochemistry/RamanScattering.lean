@@ -321,4 +321,8 @@ theorem intensity_ratio_tendsto_one :
   ring
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, 1, 1, one_pos, one_pos, one_pos⟩⟩
+
 end ChemPaperLib.SpectroscopyAndPhotochemistry.RamanScattering

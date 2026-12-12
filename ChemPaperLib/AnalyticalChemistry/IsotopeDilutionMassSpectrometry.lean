@@ -301,6 +301,11 @@ structure ModelAssumptions where
       spikeRatio * denominatorAmount spike spikeRatio)) /
     (recovery * (denominatorAmount sample sampleRatio + denominatorAmount spike spikeRatio))
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  refine ⟨⟨1, 1, 1, 2, 1, 7 / 5, zero_lt_one, zero_lt_one, zero_lt_one,
+    by norm_num, ⟨zero_lt_one, le_rfl⟩, ?_⟩⟩
+  norm_num [denominatorAmount]
+
 theorem modelAssumptions_bridge (m : ModelAssumptions) :
     sampleAmount m.spike m.sampleRatio m.spikeRatio m.observedRatio = m.sample ∧
       m.observedRatio ∈ Set.Ioo m.sampleRatio m.spikeRatio ∧

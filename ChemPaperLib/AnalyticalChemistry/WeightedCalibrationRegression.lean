@@ -1,6 +1,7 @@
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.Calculus.Deriv.Mul
+import Mathlib.Probability.Distributions.Gaussian.Real
 import Mathlib.Probability.Moments.Variance
 import Mathlib.Tactic
 
@@ -229,6 +230,20 @@ structure ModelAssumptions (μ : Measure Ω) (w x : Fin n → ℝ) (Y : Fin n �
   independent : Pairwise fun i j => IndepFun (Y i) (Y j) μ
   response_mean : ∀ i, (∫ t, Y i t ∂μ) = a + b * x i
   response_variance : ∀ i, variance (Y i) μ = s ^ 2 / w i
+
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions (Measure.pi fun i : Fin 2 =>
+      gaussianReal (1 + i.val) (1 + i.val)) (fun i => (1 + (i.val : ℝ))⁻¹)
+      (fun i => (i.val : ℝ)) (fun i w => w i) 1 1 1) := by
+  have law (i : Fin 2) :=
+    (measurePreserving_eval (fun j : Fin 2 => gaussianReal (1 + j.val) (1 + j.val)) i).hasLaw
+  refine ⟨⟨⟨fun i => by positivity, ?_, ?_⟩, zero_lt_one,
+    fun i => (law i).memLp (memLp_id_gaussianReal 2), ?_, fun i => ?_, fun i => ?_⟩⟩
+  · norm_num [mass, Fin.sum_univ_two]
+  · norm_num [determinant, mass, second, first, dot, Fin.sum_univ_two]
+  · exact fun _ _ hij => (iIndepFun_pi (X := fun _ => id) (fun _ => aemeasurable_id)).indepFun hij
+  · simpa using (law i).integral_eq.trans integral_id_gaussianReal
+  · simpa using (law i).variance_eq.trans variance_id_gaussianReal
 
 def estimate (c : Fin n → ℝ) (Y : Fin n → Ω → ℝ) (t : Ω) : ℝ :=
   dot c (fun i => Y i t)

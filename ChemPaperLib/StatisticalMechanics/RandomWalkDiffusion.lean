@@ -218,6 +218,9 @@ structure ModelAssumptions where
   length_pos : 0 < stepLength
   time_pos : 0 < stepTime
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, 1, one_pos, one_pos⟩⟩
+
 theorem modelAssumptions_bridge (m : ModelAssumptions) (n : ℕ) {t : ℝ} (ht : 0 < t) (x : ℝ) :
     let D := diffusivity m.stepLength m.stepTime
     0 < D ∧

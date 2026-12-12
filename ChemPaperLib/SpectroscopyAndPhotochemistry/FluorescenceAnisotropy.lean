@@ -256,4 +256,8 @@ theorem fast_tumbling_limit (r₀ : ℝ) (hτ : 0 < τ) (hV : 0 < V) (hT : 0 < T
 
 end
 
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions (decay 1 1) (decay (2 / 5) 1) 1 (2 / 5) 1 1) :=
+  ⟨⟨one_pos, one_pos, one_pos, fun _ _ => rfl, fun _ _ => rfl⟩⟩
+
 end ChemPaperLib.SpectroscopyAndPhotochemistry.FluorescenceAnisotropy

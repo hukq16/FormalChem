@@ -230,4 +230,16 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
     productRatioFromTS_strictAnti M.RT_pos⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨{
+    A := 1
+    A_pos := zero_lt_one
+    GtsA := 1
+    GtsB := 1
+    GA := 0
+    GB := 0
+    RT := 1
+    RT_pos := zero_lt_one }⟩
+
 end ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple

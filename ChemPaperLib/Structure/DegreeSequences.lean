@@ -648,4 +648,8 @@ theorem modelAssumptions_bridge {n : ℕ} {d : Fin n → ℕ} (h : ModelAssumpti
     exact (erdos_gallai h.nonincreasing).1 ⟨G, hr⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions (fun _ : Fin 2 => 1)) :=
+  ⟨⟨antitone_const, fun _ => by decide⟩⟩
+
 end ChemPaperLib.Structure.DegreeSequences

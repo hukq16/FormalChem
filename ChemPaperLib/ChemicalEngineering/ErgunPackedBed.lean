@@ -185,4 +185,8 @@ theorem modelAssumptions_bridge (m : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1 / 2, 1, 1, 1, 1, by constructor <;> norm_num,
+    zero_lt_one, zero_lt_one, zero_lt_one, zero_lt_one⟩⟩
+
 end ChemPaperLib.ChemicalEngineering.ErgunPackedBed

@@ -256,6 +256,27 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
   · exact donnanRatio_shift_invariant M.z M.F M.R M.T M.phi1 M.phi2 M.gauge
   · exact electrochem_shift_phi M.mu1 M.z M.F M.phi1 M.gauge
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  exact ⟨{
+    mu1 := 0
+    mu2 := Real.log 2
+    z := 1
+    F := 1
+    phi1 := Real.log 2
+    phi2 := 0
+    R := 1
+    T := 1
+    a1 := 1
+    a2 := 2
+    gauge := 0
+    z_ne := one_ne_zero
+    F_pos := one_pos
+    R_pos := one_pos
+    T_pos := one_pos
+    a1_pos := one_pos
+    a2_pos := by norm_num
+    phase_eq := by simp }⟩
+
 end
 
 end ChemPaperLib.Electrochemistry.ElectrochemicalPotential

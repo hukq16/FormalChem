@@ -129,6 +129,10 @@ structure ModelAssumptions (α k spike g rA rIS s : ℝ) : Prop where
   standard_response_ne_zero : rIS ≠ 0
   standard_amount_ne_zero : s ≠ 0
 
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions 1 1 1 1 1 1 1) := by
+  exact ⟨by constructor <;> simp⟩
+
 theorem modelAssumptions_bridge (h : ModelAssumptions α k spike g rA rIS s) :
     -xIntercept spike (additionSignal α k b native 0 - b)
       (additionSignal α k b native spike - b) = native ∧

@@ -28,6 +28,9 @@ structure ModelAssumptions where
   a_pos : 0 < a
   b_pos : 0 < b
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, zero_lt_one, 1, 2, by decide, by decide⟩⟩
+
 /-- Molar solubility of an `a:b` salt in pure water by the solubility product alone. -/
 noncomputable def molarSolubility (Ksp : ℝ) (a b : ℕ) : ℝ :=
   (Ksp / ((a : ℝ) ^ a * (b : ℝ) ^ b)) ^ (1 / ((a : ℝ) + (b : ℝ)))

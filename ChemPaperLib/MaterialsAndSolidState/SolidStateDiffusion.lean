@@ -278,4 +278,12 @@ theorem slabFlux_strictMonoOn_temperature {D₀ Q R L a b : ℝ} (h₀ : 0 < D�
     hL (sub_pos.mpr hdrop) (diffusivity_strictMonoOn h₀ hQ hR hx hy hxy)
 
 end
+
+theorem modelAssumptions_nonempty : ModelAssumptions (n := 1) (fun _ => 1)
+    (fun _ _ => 1) 0 0 := by
+  refine ⟨differentiable_const _, differentiableAt_const _, ?_, ?_⟩
+  · intro i
+    simp [gradient]
+  · simpa [Conserves, divergence, flux, gradient] using (hasDerivAt_const (0 : ℝ) (1 : ℝ))
+
 end ChemPaperLib.MaterialsAndSolidState.SolidStateDiffusion

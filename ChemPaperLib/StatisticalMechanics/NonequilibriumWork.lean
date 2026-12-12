@@ -664,4 +664,20 @@ theorem release_exponential_work (t : ℝ) :
   exact h
 
 end TranslatingTrap
+theorem TranslatingTrap.modelAssumptions_nonempty : Nonempty TranslatingTrap.ModelAssumptions :=
+  ⟨⟨1, 1, 1, 1, one_pos, one_pos, one_pos⟩⟩
+
+theorem FiniteProtocol.modelAssumptions_nonempty : Nonempty (FiniteProtocol.ModelAssumptions (Fin 2)) := by
+  refine ⟨⟨1, one_pos, fun i => i.val, fun i => i.val, fun i j => if i = j then 1 else 0,
+    ?_, ?_, ?_⟩⟩
+  · intro i j
+    split <;> norm_num
+  · intro i
+    simp
+  · intro j
+    simp
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions (ℝ × ℝ)) :=
+  TranslatingTrap.modelAssumptions_nonempty.map TranslatingTrap.model
+
 end ChemPaperLib.StatisticalMechanics.NonequilibriumWork

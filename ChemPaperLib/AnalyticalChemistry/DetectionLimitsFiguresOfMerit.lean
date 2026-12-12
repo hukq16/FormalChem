@@ -52,6 +52,9 @@ structure ModelAssumptions where
   slope_pos : 0 < slope
   sd_pos : 0 < sd
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨fun c => 1 + c, 1, 1, 1, fun _ => by simp, zero_lt_one, zero_lt_one⟩⟩
+
 variable {f : ℝ → ℝ} {b m s : ℝ}
 
 private theorem netSignal_eq (hf : ∀ c, f c = b + m * c) (c : ℝ) :

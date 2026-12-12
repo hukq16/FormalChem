@@ -540,4 +540,10 @@ theorem ethylene_energy : piEnergy (pathGraph 2) = 2 := by
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions (pathGraph 2)) := by
+  refine ⟨⟨0, -1, by norm_num, fun j => -eigenvalue (pathGraph 2) j,
+    fun _ => by simp, ?_⟩⟩
+  rw [ethylene_roots]
+  simpa using Multiset.pair_comm (-1 : ℝ) 1
+
 end ChemPaperLib.Structure.CoulsonFormula

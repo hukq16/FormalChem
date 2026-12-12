@@ -203,4 +203,19 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) {r₀ r x duration : ℝ}
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨{
+    source := 0
+    source_nonneg := le_rfl
+    flux := fun _ => 0
+    sphere_balance := fun _ _ => zero_mul _
+    mu := 0
+    mu_nonneg := le_rfl
+    transmission := fun _ => 1
+    removal := ⟨rfl, fun x _ => by simpa using (hasDerivAt_const x (1 : ℝ)).hasDerivWithinAt⟩
+    conversion := 1
+    conversion_nonneg := zero_le_one
+    scatter := 0
+    scatter_nonneg := le_rfl }⟩
+
 end ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding

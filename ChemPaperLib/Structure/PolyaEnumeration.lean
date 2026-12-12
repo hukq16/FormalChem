@@ -284,4 +284,8 @@ theorem modelAssumptions_bridge [Group G] [Fintype G] [MulAction G X] [Fintype X
   ⟨polya_enumeration w, BurnsideOrbits.orbitCount_pos ⟨fun _ => M.available_colour.some⟩⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions Bool) :=
+  ⟨⟨⟨false⟩⟩⟩
+
 end ChemPaperLib.Structure.PolyaEnumeration

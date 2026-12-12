@@ -414,5 +414,13 @@ theorem separationFactor_tendsto_one {α x : ℝ} (ha : 1 < α) (hx : x ∈ Ioo 
   simpa only [separationFactor, div_self hox.ne'] using
     factor_tendsto hx hx.2 (permeateFraction_tendsto_one ha hx)
 
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions 1 1 1 1 1 0 0 (1 / 2) (1 / 4) (1 / 2) (1 / 4)
+      (FickDiffusion.affineConcentration 1 (1 / 2) (1 / 4))
+      (fun _ => FickDiffusion.slabFlux 1 1 (1 / 2 - 1 / 4))) := by
+  refine ⟨⟨FickDiffusion.affineSolution zero_lt_one zero_lt_one,
+    zero_lt_one, zero_lt_one, zero_lt_one, ?_, ?_, ?_, ?_, ?_, ?_⟩⟩ <;>
+    norm_num [HenryLaw.Equilibrium]
+
 end
 end ChemPaperLib.ChemicalEngineering.MembraneSeparation

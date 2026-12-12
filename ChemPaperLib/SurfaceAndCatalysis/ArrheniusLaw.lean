@@ -182,5 +182,21 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
   ⟨tenDegreeRatio_strictAntiOn M.A_pos M.Ea_pos M.R_pos,
     apparentEnergy_eq M.A_pos M.B_pos M.R_pos M.p_pos M.T_pos⟩
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  exact ⟨{
+    A := 1
+    Ea := 2
+    B := 1
+    Hads := -1
+    R := 1
+    T := 1
+    p := 1
+    A_pos := one_pos
+    Ea_pos := by norm_num
+    B_pos := one_pos
+    R_pos := one_pos
+    T_pos := one_pos
+    p_pos := one_pos }⟩
+
 end
 end ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw

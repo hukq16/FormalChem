@@ -167,5 +167,8 @@ theorem logForwardRate_hasDerivAt_logReverseRate {α : ℝ} (hα : α ≠ 1) (β
   apply ((logForwardRate_hasDerivAt_enthalpy M α β _).comp y hi).congr_deriv
   field_simp [sub_ne_zero.mpr hα.symm, M.R_pos.ne', M.T_pos.ne']
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, 1, 1, Real.exp 1, 1, one_pos, one_pos, Real.exp_pos _, one_pos, by simp⟩⟩
+
 end
 end ChemPaperLib.SurfaceAndCatalysis.BellEvansPolanyi

@@ -321,4 +321,12 @@ theorem modelAssumptions_bridge (r : Config (Fin n)) (h : ModelAssumptions P r) 
 
 end
 
+theorem modelAssumptions_nonempty : ∃ P : ForceField 1, ModelAssumptions P 0 := by
+  let P : ForceField 1 := ⟨⊥, 0, 0, 0, 0, 0, 0, 0⟩
+  have hp (i j : Fin 1) : ¬ i < j := by
+    rw [Subsingleton.elim i j]
+    exact lt_irrefl _
+  refine ⟨P, ⟨?_, fun _ _ => le_rfl, fun _ _ => le_rfl⟩⟩
+  constructor <;> rintro ⟨i, p⟩ h <;> simp [P, bonds, bends, torsions, nonbonded, hp] at h
+
 end ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField

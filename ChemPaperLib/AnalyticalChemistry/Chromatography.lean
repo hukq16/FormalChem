@@ -41,6 +41,9 @@ structure ModelAssumptions (L A B C α k : ℝ) : Prop where
   selectivity_gt_one : 1 < α
   retention_pos : 0 < k
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 1 1 1 2 1) := by
+  exact ⟨by constructor <;> norm_num⟩
+
 variable {L A B C α k u : ℝ}
 
 private theorem uOpt_pos (hB : 0 < B) (hC : 0 < C) : 0 < uOpt B C :=

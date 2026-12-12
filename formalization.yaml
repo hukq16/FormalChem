@@ -593,6 +593,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.AcidBase.ka_of_chemicalPotential_equilibrium
           - ChemPaperLib.AnalyticalChemistry.AcidBase.existsUnique_equilibrium_H_of_cb
           - ChemPaperLib.AnalyticalChemistry.AcidBase.firstPrinciples_acidBase_witness
+          - ChemPaperLib.AnalyticalChemistry.AcidBase.modelAssumptions_nonempty
 
   - id: M3-BeerLambert
     title: "Multi-component Beer–Lambert identifiability, perturbation bounds and Gauss–Markov optimality"
@@ -645,6 +646,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.Chromatography.purnellResolution_strictMono_k
           - ChemPaperLib.AnalyticalChemistry.Chromatography.resolutionOfVelocity_le_opt
           - ChemPaperLib.AnalyticalChemistry.Chromatography.resolutionOfVelocity_eq_opt_iff
+          - ChemPaperLib.AnalyticalChemistry.Chromatography.modelAssumptions_nonempty
 
   - id: M3-StepGrowth
     title: "Carothers equation, Schulz–Flory dispersity and Flory–Stockmayer gelation threshold"
@@ -686,6 +688,7 @@ entries:
           - ChemPaperLib.PolymerAndSoftMatter.StepGrowth.sfNumber_sfWeight_of_masterEq
           - ChemPaperLib.PolymerAndSoftMatter.StepGrowth.floryStockmayerDPw_of_branching_expectation
           - ChemPaperLib.PolymerAndSoftMatter.StepGrowth.firstPrinciples_stepGrowth_witness
+          - ChemPaperLib.PolymerAndSoftMatter.StepGrowth.modelAssumptions_nonempty
 
   - id: M3-FloryHuggins
     title: "Flory–Huggins polymer solution mixing free energy, spinodal curve and critical consolute point"
@@ -2443,6 +2446,7 @@ entries:
           - ChemPaperLib.Thermodynamics.IdealSolutionMixing.volumeMixing_eq_zero_of_extensive
           - ChemPaperLib.Thermodynamics.IdealSolutionMixing.raoultPressure_of_phaseEquilibrium
           - ChemPaperLib.Thermodynamics.IdealSolutionMixing.firstPrinciples_idealSolution_witness
+          - ChemPaperLib.Thermodynamics.IdealSolutionMixing.modelAssumptions_nonempty
 
   - id: M4-W1-ArrheniusLaw
     title: "Arrhenius rate law monotonicity, curvature inflection and two-temperature inversion"
@@ -2477,6 +2481,7 @@ entries:
           - ChemPaperLib.Kinetics.ArrheniusLaw.kramers_harmonic_escape_eq_arrhenius
           - ChemPaperLib.Kinetics.ArrheniusLaw.kramers_barrier_activation_energy
           - ChemPaperLib.Kinetics.ArrheniusLaw.firstPrinciples_arrhenius_witness
+          - ChemPaperLib.Kinetics.ArrheniusLaw.modelAssumptions_nonempty
 
   - id: M4-W1-SpinHalf
     title: "Pauli spin-half algebra, directional spectra and Bloch sphere bijection"
@@ -2503,6 +2508,7 @@ entries:
           - ChemPaperLib.QuantumChemistry.SpinHalf.bloch_sphere_surjective
           - ChemPaperLib.QuantumChemistry.SpinHalf.blochVector_third_eq_population_difference
           - ChemPaperLib.QuantumChemistry.SpinHalf.bloch_orthogonal_iff_antipodal
+          - ChemPaperLib.QuantumChemistry.SpinHalf.modelAssumptions_nonempty
 
   - id: M4-W1-Equipartition
     title: "Classical equipartition theorem, ideal gas and harmonic oscillator heat capacities"
@@ -2529,6 +2535,7 @@ entries:
           - ChemPaperLib.StatisticalMechanics.Equipartition.harmonicHeatCapacity
           - ChemPaperLib.StatisticalMechanics.Equipartition.dulongPetit
           - ChemPaperLib.StatisticalMechanics.Equipartition.dofSumEnergy_nonneg
+          - ChemPaperLib.StatisticalMechanics.Equipartition.modelAssumptions_nonempty
 
   - id: M4-W1-LangmuirIsotherm
     title: "Langmuir adsorption isotherm, concavity, Lineweaver-Burk linearization and capacity recovery"
@@ -2564,6 +2571,7 @@ entries:
           - ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.grandPotential_hasDerivAt_coverage
           - ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.competitiveCoverage_eq_boltzmann_site
           - ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.firstPrinciples_langmuir_witness
+          - ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm.modelAssumptions_nonempty
 
   - id: M4-W1-NernstEquation
     title: "Nernst equation, equilibrium constant relation and Gibbs temperature-pressure coefficients"
@@ -2597,6 +2605,7 @@ entries:
           - ChemPaperLib.Electrochemistry.NernstEquation.equilibriumConstant_of_zeroPotential
           - ChemPaperLib.Electrochemistry.NernstEquation.gibbsHelmholtz_enthalpy_of_cellPotential
           - ChemPaperLib.Electrochemistry.NernstEquation.firstPrinciples_nernst_witness
+          - ChemPaperLib.Electrochemistry.NernstEquation.modelAssumptions_nonempty
 
   - id: M4-W1-SolubilityProductPrecipitation
     title: "Solubility product equilibria, general common-ion convexity and selective precipitation criteria"
@@ -2630,6 +2639,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.existsUnique_commonIon_solubility
           - ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.selectivePrecipitation_of_gibbs_driving_forces
           - ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.firstPrinciples_solubility_witness
+          - ChemPaperLib.AnalyticalChemistry.SolubilityProductPrecipitation.modelAssumptions_nonempty
 
   - id: M4-W1-StokesEinstein
     title: "Einstein relation, Stokes-Einstein diffusivity and 3D mean-square displacement"
@@ -2663,6 +2673,7 @@ entries:
           - ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.stokesEinstein_of_zeroFlux_and_stokesDrag
           - ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.perAxisMSD_of_heatKernel_variance
           - ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.firstPrinciples_stokesEinstein_witness
+          - ChemPaperLib.PolymerAndSoftMatter.StokesEinstein.modelAssumptions_nonempty
 
   - id: M4-W1-HeatExchangerLMTD
     title: "Logarithmic mean temperature difference bounds, monotonicity and exchanger area identities"
@@ -2697,6 +2708,7 @@ entries:
           - ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.cocurrent_area_eq_requiredArea
           - ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.countercurrent_solution_exists
           - ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.firstPrinciples_lmtd_witness
+          - ChemPaperLib.ChemicalEngineering.HeatExchangerLMTD.modelAssumptions_nonempty
 
   - id: M4-W1-HaldaneRelationReversibleKinetics
     title: "Reversible enzyme kinetics, detailed balance and the Haldane relation"
@@ -2730,6 +2742,7 @@ entries:
           - ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.qssa_entropyProduction_nonneg
           - ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.haldane_of_chemicalPotential_balance
           - ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.firstPrinciples_haldane_witness
+          - ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics.modelAssumptions_nonempty
 
   - id: M4-W2-CrystalPacking
     title: "Packing fractions of the cubic crystal structures"
@@ -2756,6 +2769,7 @@ entries:
           - ChemPaperLib.MaterialsAndSolidState.CrystalPacking.faceCentred_lt_one
           - ChemPaperLib.MaterialsAndSolidState.CrystalPacking.packing_ratio_bodyCentred_simpleCubic
           - ChemPaperLib.MaterialsAndSolidState.CrystalPacking.packing_ratio_faceCentred_simpleCubic
+          - ChemPaperLib.MaterialsAndSolidState.CrystalPacking.modelAssumptions_nonempty
 
   - id: M4-W2-BurnsideOrbits
     title: "Burnside lemma and orbit counting for molecular substitution patterns"
@@ -2782,6 +2796,7 @@ entries:
           - ChemPaperLib.Structure.BurnsideOrbits.twoSitePatterns_card
           - ChemPaperLib.Structure.BurnsideOrbits.twoSitePatterns_cover
           - ChemPaperLib.Structure.BurnsideOrbits.twoSitePatterns_antichain
+          - ChemPaperLib.Structure.BurnsideOrbits.modelAssumptions_nonempty
 
   - id: M4-W2-HammettEquation
     title: "Hammett substituent constants and the linear free-energy relation"
@@ -2808,6 +2823,7 @@ entries:
           - ChemPaperLib.OrganicAndInorganic.HammettEquation.rateRatio_strictMono
           - ChemPaperLib.OrganicAndInorganic.HammettEquation.rateRatio_strictAnti
           - ChemPaperLib.OrganicAndInorganic.HammettEquation.rateRatio_add
+          - ChemPaperLib.OrganicAndInorganic.HammettEquation.modelAssumptions_nonempty
 
   - id: M4-W2-RotationalSpectrum
     title: "Rigid rotor rotational spectrum, line spacing and intensity envelope"
@@ -2834,6 +2850,7 @@ entries:
           - ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.lineIntensity_strictAntiOn_physical
           - ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.lineIntensity_ratio
           - ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.lineIntensity_ratio_ge_one_iff
+          - ChemPaperLib.SpectroscopyAndPhotochemistry.RotationalSpectrum.modelAssumptions_nonempty
 
   - id: M4-W2-RadiocarbonDating
     title: "Radiocarbon dating: inversion and uncertainty"
@@ -2860,6 +2877,7 @@ entries:
           - ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.calibration_not_injective
           - ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.age_hasDerivAt
           - ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.age_linear_uncertainty
+          - ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating.modelAssumptions_nonempty
 
   - id: M4-W2-ConformationalAveraging
     title: "Conformational ensembles and Boltzmann averaging"
@@ -2886,6 +2904,7 @@ entries:
           - ChemPaperLib.ComputationalChemistry.ConformationalAveraging.partition_antitone
           - ChemPaperLib.ComputationalChemistry.ConformationalAveraging.gap_decay
           - ChemPaperLib.ComputationalChemistry.ConformationalAveraging.average_highEnergy_contribution
+          - ChemPaperLib.ComputationalChemistry.ConformationalAveraging.modelAssumptions_nonempty
 
   - id: M4-W2-IsotopeMixing
     title: "Two-endmember isotope mass balance"
@@ -2912,6 +2931,7 @@ entries:
           - ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.delta_mixture_exact
           - ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.two_isotope_collinear
           - ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.fraction_from_delta
+          - ChemPaperLib.EnvironmentalAndGeochemistry.IsotopeMixing.modelAssumptions_nonempty
 
   - id: M4-W2-JensenConvexity
     title: "Jensen inequality and convexity of thermodynamic potentials"
@@ -2938,6 +2958,7 @@ entries:
           - ChemPaperLib.Foundations.JensenConvexity.convex_sum
           - ChemPaperLib.Foundations.JensenConvexity.convex_max
           - ChemPaperLib.Foundations.JensenConvexity.convex_sq
+          - ChemPaperLib.Foundations.JensenConvexity.modelAssumptions_nonempty
 
   - id: M4-W2-LogisticGrowth
     title: "Logistic growth: exact solution, equilibria and stability"
@@ -2964,6 +2985,7 @@ entries:
           - ChemPaperLib.Dynamics.LogisticGrowth.equilibrium_zero
           - ChemPaperLib.Dynamics.LogisticGrowth.equilibrium_capacity
           - ChemPaperLib.Dynamics.LogisticGrowth.solution_unique
+          - ChemPaperLib.Dynamics.LogisticGrowth.modelAssumptions_nonempty
 
   - id: M4-W2-SedimentationEquilibrium
     title: "Sedimentation equilibrium of colloidal suspensions"
@@ -2990,6 +3012,7 @@ entries:
           - ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.freeEnergy_eq_iff
           - ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.freeEnergy_sub_gibbs
           - ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.gibbs_nonneg
+          - ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium.modelAssumptions_nonempty
 
   - id: M4-W3-LeverRule
     title: "Two-phase mass balance and the lever rule"
@@ -3016,6 +3039,7 @@ entries:
           - ChemPaperLib.Thermodynamics.LeverRule.overallComposition_mem_interval
           - ChemPaperLib.Thermodynamics.LeverRule.overallVector_from_component_balance
           - ChemPaperLib.Thermodynamics.LeverRule.leverFractionL_eq_amountFraction
+          - ChemPaperLib.Thermodynamics.LeverRule.modelAssumptions_nonempty
 
   - id: M4-W3-CollisionTheory
     title: "Hard-sphere collision theory and the steric factor"
@@ -3042,6 +3066,7 @@ entries:
           - ChemPaperLib.Kinetics.CollisionTheory.thresholdRateCoefficient_eq
           - ChemPaperLib.Kinetics.CollisionTheory.stericFactor_le_one_of_crossSection_le
           - ChemPaperLib.Kinetics.CollisionTheory.stericFactor_of_arrhenius
+          - ChemPaperLib.Kinetics.CollisionTheory.modelAssumptions_nonempty
 
   - id: M4-W3-TafelKinetics
     title: "Tafel asymptotics of electrode kinetics"
@@ -3068,6 +3093,7 @@ entries:
           - ChemPaperLib.Electrochemistry.TafelKinetics.tafelLine_decade_shift_iff
           - ChemPaperLib.Electrochemistry.TafelKinetics.exchangeCurrentFromIntercept_eq
           - ChemPaperLib.Electrochemistry.TafelKinetics.tafelRelativeError_le
+          - ChemPaperLib.Electrochemistry.TafelKinetics.modelAssumptions_nonempty
 
   - id: M4-W3-RigidRotor
     title: "Rigid rotor partition function, symmetry number and rotational heat capacity"
@@ -3094,6 +3120,7 @@ entries:
           - ChemPaperLib.StatisticalMechanics.RigidRotor.rotEntropy_symmetry_shift
           - ChemPaperLib.StatisticalMechanics.RigidRotor.rotEntropy_strictAnti_symmetry
           - ChemPaperLib.StatisticalMechanics.RigidRotor.rotClassicalHeatCapacity_eq
+          - ChemPaperLib.StatisticalMechanics.RigidRotor.modelAssumptions_nonempty
 
   - id: M4-W3-DeterminantExpansion
     title: "Laplace expansion and cofactor identities for determinants"
@@ -3120,6 +3147,7 @@ entries:
           - ChemPaperLib.QuantumChemistry.DeterminantExpansion.slaterDeterminant_spin_blocks
           - ChemPaperLib.QuantumChemistry.DeterminantExpansion.overlapMatrix_det_eq
           - ChemPaperLib.QuantumChemistry.DeterminantExpansion.slaterDeterminant_linear_dependent_orbitals
+          - ChemPaperLib.QuantumChemistry.DeterminantExpansion.modelAssumptions_nonempty
 
   - id: M4-W3-UncertaintyPropagation
     title: "Propagation of uncertainty in derived analytical quantities"
@@ -3146,6 +3174,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.UncertaintyPropagation.quotient_partial_deriv_second
           - ChemPaperLib.AnalyticalChemistry.UncertaintyPropagation.propagatedVariance_product_eq_relative
           - ChemPaperLib.AnalyticalChemistry.UncertaintyPropagation.propagatedVariance_quotient_eq_relative
+          - ChemPaperLib.AnalyticalChemistry.UncertaintyPropagation.modelAssumptions_nonempty
 
   - id: M4-W3-TwoStateProteinFolding
     title: "Two-state protein folding and the linear free-energy model"
@@ -3172,6 +3201,7 @@ entries:
           - ChemPaperLib.Biochemistry.TwoStateProteinFolding.equilibrium_eq_boltzmann_ratio
           - ChemPaperLib.Biochemistry.TwoStateProteinFolding.vanTHoff_slope
           - ChemPaperLib.Biochemistry.TwoStateProteinFolding.vanTHoffEnthalpy_eq_calorimetric
+          - ChemPaperLib.Biochemistry.TwoStateProteinFolding.modelAssumptions_nonempty
 
   - id: M4-W3-HagenPoiseuille
     title: "Hagen-Poiseuille flow in a circular tube"
@@ -3198,6 +3228,7 @@ entries:
           - ChemPaperLib.ChemicalEngineering.HagenPoiseuille.wallShear_eq
           - ChemPaperLib.ChemicalEngineering.HagenPoiseuille.wallShear_pos
           - ChemPaperLib.ChemicalEngineering.HagenPoiseuille.velocityProfile_le_centreline
+          - ChemPaperLib.ChemicalEngineering.HagenPoiseuille.modelAssumptions_nonempty
 
   - id: M4-W3-StoichiometricMonoid
     title: "Stoichiometry as a monoid homomorphism on free commutative monoids"
@@ -3224,6 +3255,7 @@ entries:
           - ChemPaperLib.Composition.StoichiometricMonoid.reactionBalanced_iff
           - ChemPaperLib.Composition.StoichiometricMonoid.reactionBalanced_compose
           - ChemPaperLib.Composition.StoichiometricMonoid.elementBalanced_iff_column_balanced
+          - ChemPaperLib.Composition.StoichiometricMonoid.modelAssumptions_nonempty
 
   - id: M4-W3-CompetitiveLangmuir
     title: "Competitive Langmuir adsorption and separation selectivity"
@@ -3250,6 +3282,7 @@ entries:
           - ChemPaperLib.SurfaceAndCatalysis.CompetitiveLangmuir.coverage2_strictMono_pressure
           - ChemPaperLib.SurfaceAndCatalysis.CompetitiveLangmuir.coverage2_strictAnti_competitor
           - ChemPaperLib.SurfaceAndCatalysis.CompetitiveLangmuir.coverage1_eq_langmuir_of_zero_competitor
+          - ChemPaperLib.SurfaceAndCatalysis.CompetitiveLangmuir.modelAssumptions_nonempty
 
   - id: Electrochemistry-TafelIdentifiability
     title: "Mechanistic non-uniqueness of Tafel slopes, explicit assumption ledger, and identifiability-breaking observables"
@@ -3518,6 +3551,7 @@ entries:
           - ChemPaperLib.Electrochemistry.TafelIdentifiability.benchmarkObservables_grounded
           - ChemPaperLib.Electrochemistry.TafelIdentifiability.benchmark_five_observable_separation
           - ChemPaperLib.Electrochemistry.TafelIdentifiability.benchmark_minimal_separating_observable
+          - ChemPaperLib.Electrochemistry.TafelIdentifiability.modelAssumptions_nonempty
   - id: Conjecture-PhaseEq-NRTL-Wilson
     title: "Strict convexity criterion for the general n-component NRTL Gibbs energy, with Wilson, Tsuboka-Katayama, and regular-solution companions"
     domain: Thermodynamics
@@ -3922,6 +3956,7 @@ entries:
           - ChemPaperLib.ChemicalEngineering.HenryLaw.distribution_independent
           - ChemPaperLib.ChemicalEngineering.HenryLaw.distribution_eq_exp_transfer
           - ChemPaperLib.ChemicalEngineering.HenryLaw.log_henryConstant_deriv_of_heat_released
+          - ChemPaperLib.ChemicalEngineering.HenryLaw.modelAssumptions_nonempty
 
   - id: M4-W5-ReactionEnthalpy
     title: "Kirchhoff law and Hess law for reaction enthalpies"
@@ -3948,6 +3983,7 @@ entries:
           - ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.reactionEnthalpy_neg
           - ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.exothermic_magnitude_strictAnti
           - ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.heatPerConversion_strictAnti
+          - ChemPaperLib.ChemicalEngineering.ReactionEnthalpy.modelAssumptions_nonempty
 
   - id: M4-W5-PetriNet
     title: "Petri net semantics for reaction networks: markings and firing"
@@ -3974,6 +4010,7 @@ entries:
           - ChemPaperLib.Composition.PetriNet.reaction_enabled_iff
           - ChemPaperLib.Composition.PetriNet.reaction_incidence_column
           - ChemPaperLib.Composition.PetriNet.reaction_reachable_mem_stoichSubspace
+          - ChemPaperLib.Composition.PetriNet.modelAssumptions_nonempty
 
   - id: M4-W5-WiringDiagrams
     title: "Wiring diagrams and operadic interconnection"
@@ -4000,6 +4037,7 @@ entries:
           - ChemPaperLib.Composition.WiringDiagrams.shapeFunctor_map_edge
           - ChemPaperLib.Composition.WiringDiagrams.shapeFunctor_route
           - ChemPaperLib.Composition.WiringDiagrams.eval_iff_shape_route
+          - ChemPaperLib.Composition.WiringDiagrams.modelAssumptions_nonempty
 
   - id: M4-W5-FirstIntegrals
     title: "First integrals and conservative planar systems"
@@ -4026,6 +4064,7 @@ entries:
           - ChemPaperLib.Dynamics.FirstIntegrals.lyapunov_antitone
           - ChemPaperLib.Dynamics.FirstIntegrals.lyapunov_periodic_stationary
           - ChemPaperLib.Dynamics.FirstIntegrals.lyapunov_no_nonconstant_periodic
+          - ChemPaperLib.Dynamics.FirstIntegrals.modelAssumptions_nonempty
 
   - id: M4-W5-LinearSystems
     title: "Linear systems, matrix exponential and stability trichotomy"
@@ -4052,6 +4091,7 @@ entries:
           - ChemPaperLib.Dynamics.LinearSystems.lyapunovStable_iff_spectrum
           - ChemPaperLib.Dynamics.LinearSystems.unstable_iff_spectrum
           - ChemPaperLib.Dynamics.LinearSystems.asymptoticallyStable_iff_spectrum
+          - ChemPaperLib.Dynamics.LinearSystems.modelAssumptions_nonempty
 
   - id: M4-W5-ScalarFlows
     title: "Classification of equilibria in scalar autonomous flows"
@@ -4104,6 +4144,7 @@ entries:
           - ChemPaperLib.Electrochemistry.ElectrochemicalPotential.donnan_log_ratio
           - ChemPaperLib.Electrochemistry.ElectrochemicalPotential.donnan_equilibrium_composition
           - ChemPaperLib.Electrochemistry.ElectrochemicalPotential.donnanRatio_shift_invariant
+          - ChemPaperLib.Electrochemistry.ElectrochemicalPotential.modelAssumptions_nonempty
 
   - id: M4-W5-DarcyFlow
     title: "Darcy's law and one-dimensional groundwater flow"
@@ -4130,6 +4171,7 @@ entries:
           - ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.parallelDischarge_eq
           - ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.parallelConductivity_lt_max_of_ne
           - ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.parallelConductivity_gt_seriesConductivity
+          - ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow.modelAssumptions_nonempty
 
   - id: M4-W5-CauchyBinet
     title: "Cauchy-Binet formula and Gram determinant volumes"
@@ -4182,6 +4224,7 @@ entries:
           - ChemPaperLib.Foundations.Gershgorin.real_symm_posDef_of_strict_dominant
           - ChemPaperLib.Foundations.Gershgorin.root_re_nonpos
           - ChemPaperLib.Foundations.Gershgorin.compartment_eigenvalue_re_nonpos
+          - ChemPaperLib.Foundations.Gershgorin.modelAssumptions_nonempty
 
   - id: M4-W5-FirstOrderRateLaws
     title: "First-order rate laws, half-life and exponential decay"
@@ -4208,6 +4251,7 @@ entries:
           - ChemPaperLib.Kinetics.FirstOrderRateLaws.half_life_independent_of_initial
           - ChemPaperLib.Kinetics.FirstOrderRateLaws.concentration_after_n_half_lives
           - ChemPaperLib.Kinetics.FirstOrderRateLaws.half_life_iff_arrhenius
+          - ChemPaperLib.Kinetics.FirstOrderRateLaws.modelAssumptions_nonempty
 
   - id: M4-W5-DulongPetit
     title: "Dulong-Petit law and its classical limit"
@@ -4260,6 +4304,7 @@ entries:
           - ChemPaperLib.MaterialsAndSolidState.LeverRule.totalAlphaFraction_endpoints
           - ChemPaperLib.MaterialsAndSolidState.LeverRule.totalAlphaFraction_decomposition
           - ChemPaperLib.MaterialsAndSolidState.LeverRule.proeutecticFraction_lt_totalAlphaFraction
+          - ChemPaperLib.MaterialsAndSolidState.LeverRule.modelAssumptions_nonempty
 
   - id: M4-W5-AngularMomentum
     title: "Angular momentum algebra and ladder operators"
@@ -4286,6 +4331,7 @@ entries:
           - ChemPaperLib.QuantumChemistry.AngularMomentum.irreducible_ladder_basis
           - ChemPaperLib.QuantumChemistry.AngularMomentum.projection_spectrum
           - ChemPaperLib.QuantumChemistry.AngularMomentum.casimir_scalar
+          - ChemPaperLib.QuantumChemistry.AngularMomentum.modelAssumptions_nonempty
 
   - id: M4-W5-SlaterDeterminant
     title: "Slater determinants and antisymmetry of many-electron states"
@@ -4312,6 +4358,7 @@ entries:
           - ChemPaperLib.QuantumChemistry.SlaterDeterminant.two_electron_exchange_decomposition
           - ChemPaperLib.QuantumChemistry.SlaterDeterminant.antisymmetric_sector_span
           - ChemPaperLib.QuantumChemistry.SlaterDeterminant.spin_shell_overfilled
+          - ChemPaperLib.QuantumChemistry.SlaterDeterminant.modelAssumptions_nonempty
 
   - id: M4-W5-ChemicalShift
     title: "Nuclear shielding, chemical shift and field-independent ppm scale"
@@ -4338,6 +4385,7 @@ entries:
           - ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.shiftPPM_strictAntiOn_shielding
           - ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.lambDiamagneticShielding_strictResponse
           - ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.shiftPPM_change_reference
+          - ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift.modelAssumptions_nonempty
 
   - id: M4-W5-KoopmansIonization
     title: "Koopmans' theorem and ionization energies from orbital energies"
@@ -4364,6 +4412,7 @@ entries:
           - ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.determinantEnergy_empty
           - ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.determinantEnergy_singleton
           - ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.determinantEnergy_pair
+          - ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization.modelAssumptions_nonempty
 
   - id: M4-W5-MicrocanonicalEnsemble
     title: "Microcanonical ensemble, equal a priori probability and Boltzmann entropy"
@@ -4390,6 +4439,7 @@ entries:
           - ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.oscillator_shell_card
           - ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.oscillator_entropy_interpolation
           - ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.oscillator_temperature
+          - ChemPaperLib.StatisticalMechanics.MicrocanonicalEnsemble.modelAssumptions_nonempty
 
   - id: M4-W5-DegreeSequences
     title: "Erdos-Gallai degree sequence characterization"
@@ -4416,6 +4466,7 @@ entries:
           - ChemPaperLib.Structure.DegreeSequences.molecularGraphical_iff
           - ChemPaperLib.Structure.DegreeSequences.molecular_erdos_gallai
           - ChemPaperLib.Structure.DegreeSequences.hydrogenCount_of_realization
+          - ChemPaperLib.Structure.DegreeSequences.modelAssumptions_nonempty
 
   - id: M4-W5-ArrheniusLaw
     title: "Apparent catalytic activation energy and temperature sensitivity ratios"
@@ -4442,6 +4493,7 @@ entries:
           - ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.apparentEnergy_eq
           - ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.apparentEnergy_lowCoverage
           - ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.apparentEnergy_saturation
+          - ChemPaperLib.SurfaceAndCatalysis.ArrheniusLaw.modelAssumptions_nonempty
 
   - id: M4-W5-ClausiusInequality
     title: "Clausius inequality and entropy increase in isolated systems"
@@ -4468,6 +4520,7 @@ entries:
           - ChemPaperLib.Thermodynamics.ClausiusInequality.integral_reversible_cycle_eq_zero
           - ChemPaperLib.Thermodynamics.ClausiusInequality.isolated_entropy_nondecreasing
           - ChemPaperLib.Thermodynamics.ClausiusInequality.isolated_entropy_eq_iff_reversible
+          - ChemPaperLib.Thermodynamics.ClausiusInequality.modelAssumptions_nonempty
 
   - id: M4-W5-MaxwellRelations
     title: "Maxwell relations from exactness of thermodynamic differentials"
@@ -4494,6 +4547,7 @@ entries:
           - ChemPaperLib.Thermodynamics.MaxwellRelations.maxwell_helmholtz
           - ChemPaperLib.Thermodynamics.MaxwellRelations.maxwell_enthalpy
           - ChemPaperLib.Thermodynamics.MaxwellRelations.maxwell_gibbs
+          - ChemPaperLib.Thermodynamics.MaxwellRelations.modelAssumptions_nonempty
 
   - id: M4-W6-ConductometricTitration
     title: "Conductometric titration and breakpoint identification"
@@ -4520,6 +4574,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.ConductometricTitration.weak_increases_before
           - ChemPaperLib.AnalyticalChemistry.ConductometricTitration.weak_steepens_iff
           - ChemPaperLib.AnalyticalChemistry.ConductometricTitration.weak_unique_intersection_iff
+          - ChemPaperLib.AnalyticalChemistry.ConductometricTitration.modelAssumptions_nonempty
 
   - id: M4-W6-DetectionLimitsFiguresOfMerit
     title: "Detection limits and figures of merit for a linear calibration"
@@ -4546,6 +4601,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.detectionLimit_replicateMean
           - ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.linearRange_eq_interval
           - ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.linearRange_foldSpan
+          - ChemPaperLib.AnalyticalChemistry.DetectionLimitsFiguresOfMerit.modelAssumptions_nonempty
 
   - id: M4-W6-KineticMethodsOfAnalysis
     title: "Kinetic methods of analysis: initial-rate and fixed-time determinations"
@@ -4572,6 +4628,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.mixture_determinant_ne_zero
           - ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.mixture_recover_both
           - ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.mixture_equalRates
+          - ChemPaperLib.AnalyticalChemistry.KineticMethodsOfAnalysis.modelAssumptions_nonempty
 
   - id: M4-W7-QualityControlCharts
     title: "Statistical quality control charts for analytical measurement"
@@ -4598,6 +4655,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.QualityControlCharts.cusum_expected_drift
           - ChemPaperLib.AnalyticalChemistry.QualityControlCharts.geometric_average_run_length
           - ChemPaperLib.AnalyticalChemistry.QualityControlCharts.average_run_length_antitone
+          - ChemPaperLib.AnalyticalChemistry.QualityControlCharts.modelAssumptions_nonempty
 
   - id: M4-W7-RedoxIndicatorTransition
     title: "Redox indicator transition ranges and end-point detection"
@@ -4624,6 +4682,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.two_electron_half_width
           - ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.endpoint_overlap_iff
           - ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.endpoint_on_monotone_segment_iff
+          - ChemPaperLib.AnalyticalChemistry.RedoxIndicatorTransition.modelAssumptions_nonempty
 
   - id: M4-W6-DegreeOfReductionBalance
     title: "Degree of reduction and theoretical biomass yields"
@@ -4650,6 +4709,7 @@ entries:
           - ChemPaperLib.Biochemistry.DegreeOfReductionBalance.biomass_yield_le
           - ChemPaperLib.Biochemistry.DegreeOfReductionBalance.biomass_yield_eq_iff
           - ChemPaperLib.Biochemistry.DegreeOfReductionBalance.maximum_product_yield
+          - ChemPaperLib.Biochemistry.DegreeOfReductionBalance.modelAssumptions_nonempty
 
   - id: M4-W6-OsmoticVirial
     title: "Osmotic virial expansion for protein solutions"
@@ -4676,6 +4736,7 @@ entries:
           - ChemPaperLib.Biochemistry.OsmoticVirial.repulsive_pressure_excess
           - ChemPaperLib.Biochemistry.OsmoticVirial.attractive_pressure_deficit
           - ChemPaperLib.Biochemistry.OsmoticVirial.quadratic_osmotic_stability
+          - ChemPaperLib.Biochemistry.OsmoticVirial.modelAssumptions_nonempty
 
   - id: M4-W7-ProteinChargeIsoelectricPoint
     title: "Net protein charge, buffering and the isoelectric point"
@@ -4702,6 +4763,7 @@ entries:
           - ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.netCharge_add_basic
           - ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.isoelectricPoint_lt_add_basic
           - ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.twoSite_isoelectricPoint_iff
+          - ChemPaperLib.Biochemistry.ProteinChargeIsoelectricPoint.modelAssumptions_nonempty
 
   - id: M4-W6-ScatchardAnalysis
     title: "Scatchard transformation and its statistical limitations"
@@ -4728,6 +4790,7 @@ entries:
           - ChemPaperLib.Biochemistry.ScatchardAnalysis.paired_residual_score
           - ChemPaperLib.Biochemistry.ScatchardAnalysis.paired_means_on_line
           - ChemPaperLib.Biochemistry.ScatchardAnalysis.paired_ols_slope_bias
+          - ChemPaperLib.Biochemistry.ScatchardAnalysis.modelAssumptions_nonempty
 
   - id: M4-W6-ConversionSelectivity
     title: "Conversion, yield and selectivity relations"
@@ -4754,6 +4817,7 @@ entries:
           - ChemPaperLib.ChemicalEngineering.ConversionSelectivity.series_tank_yield_from_balances
           - ChemPaperLib.ChemicalEngineering.ConversionSelectivity.series_tank_selectivity_from_balances
           - ChemPaperLib.ChemicalEngineering.ConversionSelectivity.series_tank_optimal_residence
+          - ChemPaperLib.ChemicalEngineering.ConversionSelectivity.modelAssumptions_nonempty
 
   - id: M4-W6-MolecularMechanicsForceField
     title: "Molecular-mechanics force fields and bonded topology"
@@ -4780,6 +4844,7 @@ entries:
           - ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.potential_smoothAt
           - ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.localMin_force_and_curvature
           - ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.localMin_of_minimizing_sequence
+          - ChemPaperLib.ComputationalChemistry.MolecularMechanicsForceField.modelAssumptions_nonempty
 
   - id: M4-W6-CellEfficiency
     title: "Voltage, faradaic and energy efficiency of electrochemical cells"
@@ -4806,6 +4871,7 @@ entries:
           - ChemPaperLib.Electrochemistry.CellEfficiency.ohmicPower_peak_gap
           - ChemPaperLib.Electrochemistry.CellEfficiency.ohmicPower_le_peak
           - ChemPaperLib.Electrochemistry.CellEfficiency.ohmicPower_eq_peak_iff
+          - ChemPaperLib.Electrochemistry.CellEfficiency.modelAssumptions_nonempty
 
   - id: M4-W6-FaradayLaws
     title: "Faraday's laws of electrolysis"
@@ -4832,6 +4898,7 @@ entries:
           - ChemPaperLib.Electrochemistry.FaradayLaws.efficiency_mem_unitInterval
           - ChemPaperLib.Electrochemistry.FaradayLaws.efficiency_eq_one_iff
           - ChemPaperLib.Electrochemistry.FaradayLaws.efficiency_singlePathway
+          - ChemPaperLib.Electrochemistry.FaradayLaws.modelAssumptions_nonempty
 
   - id: M4-W7-SolubilityProduct
     title: "Solubility product and common-ion precipitation"
@@ -4858,6 +4925,7 @@ entries:
           - ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.saturationIndex_pos_iff
           - ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.saturationIndex_neg_iff
           - ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.saturationIndex_zero_iff
+          - ChemPaperLib.EnvironmentalAndGeochemistry.SolubilityProduct.modelAssumptions_nonempty
 
   - id: M4-W7-BirkhoffVonNeumann
     title: "Birkhoff-von Neumann theorem on doubly stochastic matrices"
@@ -4884,6 +4952,7 @@ entries:
           - ChemPaperLib.Foundations.BirkhoffVonNeumann.linearMaximum
           - ChemPaperLib.Foundations.BirkhoffVonNeumann.linearMinimum
           - ChemPaperLib.Foundations.BirkhoffVonNeumann.average_eq_bound_iff
+          - ChemPaperLib.Foundations.BirkhoffVonNeumann.modelAssumptions_nonempty
 
   - id: M4-W7-LatticeClosureIteration
     title: "Finite-height lattice fixed-point iteration and chemical closure operators"
@@ -4910,6 +4979,7 @@ entries:
           - ChemPaperLib.Foundations.LatticeClosureIteration.species_closure_laws
           - ChemPaperLib.Foundations.LatticeClosureIteration.reaction_closure_laws
           - ChemPaperLib.Foundations.LatticeClosureIteration.closed_sets_dual_iso
+          - ChemPaperLib.Foundations.LatticeClosureIteration.modelAssumptions_nonempty
 
   - id: M4-W7-SylvesterInertia
     title: "Sylvester law of inertia and quadratic form classification"
@@ -4936,6 +5006,7 @@ entries:
           - ChemPaperLib.Foundations.SylvesterInertia.morseIndex_congruence
           - ChemPaperLib.Foundations.SylvesterInertia.minimumCurvature_congruence
           - ChemPaperLib.Foundations.SylvesterInertia.stationaryHessian_coordinateChange
+          - ChemPaperLib.Foundations.SylvesterInertia.modelAssumptions_nonempty
 
   - id: M4-W7-PositronAnnihilationPairProduction
     title: "Positron annihilation and pair production thresholds"
@@ -4962,6 +5033,7 @@ entries:
           - ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.longitudinal_doppler_shift
           - ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.doppler_line_width
           - ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.momentum_width_from_line
+          - ChemPaperLib.NuclearAndRadiochemistry.PositronAnnihilationPairProduction.modelAssumptions_nonempty
 
   - id: M4-W7-RadiationAttenuation
     title: "Exponential attenuation, half-value layers and mean free path"
@@ -4988,6 +5060,7 @@ entries:
           - ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.homogeneous_layers
           - ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.two_layer_intensity
           - ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.multilayer_optical_depth
+          - ChemPaperLib.NuclearAndRadiochemistry.RadiationAttenuation.modelAssumptions_nonempty
 
   - id: M4-W7-RadiationDoseShielding
     title: "Radiation dose quantities and shielding estimators"
@@ -5014,6 +5087,7 @@ entries:
           - ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.primaryRate_le_shieldedRate
           - ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.exposureDose_constant
           - ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.time_distance_shielding
+          - ChemPaperLib.NuclearAndRadiochemistry.RadiationDoseShielding.modelAssumptions_nonempty
 
   - id: M4-W7-RadiochemicalYield
     title: "Radiochemical yield, carrier and specific activity"
@@ -5040,6 +5114,7 @@ entries:
           - ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.mass_lt_of_specificActivity_gt
           - ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.aliquot_specificActivity
           - ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.isotopeDilution_unknownMass
+          - ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield.modelAssumptions_nonempty
 
   - id: M4-W7-AlkaneConformationalAnalysis
     title: "Torsional potentials and Boltzmann populations of alkane rotamers"
@@ -5066,6 +5141,7 @@ entries:
           - ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.anti_to_gauche_ratio
           - ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.gauche_populations_equal
           - ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.total_gauche_to_anti_ratio
+          - ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis.modelAssumptions_nonempty
 
   - id: M4-W6-RandomWalkDiffusion
     title: "Random walk, Gaussian diffusion limit and the diffusion equation"
@@ -5092,6 +5168,7 @@ entries:
           - ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.heatKernel_integral
           - ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.heatKernel_spaceDerivative
           - ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.heatKernel_diffusionEquation
+          - ChemPaperLib.StatisticalMechanics.RandomWalkDiffusion.modelAssumptions_nonempty
 
   - id: M4-W6-FirstLawCycle
     title: "First law, cyclic processes and path independence of internal energy"
@@ -5118,6 +5195,7 @@ entries:
           - ChemPaperLib.Thermodynamics.FirstLawCycle.adiabatic_cycle_work_zero
           - ChemPaperLib.Thermodynamics.FirstLawCycle.adiabatic_work_from_other_path
           - ChemPaperLib.Thermodynamics.FirstLawCycle.internalEnergy_hasFDerivAt
+          - ChemPaperLib.Thermodynamics.FirstLawCycle.modelAssumptions_nonempty
 
   - id: M4-W10-MethodValidationStatistics
     title: "Statistical comparison of analytical methods: bias, precision and outliers"
@@ -5144,6 +5222,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.f_test_size
           - ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.dixonQ_mem_unitInterval
           - ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.dixon_reject_iff
+          - ChemPaperLib.AnalyticalChemistry.MethodValidationStatistics.modelAssumptions_nonempty
 
   - id: M4-W10-PhotometricErrorPropagation
     title: "Photometric error propagation and the optimum transmittance"
@@ -5170,6 +5249,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.errorCurve_at_one
           - ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.multiplicative_error
           - ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.multiplicative_strictMono
+          - ChemPaperLib.AnalyticalChemistry.PhotometricErrorPropagation.modelAssumptions_nonempty
 
   - id: M4-W10-StandardAdditionAndInternalStandard
     title: "Standard addition and internal standardization"
@@ -5196,6 +5276,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.signal_ratio_response_factor
           - ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.signal_ratio_linear
           - ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.ratio_recovers_amount
+          - ChemPaperLib.AnalyticalChemistry.StandardAdditionAndInternalStandard.modelAssumptions_nonempty
 
   - id: M4-W10-WeightedCalibrationRegression
     title: "Weighted least squares for heteroscedastic calibration"
@@ -5222,6 +5303,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.inverseCalibration_derivative
           - ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.inverseCalibration_standardError
           - ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.interpolationSE_strictMono
+          - ChemPaperLib.AnalyticalChemistry.WeightedCalibrationRegression.modelAssumptions_nonempty
 
   - id: M4-W10-PhotolysisRate
     title: "Photolysis rates from actinic flux and quantum yields"
@@ -5248,6 +5330,7 @@ entries:
           - ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.concentration_constant_in_dark
           - ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.eFoldingTime_iff
           - ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.meanLifetime_eq_reciprocal
+          - ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate.modelAssumptions_nonempty
 
   - id: M4-W10-RadiativeForcing
     title: "Logarithmic radiative forcing by greenhouse gases"
@@ -5274,6 +5357,7 @@ entries:
           - ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.doubling_forcing
           - ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.doubling_baseline_independent
           - ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.co2_doubling_bounds
+          - ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing.modelAssumptions_nonempty
 
   - id: M4-W10-DiffusionControlled
     title: "Diffusion-controlled reaction rates and the Smoluchowski encounter rate"
@@ -5300,6 +5384,7 @@ entries:
           - ChemPaperLib.Kinetics.DiffusionControlled.observedRate_eq_encounterRate_mul_probability
           - ChemPaperLib.Kinetics.DiffusionControlled.reactionControlled_limit
           - ChemPaperLib.Kinetics.DiffusionControlled.diffusionControlled_limit
+          - ChemPaperLib.Kinetics.DiffusionControlled.modelAssumptions_nonempty
 
   - id: M4-W10-AvramiKinetics
     title: "Johnson-Mehl-Avrami-Kolmogorov transformation kinetics"
@@ -5326,6 +5411,7 @@ entries:
           - ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.fraction_eq_half_iff
           - ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.avramiPlot_affine
           - ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.avramiPlot_slope
+          - ChemPaperLib.MaterialsAndSolidState.AvramiKinetics.modelAssumptions_nonempty
 
   - id: M4-W10-BornLandeLattice
     title: "Born-Lande lattice energy and bulk modulus"
@@ -5352,6 +5438,7 @@ entries:
           - ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.rocksalt_bulkModulus
           - ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.cohesiveEnergy_madelung_scale
           - ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.cohesiveEnergy_charge_scale
+          - ChemPaperLib.MaterialsAndSolidState.BornLandeLattice.modelAssumptions_nonempty
 
   - id: M4-W8-BensonGroupAdditivity
     title: "Benson group additivity for ideal-gas thermochemistry"
@@ -5378,6 +5465,7 @@ entries:
           - ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.homologous_exchange
           - ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.entropy_of_permuted_groups
           - ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.reaction_uncertainty
+          - ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity.modelAssumptions_nonempty
 
   - id: M4-W8-CarbocationHyperconjugationStability
     title: "Carbocation stability, hyperconjugation and substituent ordering"
@@ -5404,6 +5492,7 @@ entries:
           - ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.hydrideAffinity_series
           - ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.rearrangement_downhill_iff
           - ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.hammond_downhill_rearrangement
+          - ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability.modelAssumptions_nonempty
 
   - id: M4-W8-VSEPRGeometryPrediction
     title: "Valence-shell electron-pair repulsion: steric-number classification and lone-pair ordering"
@@ -5430,6 +5519,7 @@ entries:
           - ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.double_lone_equatorial
           - ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.octahedral_preferred_iff
           - ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.octahedral_trans_before_cis
+          - ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction.modelAssumptions_nonempty
 
   - id: M4-W10-OsmoticVirial
     title: "Osmotic pressure and second virial coefficient of polymer solutions"
@@ -5456,6 +5546,7 @@ entries:
           - ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.osmoticPressure_hasDerivAt_zero
           - ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.reducedPressure_tendsto_inv_molarMass
           - ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.osmoticPressure_div_ideal_tendsto_one
+          - ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial.modelAssumptions_nonempty
 
   - id: M4-W10-SmoluchowskiCoagulation
     title: "Smoluchowski coagulation of Brownian particles"
@@ -5482,6 +5573,7 @@ entries:
           - ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.monodisperse_solves
           - ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.monodisperse_unique
           - ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.meanSize_linear
+          - ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation.modelAssumptions_nonempty
 
   - id: M4-W10-WettingCapillarity
     title: "Young equation and capillary pressure"
@@ -5508,6 +5600,7 @@ entries:
           - ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.youngLaplace_principalRadii
           - ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.youngLaplace_sphere
           - ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.jurin_height
+          - ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity.modelAssumptions_nonempty
 
   - id: M4-W10-DopplerBroadening
     title: "Doppler broadening, Gaussian line shape and the Voigt profile"
@@ -5534,6 +5627,7 @@ entries:
           - ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.voigt_symmetric
           - ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.voigt_tendsto_gaussian
           - ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.voigt_tendsto_lorentzian
+          - ChemPaperLib.SpectroscopyAndPhotochemistry.DopplerBroadening.modelAssumptions_nonempty
 
   - id: M4-W8-DensityOfStates
     title: "Density of states and the Laplace transform relation to the partition function"
@@ -5560,6 +5654,7 @@ entries:
           - ChemPaperLib.StatisticalMechanics.DensityOfStates.powerLawPartition_eq
           - ChemPaperLib.StatisticalMechanics.DensityOfStates.powerLawPartition_pos
           - ChemPaperLib.StatisticalMechanics.DensityOfStates.freeParticlePartition_eq
+          - ChemPaperLib.StatisticalMechanics.DensityOfStates.modelAssumptions_nonempty
 
   - id: M4-W8-KineticTheory
     title: "Kinetic theory, Maxwell velocity distribution and collision frequency"
@@ -5586,6 +5681,7 @@ entries:
           - ChemPaperLib.StatisticalMechanics.KineticTheory.relativeVelocityDensity_eq
           - ChemPaperLib.StatisticalMechanics.KineticTheory.collisionFrequency_eq
           - ChemPaperLib.StatisticalMechanics.KineticTheory.meanFreePath_eq
+          - ChemPaperLib.StatisticalMechanics.KineticTheory.modelAssumptions_nonempty
 
   - id: M4-W8-CayleyPrufer
     title: "Cayley formula and Prufer sequences for trees"
@@ -5612,6 +5708,7 @@ entries:
           - ChemPaperLib.Structure.CayleyPrufer.prescribed_degree_count
           - ChemPaperLib.Structure.CayleyPrufer.prescribed_degree_factorial
           - ChemPaperLib.Structure.CayleyPrufer.degree_sequence_realizable
+          - ChemPaperLib.Structure.CayleyPrufer.modelAssumptions_nonempty
 
   - id: M4-W8-WienerIndex
     title: "Wiener index of trees and extremal values"
@@ -5638,6 +5735,7 @@ entries:
           - ChemPaperLib.Structure.WienerIndex.wienerIndex_path
           - ChemPaperLib.Structure.WienerIndex.tree_bounds
           - ChemPaperLib.Structure.WienerIndex.star_le_tree_le_path
+          - ChemPaperLib.Structure.WienerIndex.modelAssumptions_nonempty
 
   - id: M4-W8-AdsorptionRelaxation
     title: "Adsorption-desorption relaxation kinetics"
@@ -5664,6 +5762,7 @@ entries:
           - ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.solution_mem_unitInterval
           - ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.relaxationTime_iff
           - ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.relaxationTime_strictAntiOn_pressure
+          - ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation.modelAssumptions_nonempty
 
   - id: M4-W8-AdsorptionVanHoff
     title: "van 't Hoff temperature dependence of adsorption equilibrium"
@@ -5690,6 +5789,7 @@ entries:
           - ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.logIsosterePressure_hasDerivAt
           - ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.isostericHeat_eq_neg_enthalpy
           - ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.isostericHeat_independent_of_coverage
+          - ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff.modelAssumptions_nonempty
 
   - id: M4-W10-CatalyticCycle
     title: "Steady-state catalytic cycles and detailed balance"
@@ -5716,6 +5816,7 @@ entries:
           - ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.cycle_campbell_sum
           - ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.twoStep_scaling
           - ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.twoStep_campbell_sum
+          - ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle.modelAssumptions_nonempty
 
   - id: M4-W8-Deactivation
     title: "First-order catalyst deactivation and time on stream"
@@ -5768,6 +5869,7 @@ entries:
           - ChemPaperLib.SurfaceAndCatalysis.EleyRideal.apparentOrder_pA_tendsto_zero
           - ChemPaperLib.SurfaceAndCatalysis.EleyRideal.langmuirHinshelwoodRate_tendsto_zero
           - ChemPaperLib.SurfaceAndCatalysis.EleyRideal.eventually_langmuirHinshelwoodRate_lt_rate
+          - ChemPaperLib.SurfaceAndCatalysis.EleyRideal.modelAssumptions_nonempty
 
   - id: M4-W10-LangmuirHinshelwood
     title: "Langmuir-Hinshelwood bimolecular surface kinetics"
@@ -5794,6 +5896,7 @@ entries:
           - ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.apparentOrder_tendsto_low
           - ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.apparentOrder_at_optimalPressure
           - ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.apparentOrder_tendsto_high
+          - ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood.modelAssumptions_nonempty
 
   - id: M4-W8-SiteBlocking
     title: "Site blocking by poisons and promoters"
@@ -5820,6 +5923,7 @@ entries:
           - ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.equilibriumPoisoningFactor_eq
           - ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.promotedRate_eq
           - ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.promotedRate_gt
+          - ChemPaperLib.SurfaceAndCatalysis.SiteBlocking.modelAssumptions_nonempty
 
   - id: M4-W8-Thermochemistry
     title: "Hess's law and Kirchhoff's law for reaction enthalpies"
@@ -5846,6 +5950,7 @@ entries:
           - ChemPaperLib.Thermodynamics.Thermochemistry.kirchhoff_phase_transition
           - ChemPaperLib.Thermodynamics.Thermochemistry.reactionEnthalpy_sub_internalEnergy
           - ChemPaperLib.Thermodynamics.Thermochemistry.idealGas_reactionEnthalpy_sub_internalEnergy
+          - ChemPaperLib.Thermodynamics.Thermochemistry.modelAssumptions_nonempty
 
   - id: M4-W9-ResidenceTimeDistribution
     title: "Residence time distributions of ideal reactors"
@@ -5872,6 +5977,7 @@ entries:
           - ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.cstr_variance
           - ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.series_variance_strictAnti
           - ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.series_variance_tendsto
+          - ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution.modelAssumptions_nonempty
 
   - id: M4-W9-OpenNetworks
     title: "Open reaction networks as cospans of finite sets"
@@ -5898,6 +6004,7 @@ entries:
           - ChemPaperLib.Composition.OpenNetworks.tensor_braiding
           - ChemPaperLib.Composition.OpenNetworks.braiding_involutive
           - ChemPaperLib.Composition.OpenNetworks.interchange
+          - ChemPaperLib.Composition.OpenNetworks.modelAssumptions_nonempty
 
   - id: M4-W9-PopulationAnalysis
     title: "Population analysis and charge partitioning"
@@ -5950,6 +6057,7 @@ entries:
           - ChemPaperLib.Electrochemistry.DebyeHuckelActivity.meanActivityAt_eq_exp
           - ChemPaperLib.Electrochemistry.DebyeHuckelActivity.meanActivityAt_tendsto_one
           - ChemPaperLib.Electrochemistry.DebyeHuckelActivity.meanActivityAt_strictAntiOn
+          - ChemPaperLib.Electrochemistry.DebyeHuckelActivity.modelAssumptions_nonempty
 
   - id: M4-W9-GeothermalConduction
     title: "Steady geothermal heat conduction"
@@ -6028,6 +6136,7 @@ entries:
           - ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.conditional_formation
           - ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.conditional_formation_le
           - ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.conditional_monoprotic
+          - ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation.modelAssumptions_nonempty
 
   - id: M4-W13-PhaseBoundaryClapeyron
     title: "Clapeyron equation for phase boundaries"
@@ -6054,6 +6163,7 @@ entries:
           - ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.clausiusClapeyron_log_hasDerivAt
           - ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.clausiusClapeyron_two_temperatures
           - ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.modelAssumptions_realizable
+          - ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron.modelAssumptions_nonempty
 
   - id: M4-W9-CourantFischer
     title: "Courant-Fischer min-max principle and eigenvalue interlacing"
@@ -6080,6 +6190,7 @@ entries:
           - ChemPaperLib.Foundations.CourantFischer.rayleigh_directional_derivative
           - ChemPaperLib.Foundations.CourantFischer.rayleigh_stationary_iff
           - ChemPaperLib.Foundations.CourantFischer.stationary_values_eq_spectrum
+          - ChemPaperLib.Foundations.CourantFischer.modelAssumptions_nonempty
 
   - id: M4-W13-KKTDuality
     title: "Karush-Kuhn-Tucker conditions and Lagrangian duality"
@@ -6184,6 +6295,7 @@ entries:
           - ChemPaperLib.Foundations.MatrixTree.charpoly_linear_coeff_treeCount
           - ChemPaperLib.Foundations.MatrixTree.laplacian_hermitian
           - ChemPaperLib.Foundations.MatrixTree.treeCount_eq_eigenvalue_product
+          - ChemPaperLib.Foundations.MatrixTree.modelAssumptions_nonempty
 
   - id: M4-W9-PerronFrobenius
     title: "Perron-Frobenius theorem for nonnegative matrices"
@@ -6210,6 +6322,7 @@ entries:
           - ChemPaperLib.Foundations.PerronFrobenius.projector_rank
           - ChemPaperLib.Foundations.PerronFrobenius.primitive_powers_tendsto
           - ChemPaperLib.Foundations.PerronFrobenius.primitive_spectral_gap
+          - ChemPaperLib.Foundations.PerronFrobenius.modelAssumptions_nonempty
 
   - id: M4-W13-SchurComplement
     title: "Schur complement criterion for block positive semidefiniteness"
@@ -6366,6 +6479,7 @@ entries:
           - ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.heatCapacity_eq_decay
           - ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.heatCapacity_decay_ratio
           - ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.heatCapacity_tendsto_zero
+          - ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity.modelAssumptions_nonempty
 
   - id: M4-W13-GriffithFracture
     title: "Griffith criterion for brittle fracture"
@@ -6600,6 +6714,7 @@ entries:
           - ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.kinetic_energy_decoupled
           - ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.potential_energy_decoupled
           - ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.harmonic_hamiltonian_decoupled
+          - ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes.modelAssumptions_nonempty
 
   - id: M4-W9-PolyaEnumeration
     title: "Polya enumeration theorem and cycle index polynomials"
@@ -6626,6 +6741,7 @@ entries:
           - ChemPaperLib.Structure.PolyaEnumeration.cycleIndex_one
           - ChemPaperLib.Structure.PolyaEnumeration.benzene_fixed_pairs
           - ChemPaperLib.Structure.PolyaEnumeration.benzene_disubstitution_orbits
+          - ChemPaperLib.Structure.PolyaEnumeration.modelAssumptions_nonempty
 
   - id: M4-W9-ActivityCoefficients
     title: "Activities, activity coefficients and Henry's law in non-ideal mixtures"
@@ -6652,6 +6768,7 @@ entries:
           - ChemPaperLib.Thermodynamics.ActivityCoefficients.margules_logCoefficients
           - ChemPaperLib.Thermodynamics.ActivityCoefficients.margules_gibbsDuhem
           - ChemPaperLib.Thermodynamics.ActivityCoefficients.margules_infiniteDilution
+          - ChemPaperLib.Thermodynamics.ActivityCoefficients.modelAssumptions_nonempty
 
   - id: M4-W9-VanDerWaals
     title: "Van der Waals equation, critical point and corresponding states"
@@ -6678,6 +6795,7 @@ entries:
           - ChemPaperLib.Thermodynamics.VanDerWaals.corresponding_states_equation
           - ChemPaperLib.Thermodynamics.VanDerWaals.reducedPressure_eq
           - ChemPaperLib.Thermodynamics.VanDerWaals.corresponding_states
+          - ChemPaperLib.Thermodynamics.VanDerWaals.modelAssumptions_nonempty
 
   - id: M4-W4-Gronwall
     title: "Integral Gronwall and Bihari-LaSalle comparison bounds for chemical ODEs"
@@ -6704,6 +6822,7 @@ entries:
           - ChemPaperLib.Dynamics.Gronwall.blowUpTime_pos
           - ChemPaperLib.Dynamics.Gronwall.biharyQuadratic_comparison_bound
           - ChemPaperLib.Dynamics.Gronwall.biharyQuadratic_integral_bound
+          - ChemPaperLib.Dynamics.Gronwall.modelAssumptions_nonempty
 
   - id: M4-W4-DimensionalAnalysis
     title: "Dimensional analysis and the Buckingham pi theorem"
@@ -6730,6 +6849,7 @@ entries:
           - ChemPaperLib.Foundations.DimensionalAnalysis.lawLogResponse_eq_mulVec
           - ChemPaperLib.Foundations.DimensionalAnalysis.law_invariant_iff_dimensionless
           - ChemPaperLib.Foundations.DimensionalAnalysis.homogeneousLaw_factors_through_groups
+          - ChemPaperLib.Foundations.DimensionalAnalysis.modelAssumptions_nonempty
 
   - id: M4-W4-ReactionQValueThreshold
     title: "Reaction Q values, thresholds and centre-of-mass energy"
@@ -6756,6 +6876,7 @@ entries:
           - ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.comKineticEnergy_ratio
           - ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.comKineticEnergy_strictMono_lab
           - ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.comKineticEnergy_pos
+          - ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold.modelAssumptions_nonempty
 
   - id: M4-W4-CurtinHammettPrinciple
     title: "Curtin-Hammett principle: conformational pre-equilibrium and product ratio"
@@ -6782,6 +6903,7 @@ entries:
           - ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.fluxBalance_terminalRatio
           - ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.fastExchange_tendsto
           - ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.finiteExchange_ne_fastExchange
+          - ChemPaperLib.OrganicAndInorganic.CurtinHammettPrinciple.modelAssumptions_nonempty
 
   - id: M4-W4-AutomorphismActions
     title: "Automorphism groups, orbit-stabilizer and molecular orbits"
@@ -6808,6 +6930,7 @@ entries:
           - ChemPaperLib.Structure.AutomorphismActions.C6_automorphism_card_eq_twelve
           - ChemPaperLib.Structure.AutomorphismActions.C6_edgeOrbit_card_eq_six
           - ChemPaperLib.Structure.AutomorphismActions.edgeOrbit_card_dvd_group_and_le
+          - ChemPaperLib.Structure.AutomorphismActions.modelAssumptions_nonempty
   - id: M4-W11-ComplexometricAndRedoxTitration
     title: "Complexometric and redox titration feasibility"
     domain: AnalyticalChemistry
@@ -6833,6 +6956,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.redox_threeDecade_separation
           - ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.redox_roomTemperature_separation
           - ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.endpoint_potential_jump
+          - ChemPaperLib.AnalyticalChemistry.ComplexometricAndRedoxTitration.modelAssumptions_nonempty
 
   - id: M4-W11-IonSelectiveElectrodeSelectivity
     title: "Ion-selective electrode response and Nikolsky-Eisenman selectivity"
@@ -6859,6 +6983,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.subNernstianSlope
           - ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.mixedDecadeSlope
           - ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.firstOrderInterference
+          - ChemPaperLib.AnalyticalChemistry.IonSelectiveElectrodeSelectivity.modelAssumptions_nonempty
 
   - id: M4-W11-SolventExtractionDistribution
     title: "Solvent extraction, distribution ratios and multiple-stage extraction"
@@ -6885,6 +7010,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.craig_tube_probability
           - ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.craig_mass_conserved
           - ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.craig_gaussian_limit
+          - ChemPaperLib.AnalyticalChemistry.SolventExtractionDistribution.modelAssumptions_nonempty
 
   - id: M4-W11-IsotopeDilutionMassSpectrometry
     title: "Isotope dilution mass spectrometry and optimum blend isotope ratio"
@@ -6911,6 +7037,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.relative_variance_budget
           - ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.blend_sensitivity_dominates
           - ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.blend_variance_dominates
+          - ChemPaperLib.AnalyticalChemistry.IsotopeDilutionMassSpectrometry.modelAssumptions_nonempty
 
   - id: M4-W11-SignalAveragingAndFiltering
     title: "Signal averaging, filtering and the matched filter"
@@ -6937,6 +7064,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.smoothedLine_shape
           - ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.smoothedLine_half_max
           - ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.lorentzian_resolution_loss
+          - ChemPaperLib.AnalyticalChemistry.SignalAveragingAndFiltering.modelAssumptions_nonempty
 
   - id: M4-W11-CoulometricAnalysis
     title: "Coulometric analysis and Faraday's law"
@@ -6963,6 +7091,7 @@ entries:
           - ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.apparentAmount_gt_of_efficiency_lt_one
           - ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.amount_bias_eq_background
           - ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.positive_background_bias
+          - ChemPaperLib.AnalyticalChemistry.CoulometricAnalysis.modelAssumptions_nonempty
 
   - id: M4-W11-ProteinLigandBindingAdair
     title: "Binding polynomials, Adair equation and the Hill coefficient"
@@ -7015,6 +7144,7 @@ entries:
           - ChemPaperLib.Biochemistry.EnergyChargeCoupling.pathway_forward_iff
           - ChemPaperLib.Biochemistry.EnergyChargeCoupling.atp_hydrolysis_gibbs
           - ChemPaperLib.Biochemistry.EnergyChargeCoupling.atp_coupled_forward_iff
+          - ChemPaperLib.Biochemistry.EnergyChargeCoupling.modelAssumptions_nonempty
 
   - id: M4-W11-NucleicAcidMelting
     title: "Nucleic acid melting, nearest-neighbour additivity and hybridisation"
@@ -7041,6 +7171,7 @@ entries:
           - ChemPaperLib.Biochemistry.NucleicAcidMelting.nearestNeighbour_gibbs_additive
           - ChemPaperLib.Biochemistry.NucleicAcidMelting.transitionWidth_quartiles
           - ChemPaperLib.Biochemistry.NucleicAcidMelting.absorbance_linear_melted
+          - ChemPaperLib.Biochemistry.NucleicAcidMelting.modelAssumptions_nonempty
 
   - id: M4-W11-ProtonMotiveForce
     title: "Chemiosmotic coupling and the proton motive force"
@@ -7067,6 +7198,7 @@ entries:
           - ChemPaperLib.Biochemistry.ProtonMotiveForce.permeant_ion_equilibrium_iff
           - ChemPaperLib.Biochemistry.ProtonMotiveForce.uncoupler_equilibrium_iff
           - ChemPaperLib.Biochemistry.ProtonMotiveForce.atp_uphill_at_uncoupler_equilibrium
+          - ChemPaperLib.Biochemistry.ProtonMotiveForce.modelAssumptions_nonempty
 
   - id: M4-W11-SequenceAlignmentOptimality
     title: "Optimality of dynamic programming for sequence alignment"
@@ -7093,6 +7225,7 @@ entries:
           - ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.bellman_decomposition
           - ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.editDistance_isLeast
           - ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.editDistance_triangle
+          - ChemPaperLib.Biochemistry.SequenceAlignmentOptimality.modelAssumptions_nonempty
 
   - id: M4-W11-EnzymeTemperatureOptimum
     title: "Enzyme temperature optima from Arrhenius activation and thermal inactivation"
@@ -7119,6 +7252,7 @@ entries:
           - ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.linearActivity_localMax_iff
           - ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.linearOptimum_strictAnti_rate
           - ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.linearOptimum_strictAnti_time
+          - ChemPaperLib.Biochemistry.EnzymeTemperatureOptimum.modelAssumptions_nonempty
 
   - id: M4-W11-PhotosyntheticQuantumRequirement
     title: "Z-scheme stoichiometry and the thermodynamic photon requirement of photosynthesis"
@@ -7171,6 +7305,7 @@ entries:
           - ChemPaperLib.Biochemistry.PHRateProfile.hasDerivAt_singleFraction
           - ChemPaperLib.Biochemistry.PHRateProfile.singleFraction_strictMono
           - ChemPaperLib.Biochemistry.PHRateProfile.singleFraction_inflection
+          - ChemPaperLib.Biochemistry.PHRateProfile.modelAssumptions_nonempty
 
   - id: M4-W11-EffectivenessNTU
     title: "Effectiveness-NTU relations for heat exchangers"
@@ -7197,6 +7332,7 @@ entries:
           - ChemPaperLib.ChemicalEngineering.EffectivenessNTU.parallel_lt_counter
           - ChemPaperLib.ChemicalEngineering.EffectivenessNTU.counter_tendsto_one
           - ChemPaperLib.ChemicalEngineering.EffectivenessNTU.counter_area_limit_iff
+          - ChemPaperLib.ChemicalEngineering.EffectivenessNTU.modelAssumptions_nonempty
 
   - id: M4-W11-ErgunPackedBed
     title: "Ergun equation for flow through packed beds"
@@ -7223,6 +7359,7 @@ entries:
           - ChemPaperLib.ChemicalEngineering.ErgunPackedBed.gradient_strictAnti_diameter
           - ChemPaperLib.ChemicalEngineering.ErgunPackedBed.gradient_strictAnti_porosity
           - ChemPaperLib.ChemicalEngineering.ErgunPackedBed.gradient_strictConvex_velocity
+          - ChemPaperLib.ChemicalEngineering.ErgunPackedBed.modelAssumptions_nonempty
 
   - id: M4-W12-ConsecutiveReactions
     title: "Optimal time in consecutive first-order reactions"
@@ -7249,6 +7386,7 @@ entries:
           - ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.peakYield_strictAntiOn
           - ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.peakYield_tendsto_one
           - ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.peak_concentration_scaled
+          - ChemPaperLib.ChemicalEngineering.ConsecutiveReactions.modelAssumptions_nonempty
 
   - id: M4-W12-EquilibriumConversion
     title: "Equilibrium conversion for reversible reactions"
@@ -8603,6 +8741,7 @@ entries:
           - ChemPaperLib.Biochemistry.BisubstrateKinetics.elementary_haldane
           - ChemPaperLib.Biochemistry.BisubstrateKinetics.specificity_haldane
           - ChemPaperLib.Biochemistry.BisubstrateKinetics.modelAssumptions_satisfiable
+          - ChemPaperLib.Biochemistry.BisubstrateKinetics.modelAssumptions_nonempty
 
   - id: M4-W16-PathwayThermodynamicFeasibility
     title: "Thermodynamic feasibility of steady-state pathway fluxes"
@@ -9658,6 +9797,7 @@ entries:
           - ChemPaperLib.Dynamics.DetailedBalance.spectrum_real_nonpositive
           - ChemPaperLib.Dynamics.DetailedBalance.positive_spectral_gap
           - ChemPaperLib.Dynamics.DetailedBalance.transition_tendsto
+          - ChemPaperLib.Dynamics.DetailedBalance.modelAssumptions_nonempty
   - id: M5-W19-NernstPlanck
     title: "Nernst-Planck transport and transport numbers"
     domain: Electrochemistry
@@ -9979,6 +10119,7 @@ entries:
           - ChemPaperLib.Composition.PlaceInvariants.reachable_place_le
           - ChemPaperLib.Composition.PlaceInvariants.IsConservative.structurallyBounded
           - ChemPaperLib.Composition.PlaceInvariants.modelAssumptions_bridge
+          - ChemPaperLib.Composition.PlaceInvariants.modelAssumptions_nonempty
   - id: M5-W19-ReversibleFirstOrder
     title: "Reversible first-order reaction and approach to equilibrium"
     domain: Kinetics
@@ -10002,6 +10143,7 @@ entries:
           - ChemPaperLib.Kinetics.ReversibleFirstOrder.concentrations_tendsto_equilibrium
           - ChemPaperLib.Kinetics.ReversibleFirstOrder.relaxation_rate_bound
           - ChemPaperLib.Kinetics.ReversibleFirstOrder.relaxation_time_bound
+          - ChemPaperLib.Kinetics.ReversibleFirstOrder.modelAssumptions_nonempty
   - id: M5-W20-RadiusOfGyration
     title: "Radius of gyration of an ideal chain"
     domain: PolymerAndSoftMatter
@@ -10050,6 +10192,7 @@ entries:
           - ChemPaperLib.StatisticalMechanics.EinsteinSolid.heatCapacity_tendsto_dulongPetit
           - ChemPaperLib.StatisticalMechanics.EinsteinSolid.heatCapacity_lowTemperature_ratio
           - ChemPaperLib.StatisticalMechanics.EinsteinSolid.heatCapacity_tendsto_zero
+          - ChemPaperLib.StatisticalMechanics.EinsteinSolid.modelAssumptions_nonempty
   - id: M5-W20-GibbsHelmholtz
     title: "Gibbs-Helmholtz equations for the Helmholtz and Gibbs potentials"
     domain: Thermodynamics
@@ -10144,6 +10287,7 @@ entries:
           - ChemPaperLib.Composition.SignalFlowGraphs.arity_strict
           - ChemPaperLib.Composition.SignalFlowGraphs.SFG.rewrite_sound
           - ChemPaperLib.Composition.SignalFlowGraphs.SFG.semanticsFunctor_eval
+          - ChemPaperLib.Composition.SignalFlowGraphs.modelAssumptions_nonempty
   - id: M5-W20-LaSalle
     title: "Lyapunov functions and the LaSalle invariance principle"
     domain: Dynamics
@@ -10257,6 +10401,7 @@ entries:
           - ChemPaperLib.EnvironmentalAndGeochemistry.ContaminantTransport.stepSolution_at_arrival
           - ChemPaperLib.EnvironmentalAndGeochemistry.ContaminantTransport.midpoint_hasDerivAt
           - ChemPaperLib.EnvironmentalAndGeochemistry.ContaminantTransport.stepSolution_sharp_front
+          - ChemPaperLib.EnvironmentalAndGeochemistry.ContaminantTransport.modelAssumptions_nonempty
   - id: M5-W20-MineralDissolution
     title: "Transition-state theory of mineral dissolution"
     domain: EnvironmentalAndGeochemistry
@@ -10407,6 +10552,7 @@ entries:
           - ChemPaperLib.MaterialsAndSolidState.SolidStateDiffusion.diffusivity_classical_molar_energy
           - ChemPaperLib.MaterialsAndSolidState.SolidStateDiffusion.flux_strictMonoOn_temperature
           - ChemPaperLib.MaterialsAndSolidState.SolidStateDiffusion.slabFlux_strictMonoOn_temperature
+          - ChemPaperLib.MaterialsAndSolidState.SolidStateDiffusion.modelAssumptions_nonempty
   - id: M5-W20-LowdinOrthogonalization
     title: "Lowdin symmetric orthogonalization of nonorthogonal orbitals"
     domain: QuantumChemistry
@@ -10441,6 +10587,7 @@ entries:
           - ChemPaperLib.QuantumChemistry.LowdinOrthogonalization.lowdin_distance_strict
           - ChemPaperLib.QuantumChemistry.LowdinOrthogonalization.lowdin_distance_minimal
           - ChemPaperLib.QuantumChemistry.LowdinOrthogonalization.modelAssumptions_bridge
+          - ChemPaperLib.QuantumChemistry.LowdinOrthogonalization.modelAssumptions_nonempty
   - id: M5-W20-GaussianIntegrals
     title: "Gaussian product theorem and Boys integral evaluation"
     domain: QuantumChemistry
@@ -10477,6 +10624,7 @@ entries:
           - ChemPaperLib.QuantumChemistry.GaussianIntegrals.overlap_pp_3D
           - ChemPaperLib.QuantumChemistry.GaussianIntegrals.g3D_memLp
           - ChemPaperLib.QuantumChemistry.GaussianIntegrals.slater_amplitude_closed
+          - ChemPaperLib.QuantumChemistry.GaussianIntegrals.modelAssumptions_nonempty
   - id: M5-W21-TermSymbols
     title: "Atomic term symbols, Russell-Saunders coupling and Hund's rules"
     domain: SpectroscopyAndPhotochemistry
@@ -10535,6 +10683,7 @@ entries:
           - ChemPaperLib.SurfaceAndCatalysis.BellEvansPolanyi.bronstedExponent_difference
           - ChemPaperLib.SurfaceAndCatalysis.BellEvansPolanyi.logReverseRate_enthalpyOfLogReverseRate
           - ChemPaperLib.SurfaceAndCatalysis.BellEvansPolanyi.logForwardRate_hasDerivAt_logReverseRate
+          - ChemPaperLib.SurfaceAndCatalysis.BellEvansPolanyi.modelAssumptions_nonempty
   - id: M5-W21-FluorescenceAnisotropy
     title: "Steady-state fluorescence anisotropy and the Perrin equation"
     domain: SpectroscopyAndPhotochemistry
@@ -10570,6 +10719,7 @@ entries:
           - ChemPaperLib.SpectroscopyAndPhotochemistry.FluorescenceAnisotropy.lifetime_strictAntiOn
           - ChemPaperLib.SpectroscopyAndPhotochemistry.FluorescenceAnisotropy.rigid_limit
           - ChemPaperLib.SpectroscopyAndPhotochemistry.FluorescenceAnisotropy.fast_tumbling_limit
+          - ChemPaperLib.SpectroscopyAndPhotochemistry.FluorescenceAnisotropy.modelAssumptions_nonempty
   - id: M5-W21-CanonicalLabelling
     title: "Canonical labelling and the Morgan algorithm"
     domain: Structure
@@ -10632,6 +10782,7 @@ entries:
           - ChemPaperLib.SpectroscopyAndPhotochemistry.RamanScattering.intensity_ratio_strictMonoOn
           - ChemPaperLib.SpectroscopyAndPhotochemistry.RamanScattering.intensity_ratio_tendsto_zero
           - ChemPaperLib.SpectroscopyAndPhotochemistry.RamanScattering.intensity_ratio_tendsto_one
+          - ChemPaperLib.SpectroscopyAndPhotochemistry.RamanScattering.modelAssumptions_nonempty
   - id: M5-W21-FranckCondon
     title: "Franck-Condon factors, vertical transitions and the reflection principle"
     domain: SpectroscopyAndPhotochemistry
@@ -10735,6 +10886,7 @@ entries:
           - ChemPaperLib.EnvironmentalAndGeochemistry.TransientDiffusion.peak_height
           - ChemPaperLib.EnvironmentalAndGeochemistry.TransientDiffusion.tendsto_at_infty
           - ChemPaperLib.EnvironmentalAndGeochemistry.TransientDiffusion.modelAssumptions_bridge
+          - ChemPaperLib.EnvironmentalAndGeochemistry.TransientDiffusion.modelAssumptions_nonempty
   - id: M5-W21-PlanckRadiation
     title: "Photon gas, Planck spectrum and the Stefan-Boltzmann law"
     domain: StatisticalMechanics
@@ -10775,6 +10927,7 @@ entries:
           - ChemPaperLib.StatisticalMechanics.PlanckRadiation.flux_eq_quarter
           - ChemPaperLib.StatisticalMechanics.PlanckRadiation.stefan_boltzmann_flux
           - ChemPaperLib.StatisticalMechanics.PlanckRadiation.modelAssumptions_bridge
+          - ChemPaperLib.StatisticalMechanics.PlanckRadiation.modelAssumptions_nonempty
   - id: M5-W21-ColligativeProperties
     title: "Colligative properties from equality of solvent chemical potential"
     domain: Thermodynamics
@@ -10909,6 +11062,7 @@ entries:
           - ChemPaperLib.StatisticalMechanics.StructureFactor.structureFactor_spherical
           - ChemPaperLib.StatisticalMechanics.StructureFactor.yukawa_decorrelation
           - ChemPaperLib.StatisticalMechanics.StructureFactor.yukawa_structureFactor
+          - ChemPaperLib.StatisticalMechanics.StructureFactor.modelAssumptions_nonempty
   - id: M5-W21-AlkaneIsomers
     title: "Counting alkane constitutional isomers by cycle index"
     domain: Structure
@@ -11048,6 +11202,7 @@ entries:
           - ChemPaperLib.Structure.ValenceConstraints.organic_formula_balance
           - ChemPaperLib.Structure.ValenceConstraints.twice_dbe_eq
           - ChemPaperLib.Structure.ValenceConstraints.nitrogen_rule
+          - ChemPaperLib.Structure.ValenceConstraints.modelAssumptions_nonempty
   - id: M5-W22-ParallelReactions
     title: "Parallel competing reactions and product branching selectivity"
     domain: Kinetics
@@ -11136,6 +11291,7 @@ entries:
           - ChemPaperLib.ChemicalEngineering.FilmTheory.interface_strictAntiOn_ratio
           - ChemPaperLib.ChemicalEngineering.FilmTheory.interface_strictMonoOn_ratio
           - ChemPaperLib.ChemicalEngineering.FilmTheory.interface_ratio_limit
+          - ChemPaperLib.ChemicalEngineering.FilmTheory.modelAssumptions_nonempty
   - id: M5-W22-DryingKinetics
     title: "Constant-rate and falling-rate drying periods"
     domain: ChemicalEngineering
@@ -11170,6 +11326,7 @@ entries:
           - ChemPaperLib.ChemicalEngineering.DryingKinetics.totalTime_strictAnti_final
           - ChemPaperLib.ChemicalEngineering.DryingKinetics.totalTime_strictAnti_velocity
           - ChemPaperLib.ChemicalEngineering.DryingKinetics.totalTime_tendsto_at_equilibrium
+          - ChemPaperLib.ChemicalEngineering.DryingKinetics.modelAssumptions_nonempty
   - id: M5-W22-EntropyProduction
     title: "Local entropy production and the minimum entropy production principle"
     domain: Thermodynamics
@@ -11240,6 +11397,7 @@ entries:
           - ChemPaperLib.EnvironmentalAndGeochemistry.DepositionVelocity.deposition_eFoldingTime_iff
           - ChemPaperLib.EnvironmentalAndGeochemistry.DepositionVelocity.deposition_halfLife_iff
           - ChemPaperLib.EnvironmentalAndGeochemistry.DepositionVelocity.deposition_photolysis_lifetime
+          - ChemPaperLib.EnvironmentalAndGeochemistry.DepositionVelocity.modelAssumptions_nonempty
   - id: M5-W22-GasParticlePartitioning
     title: "Gas-particle partitioning of semivolatile organics"
     domain: EnvironmentalAndGeochemistry
@@ -11273,6 +11431,7 @@ entries:
           - ChemPaperLib.EnvironmentalAndGeochemistry.GasParticlePartitioning.particleFraction_tendsto_pressure_zero
           - ChemPaperLib.EnvironmentalAndGeochemistry.GasParticlePartitioning.particleFraction_tendsto_pressure_atTop
           - ChemPaperLib.EnvironmentalAndGeochemistry.GasParticlePartitioning.log_pankowCoefficient_hasDerivAt
+          - ChemPaperLib.EnvironmentalAndGeochemistry.GasParticlePartitioning.modelAssumptions_nonempty
   - id: M5-W22-CollatzWielandt
     title: "Collatz-Wielandt formula and spectral radius bounds"
     domain: Foundations
@@ -11353,6 +11512,7 @@ entries:
           - ChemPaperLib.Electrochemistry.DonnanEquilibrium.osmoticExcess_eq_zero_iff
           - ChemPaperLib.Electrochemistry.DonnanEquilibrium.partitionRatio_tendsto_one
           - ChemPaperLib.Electrochemistry.DonnanEquilibrium.potential_tendsto_zero
+          - ChemPaperLib.Electrochemistry.DonnanEquilibrium.modelAssumptions_nonempty
   - id: M5-W22-Brusselator
     title: "Brusselator steady-state stability and Hopf onset"
     domain: Dynamics
@@ -11383,6 +11543,7 @@ entries:
           - ChemPaperLib.Dynamics.Brusselator.linearized_exponential_decay
           - ChemPaperLib.Dynamics.Brusselator.quadratic_lyapunov
           - ChemPaperLib.Dynamics.Brusselator.modelAssumptions_bridge
+          - ChemPaperLib.Dynamics.Brusselator.modelAssumptions_nonempty
   - id: M5-W22-SaddleNodeBifurcation
     title: "Saddle-node bifurcation normal form"
     domain: Dynamics
@@ -11823,6 +11984,7 @@ entries:
           - ChemPaperLib.StatisticalMechanics.TwoLevelSystem.entropy_maximum
           - ChemPaperLib.StatisticalMechanics.TwoLevelSystem.temperature_under_inversion
           - ChemPaperLib.StatisticalMechanics.TwoLevelSystem.entropyAtEnergy_monotonicity
+          - ChemPaperLib.StatisticalMechanics.TwoLevelSystem.modelAssumptions_nonempty
   - id: M5-W23-EnsembleEquivalence
     title: "Equivalence of microcanonical and canonical ensembles"
     domain: StatisticalMechanics
@@ -12086,6 +12248,7 @@ entries:
           - ChemPaperLib.Thermodynamics.JouleThomson.inversionPeak_critical_ratios
           - ChemPaperLib.Thermodynamics.JouleThomson.inversionTemperature_dilute_limit
           - ChemPaperLib.Thermodynamics.JouleThomson.inversionTemperature_lt_dilute_limit
+          - ChemPaperLib.Thermodynamics.JouleThomson.modelAssumptions_nonempty
   - id: M5-W24-ActivityCoefficientsDebyeHuckel
     title: "Extended Debye-Huckel finite-ion-size activity corrections"
     domain: AnalyticalChemistry
@@ -12214,6 +12377,7 @@ entries:
           - ChemPaperLib.ChemicalEngineering.MembraneSeparation.permeateFraction_tendsto_one
           - ChemPaperLib.ChemicalEngineering.MembraneSeparation.separationFactor_tendsto_atTop
           - ChemPaperLib.ChemicalEngineering.MembraneSeparation.separationFactor_tendsto_one
+          - ChemPaperLib.ChemicalEngineering.MembraneSeparation.modelAssumptions_nonempty
   - id: M5-W24-TikhonovReduction
     title: "Tikhonov singular perturbation and boundary layers"
     domain: Dynamics
@@ -12305,6 +12469,7 @@ entries:
           - ChemPaperLib.Electrochemistry.WarburgImpedance.nyquist_ray
           - ChemPaperLib.Electrochemistry.WarburgImpedance.nyquist_slope
           - ChemPaperLib.Electrochemistry.WarburgImpedance.randles_series_nyquist
+          - ChemPaperLib.Electrochemistry.WarburgImpedance.modelAssumptions_nonempty
   - id: M5-W24-KohlerActivation
     title: "Kohler theory of cloud droplet activation"
     domain: EnvironmentalAndGeochemistry
@@ -12334,6 +12499,7 @@ entries:
           - ChemPaperLib.EnvironmentalAndGeochemistry.KohlerActivation.supercriticalGap
           - ChemPaperLib.EnvironmentalAndGeochemistry.KohlerActivation.supercriticalGrowth
           - ChemPaperLib.EnvironmentalAndGeochemistry.KohlerActivation.exists_supercriticalTrajectory
+          - ChemPaperLib.EnvironmentalAndGeochemistry.KohlerActivation.modelAssumptions_nonempty
   - id: M5-W24-LogarithmicNorm
     title: "Logarithmic norm bounds for linear evolution"
     domain: Foundations
@@ -12857,6 +13023,7 @@ entries:
           - ChemPaperLib.SurfaceAndCatalysis.ThermalDesorption.secondOrder_peak_strictMax
           - ChemPaperLib.SurfaceAndCatalysis.ThermalDesorption.secondOrder_peak_exists_unique
           - ChemPaperLib.SurfaceAndCatalysis.ThermalDesorption.modelAssumptions_bridge
+          - ChemPaperLib.SurfaceAndCatalysis.ThermalDesorption.modelAssumptions_nonempty
   - id: M5-W25-CaratheodoryIntegrability
     title: "Caratheodory integrability and the existence of entropy and absolute temperature"
     domain: Thermodynamics
@@ -13527,6 +13694,7 @@ entries:
           - ChemPaperLib.StatisticalMechanics.DebyeModel.debye_integral
           - ChemPaperLib.StatisticalMechanics.DebyeModel.heatCapacity_lowTemperature_ratio
           - ChemPaperLib.StatisticalMechanics.DebyeModel.heatCapacity_cubic_law
+          - ChemPaperLib.StatisticalMechanics.DebyeModel.modelAssumptions_nonempty
   - id: M5-W27-TransferMatrix
     title: "Transfer matrix method and the Perron-Frobenius free energy density"
     domain: StatisticalMechanics
@@ -13591,6 +13759,7 @@ entries:
           - ChemPaperLib.ChemicalEngineering.FlashCalculation.transfer_residual_change
           - ChemPaperLib.ChemicalEngineering.FlashCalculation.transfer_residual_pos_at_root
           - ChemPaperLib.ChemicalEngineering.FlashCalculation.transfer_increases_vapor_fraction
+          - ChemPaperLib.ChemicalEngineering.FlashCalculation.modelAssumptions_nonempty
   - id: M5-W27-LeChatelierBraun
     title: "Le Chatelier-Braun response of stable equilibria"
     domain: Thermodynamics
@@ -13881,6 +14050,7 @@ entries:
           - ChemPaperLib.Electrochemistry.LiquidJunction.binary_one_one
           - ChemPaperLib.Electrochemistry.LiquidJunction.binary_one_one_diffusivity
           - ChemPaperLib.Electrochemistry.LiquidJunction.binary_equal_diffusivities
+          - ChemPaperLib.Electrochemistry.LiquidJunction.modelAssumptions_nonempty
   - id: M5-W28-Bioaccumulation
     title: "Bioaccumulation and biomagnification factors"
     domain: EnvironmentalAndGeochemistry
@@ -14232,6 +14402,7 @@ entries:
           - ChemPaperLib.Kinetics.RRKMRate.collisionRate_limit
           - ChemPaperLib.Kinetics.RRKMRate.unimolecular_le_thermal
           - ChemPaperLib.Kinetics.RRKMRate.unimolecular_high_pressure_limit
+          - ChemPaperLib.Kinetics.RRKMRate.modelAssumptions_nonempty
   - id: M5-W29-ChainBranching
     title: "Chain branching, degenerate branching and explosion limits"
     domain: Kinetics
@@ -14348,6 +14519,7 @@ entries:
           - ChemPaperLib.EnvironmentalAndGeochemistry.StreeterPhelps.criticalDeficit_load_strictMono
           - ChemPaperLib.EnvironmentalAndGeochemistry.StreeterPhelps.criticalDeficit_rate_strictAnti
           - ChemPaperLib.EnvironmentalAndGeochemistry.StreeterPhelps.downstream_recovery
+          - ChemPaperLib.EnvironmentalAndGeochemistry.StreeterPhelps.modelAssumptions_nonempty
   - id: M5-W29-SilicateWeathering
     title: "Silicate weathering thermostat"
     domain: EnvironmentalAndGeochemistry
@@ -15839,6 +16011,7 @@ entries:
           - ChemPaperLib.Structure.CoulsonFormula.star_four_energy
           - ChemPaperLib.Structure.CoulsonFormula.path_four_energy
           - ChemPaperLib.Structure.CoulsonFormula.ethylene_energy
+          - ChemPaperLib.Structure.CoulsonFormula.modelAssumptions_nonempty
   - id: M5-W34-VanTHoffEquation
     title: "Van 't Hoff equation and the temperature response of equilibrium"
     domain: Thermodynamics
@@ -15862,6 +16035,7 @@ entries:
           - ChemPaperLib.Thermodynamics.VanTHoffEquation.thermal_equilibrium_extent
           - ChemPaperLib.Thermodynamics.VanTHoffEquation.endothermic_isomerization
           - ChemPaperLib.Thermodynamics.VanTHoffEquation.exothermic_isomerization
+          - ChemPaperLib.Thermodynamics.VanTHoffEquation.modelAssumptions_nonempty
   - id: M5-W34-ClapeyronEquation
     title: "Clapeyron and Clausius-Clapeyron equations for phase coexistence"
     domain: Thermodynamics
@@ -16134,6 +16308,9 @@ entries:
           - ChemPaperLib.StatisticalMechanics.NonequilibriumWork.TranslatingTrap.freeFlight_hamilton_equations
           - ChemPaperLib.StatisticalMechanics.NonequilibriumWork.TranslatingTrap.freeFlight_liouville
           - ChemPaperLib.StatisticalMechanics.NonequilibriumWork.TranslatingTrap.release_exponential_work
+          - ChemPaperLib.StatisticalMechanics.NonequilibriumWork.TranslatingTrap.modelAssumptions_nonempty
+          - ChemPaperLib.StatisticalMechanics.NonequilibriumWork.FiniteProtocol.modelAssumptions_nonempty
+          - ChemPaperLib.StatisticalMechanics.NonequilibriumWork.modelAssumptions_nonempty
   - id: M5-W35-StereoisomerCounting
     title: "Enumeration of tetrahedral and octahedral stereoisomers"
     domain: Structure
@@ -16464,6 +16641,7 @@ entries:
           - ChemPaperLib.QuantumChemistry.CoupledCluster.pair_ccd_monomer
           - ChemPaperLib.QuantumChemistry.CoupledCluster.cisd_retained_space
           - ChemPaperLib.QuantumChemistry.CoupledCluster.cisd_size_failure
+          - ChemPaperLib.QuantumChemistry.CoupledCluster.modelAssumptions_nonempty
   - id: M5-W36-HyperfineStructure
     title: "Hyperfine structure from nuclear spin coupling"
     domain: SpectroscopyAndPhotochemistry
@@ -16501,6 +16679,7 @@ entries:
           - ChemPaperLib.SpectroscopyAndPhotochemistry.HyperfineStructure.sodium_intervals
           - ChemPaperLib.SpectroscopyAndPhotochemistry.HyperfineStructure.sodium_hyperfine_lande
           - ChemPaperLib.SpectroscopyAndPhotochemistry.HyperfineStructure.sodium_quadrupole
+          - ChemPaperLib.SpectroscopyAndPhotochemistry.HyperfineStructure.modelAssumptions_nonempty
   - id: M5-W36-TwoPhotonAbsorption
     title: "Two-photon absorption and its quadratic intensity dependence"
     domain: SpectroscopyAndPhotochemistry

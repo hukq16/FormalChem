@@ -216,4 +216,21 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨{
+    sigma := 0
+    p := 1
+    beta := 1
+    induction := 0
+    levels_ordered := zero_lt_one
+    coupled := one_ne_zero
+    induction_nonneg := le_rfl
+    hydride := 0
+    neutralOffset := 0
+    background := fun _ => 0
+    ion := fun k => -seriesStability 1 1 0 k
+    alkane := fun _ => 0
+    ion_balance := fun _ => by simp
+    alkane_balance := fun _ => by simp }⟩
+
 end ChemPaperLib.OrganicAndInorganic.CarbocationHyperconjugationStability

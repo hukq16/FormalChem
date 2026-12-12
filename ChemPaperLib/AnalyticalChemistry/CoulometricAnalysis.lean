@@ -146,6 +146,11 @@ structure ModelAssumptions (z : ℕ) (F n T : ℝ) (analyte background : ℝ →
   exhaustive : charge analyte T = faradayCharge z F n
   background_zero : charge background T = 0
 
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions 1 1 1 1 (fun _ => 1) (fun _ => 0)) := by
+  refine ⟨⟨by decide, zero_lt_one, zero_lt_one, intervalIntegrable_const,
+    intervalIntegrable_const, ?_, ?_⟩⟩ <;> simp [charge_constant, faradayCharge]
+
 theorem modelAssumptions_bridge (h : ModelAssumptions z F n T analyte background) :
     let measured := charge (fun t => analyte t + background t) T
     currentEfficiency (charge analyte T) measured = 1 ∧ apparentAmount z F measured = n ∧

@@ -36,6 +36,9 @@ structure ModelAssumptions (ε b T : ℝ) : Prop where
   trans_pos : 0 < T
   trans_lt_one : T < 1
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 1 (1 / 2)) := by
+  exact ⟨by constructor <;> norm_num⟩
+
 variable {ε b T p x : ℝ}
 
 theorem absorbance_hasDerivAt (h : 0 < T) :

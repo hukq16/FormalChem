@@ -254,4 +254,14 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  refine ⟨{ volume := 1, flow := 1
+            volume_pos := zero_lt_one, flow_pos := zero_lt_one
+            concentration := fun t => Real.exp (-t)
+            slope := fun t => -Real.exp (-t)
+            initial := by simp
+            derivative := ?_, balance := fun _ _ => by simp }⟩
+  intro t _
+  simpa using (hasDerivAt_id t).neg.exp.hasDerivWithinAt
+
 end ChemPaperLib.ChemicalEngineering.ResidenceTimeDistribution

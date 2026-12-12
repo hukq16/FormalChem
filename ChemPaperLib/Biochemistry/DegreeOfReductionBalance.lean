@@ -267,4 +267,16 @@ theorem modelAssumptions_bridge (M : ModelAssumptions I) :
       (biomass_yield_le hf M.biomass M.degrees_nonneg M.biomass_degree_pos)⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions Unit) := by
+  let carbohydrate : Organic := ![2, 1, 0]
+  have degree_pos : 0 < gamma carbohydrate := by
+    norm_num [neutral_degree_per_carbon, carbohydrate]
+  refine ⟨⟨carbohydrate, fun _ => carbohydrate, (), fun _ => 1 / 2,
+    1 / 2, 1 / 2, 1 / 2, 0, ?_, fun _ => by norm_num, by norm_num, by norm_num,
+    fun _ => degree_pos.le, degree_pos⟩⟩
+  funext j
+  fin_cases j <;>
+    norm_num [GrowthBalance, organicNet, inorganicNet, organicColumn, formula, carbohydrate]
+
 end ChemPaperLib.Biochemistry.DegreeOfReductionBalance

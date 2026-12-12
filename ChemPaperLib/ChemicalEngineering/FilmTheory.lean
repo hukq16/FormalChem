@@ -267,5 +267,19 @@ theorem interface_ratio_limit (m pG cL : ℝ) :
     simpa only [add_zero] using hd.const_add cL
   exact ⟨hc, hc.const_mul m⟩
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  obtain ⟨m⟩ := HenryLaw.modelAssumptions_nonempty
+  refine ⟨{ interface := m, pG := m.p + m.x / 2, cL := m.x / 2
+            DG := 1, DL := 1, δG := 1, δL := 1, flux := m.x / 2
+            gas_diffusivity_pos := zero_lt_one
+            liquid_diffusivity_pos := zero_lt_one
+            gas_thickness_pos := zero_lt_one
+            liquid_thickness_pos := zero_lt_one
+            gas_flux := ?_, liquid_flux := ?_ }⟩
+  · rw [slab_film_law zero_lt_one zero_lt_one]
+    ring
+  · rw [slab_film_law zero_lt_one zero_lt_one]
+    ring
+
 end
 end ChemPaperLib.ChemicalEngineering.FilmTheory

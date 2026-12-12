@@ -166,4 +166,9 @@ theorem modelAssumptions_bridge {b : ℝ} (hb : 0 < b) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  refine ⟨⟨1, zero_lt_one, 1, zero_lt_one, Real.log, ?_⟩⟩
+  intro c hc
+  simp [opticalDepth, Real.exp_neg, Real.exp_log hc, hc.ne']
+
 end ChemPaperLib.EnvironmentalAndGeochemistry.RadiativeForcing

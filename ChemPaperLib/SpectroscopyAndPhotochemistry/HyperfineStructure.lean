@@ -657,4 +657,7 @@ theorem sodium_quadrupole (A B : ℝ) (hB : B ≠ 0) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, 1, 1, 0, 2⟩⟩
+
 end ChemPaperLib.SpectroscopyAndPhotochemistry.HyperfineStructure

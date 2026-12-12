@@ -378,4 +378,21 @@ theorem modelAssumptions_bridge (M : ModelAssumptions m) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 2) := by
+  refine ⟨{
+    h := fun _ => 0
+    J := fun _ _ => 0
+    K := fun _ _ => 0
+    J_symm := fun _ _ => rfl
+    K_symm := fun _ _ => rfl
+    JK_self := fun _ => rfl
+    S := {0}
+    homo := 0
+    homo_mem := by simp
+    homo_max := ?_
+    virtual := 1
+    virtual_not_mem := by decide }⟩
+  intro k hk
+  exact (Finset.mem_singleton.mp hk) ▸ le_rfl
+
 end ChemPaperLib.SpectroscopyAndPhotochemistry.KoopmansIonization

@@ -174,5 +174,22 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
     apparentOrder_pB_eq_one M.k_pos hK M.pA_pos M.pB_pos,
     apparentOrder_pA_eq M.k_pos hK M.pA_pos M.pB_pos⟩
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  exact ⟨{
+    k := 1
+    ka := 1
+    kd := 1
+    pA := 1
+    pB := 1
+    theta := 1 / 2
+    vacant := 1 / 2
+    k_pos := one_pos
+    ka_pos := one_pos
+    kd_pos := one_pos
+    pA_pos := one_pos
+    pB_pos := one_pos
+    site_balance := by norm_num
+    adsorption_balance := by norm_num }⟩
+
 end
 end ChemPaperLib.SurfaceAndCatalysis.EleyRideal

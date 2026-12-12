@@ -185,5 +185,11 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
   ⟨fun _ ht => solution_mem_unitInterval M.ka_pos.le M.kd_pos M.p_nonneg M.balance M.initial_mem ht,
    solution_tendsto_equilibrium (rate_pos M.ka_pos.le M.kd_pos M.p_nonneg) M.balance⟩
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  obtain ⟨theta, ⟨hinit, hbalance⟩, _⟩ :=
+    existsUnique_solution (ka := 1) (kd := 1) (p := 1) (by norm_num [rate]) (1 / 4)
+  exact ⟨⟨1, 1, 1, theta, one_pos, one_pos, zero_le_one, hbalance,
+    by rw [hinit]; norm_num [Set.mem_Icc]⟩⟩
+
 end
 end ChemPaperLib.SurfaceAndCatalysis.AdsorptionRelaxation

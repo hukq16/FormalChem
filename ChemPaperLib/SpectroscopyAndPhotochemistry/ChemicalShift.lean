@@ -303,4 +303,7 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
     exact mul_pos hgamma hfield
   · exact shiftPPM_pos_iff M.sigmaRef_lt_one
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, one_pos, 1, one_pos, 0, zero_lt_one, 0, zero_lt_one⟩⟩
+
 end ChemPaperLib.SpectroscopyAndPhotochemistry.ChemicalShift

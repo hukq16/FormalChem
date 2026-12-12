@@ -299,6 +299,23 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
     hy ▸ div_pos (mul_pos hL (add_pos h₁ h₄)) hD, (steady_rate_formula hD.ne' hs).1,
     (zero_iff_detailed_balance hD.ne' hL hs).1, twoStep_campbell_sum hD.ne'⟩
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  exact ⟨{
+    a := 2
+    b := 1
+    c := 2
+    d := 1
+    loading := 2
+    x := 1
+    y := 1
+    forwardOne_pos := by norm_num
+    reverseOne_pos := one_pos
+    forwardTwo_pos := by norm_num
+    reverseTwo_pos := one_pos
+    loading_pos := by norm_num
+    siteBalance := by norm_num
+    fluxBalance := rfl }⟩
+
 end
 
 end ChemPaperLib.SurfaceAndCatalysis.CatalyticCycle

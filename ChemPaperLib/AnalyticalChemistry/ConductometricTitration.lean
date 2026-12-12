@@ -33,6 +33,9 @@ structure ModelAssumptions where
   volume_pos : 0 < initialVolume
   base_pos : 0 < baseConcentration
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, 1, 1, zero_lt_one, zero_lt_one, zero_lt_one⟩⟩
+
 inductive AcidForm where
   | strong
   | weak

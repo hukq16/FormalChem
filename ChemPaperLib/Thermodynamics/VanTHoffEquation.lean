@@ -296,6 +296,14 @@ theorem exothermic_isomerization :
       (isomerizationExtent (-1) t) = 0) ∧ StrictAntiOn (isomerizationExtent (-1)) (Ioi 0) :=
   ⟨(isomerization_response (-1)).1, (isomerization_response (-1)).2.2 (by norm_num)⟩
 
+/-- Unconditional realizability witness for `ModelAssumptions` on the positive temperature ray. -/
+theorem modelAssumptions_nonempty :
+    ∃ (Up Ur : Field) (qp qr : State → State) (R P : ℝ) (D : Set ℝ),
+      Nonempty (ModelAssumptions Up Ur qp qr R P D) :=
+  ⟨exampleEnergy 0, exampleEnergy 0, exampleChart, exampleChart, 1, 1, Ioi 0,
+    ⟨⟨one_pos, convex_Ioi _, fun _ ht => ht, fun t _ => exampleGibbsAt 0 t,
+      fun t _ => exampleGibbsAt 0 t⟩⟩⟩
+
 end
 
 end ChemPaperLib.Thermodynamics.VanTHoffEquation

@@ -334,4 +334,8 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  exact ⟨⟨1, zero_lt_one, 1 / 2, by norm_num, by norm_num, 1, zero_lt_one, 2, 1,
+    by norm_num⟩⟩
+
 end ChemPaperLib.EnvironmentalAndGeochemistry.DarcyFlow

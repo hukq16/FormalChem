@@ -339,5 +339,9 @@ theorem randles_series_nyquist (m : ModelAssumptions) (Rs Rct ω : ℝ) :
   simp [(impedance_components m ω).1, (impedance_components m ω).2]
   ring
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  obtain ⟨oxidized⟩ := RandlesSevcik.modelAssumptions_nonempty
+  exact ⟨⟨oxidized, 2, 1, by norm_num, one_pos⟩⟩
+
 end
 end ChemPaperLib.Electrochemistry.WarburgImpedance

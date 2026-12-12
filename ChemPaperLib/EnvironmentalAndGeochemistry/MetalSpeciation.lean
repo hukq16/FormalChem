@@ -299,4 +299,8 @@ theorem modelAssumptions_bridge (h : ModelAssumptions N β) {c : ℕ → ℝ} {t
   exact ⟨hf, hf ▸ alpha_mem_Ioo h hx hi⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 (fun _ => 1)) :=
+  ⟨⟨by decide, rfl, fun _ _ _ => zero_lt_one⟩⟩
+
 end ChemPaperLib.EnvironmentalAndGeochemistry.MetalSpeciation

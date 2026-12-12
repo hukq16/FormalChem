@@ -219,4 +219,7 @@ theorem modelAssumptions_bridge (M : ModelAssumptions ι) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions Unit) :=
+  ⟨⟨fun _ => 1, fun _ => 0, fun _ => zero_le_one, by simp⟩⟩
+
 end ChemPaperLib.Foundations.JensenConvexity

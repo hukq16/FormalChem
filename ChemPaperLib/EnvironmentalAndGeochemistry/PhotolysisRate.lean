@@ -197,4 +197,13 @@ theorem modelAssumptions_bridge {s q : ℝ} (m : ModelAssumptions a b s q flux e
 
 end
 
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions 1 2 1 1 (fun _ => 0) (fun _ => 0) (fun _ => 1)) := by
+  refine ⟨⟨⟨by norm_num, continuousOn_const, ?_, intervalIntegrable_const⟩, zero_le_one,
+    ⟨zero_le_one, le_rfl⟩, fun _ _ => le_rfl, ⟨continuousOn_const, ?_⟩, zero_lt_one⟩⟩
+  · intro w _
+    exact ⟨0, by simp, by simpa using hasDerivAt_const w (0 : ℝ)⟩
+  · intro t _
+    simpa [bandFrequency] using hasDerivAt_const t (1 : ℝ)
+
 end ChemPaperLib.EnvironmentalAndGeochemistry.PhotolysisRate

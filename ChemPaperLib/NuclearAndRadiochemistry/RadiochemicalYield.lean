@@ -207,4 +207,18 @@ theorem modelAssumptions_bridge (m : ModelAssumptions) :
     (mul_le_of_le_one_right m.recovery_pos.le survival).trans m.recovery_le_one,
     trueActivity_of_measured m.recovery_pos m.efficiency_pos⟩
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨{
+    initial := 1
+    rate := 1
+    elapsed := 0
+    recovery := 1
+    efficiency := 1
+    initial_pos := zero_lt_one
+    rate_pos := zero_lt_one
+    elapsed_nonneg := le_rfl
+    recovery_pos := zero_lt_one
+    recovery_le_one := le_rfl
+    efficiency_pos := zero_lt_one }⟩
+
 end ChemPaperLib.NuclearAndRadiochemistry.RadiochemicalYield

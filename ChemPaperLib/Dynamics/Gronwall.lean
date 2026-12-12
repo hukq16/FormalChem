@@ -395,4 +395,8 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
   exact gronwallBound_le_affine_exp M.ε_nonneg M.K_nonneg
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, zero_le_one, 1, zero_le_one, 1, zero_le_one, 1, zero_lt_one, 1, zero_lt_one⟩⟩
+
 end ChemPaperLib.Dynamics.Gronwall

@@ -391,4 +391,8 @@ theorem modelAssumptions_bridge (model : ModelAssumptions N) :
     rw [hforce, hmass, Real.sq_sqrt (hnn k), heig, dotProduct_smul, smul_eq_mul]
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1) :=
+  ⟨⟨fun _ => 0, fun _ => 1, fun _ => one_pos, 1, Matrix.PosSemidef.one⟩⟩
+
 end ChemPaperLib.SpectroscopyAndPhotochemistry.VibrationalNormalModes

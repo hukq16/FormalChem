@@ -207,5 +207,8 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
   ⟨rate_lt_quarter M.k_pos M.KA_pos M.KB_pos M.pA_nonneg M.pB_pos,
     rate_maximal_iff M.k_pos M.KA_pos M.KB_pos M.pA_nonneg M.pB_pos⟩
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, 1, 2, 1, 1, one_pos, one_pos, by norm_num, zero_le_one, one_pos⟩⟩
+
 end
 end ChemPaperLib.SurfaceAndCatalysis.LangmuirHinshelwood

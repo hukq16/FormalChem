@@ -31,6 +31,10 @@ structure ModelAssumptions (potential : ℝ → ℝ) (E₀ R T F : ℝ) (z : ℤ
   charge_ne : z ≠ 0
   balance : ∀ x, 0 < x → (z : ℝ) * F * (potential x - E₀) = R * T * Real.log x
 
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions Real.log 0 1 1 1 1) := by
+  exact ⟨⟨zero_lt_one, zero_lt_one, zero_lt_one, by norm_num, fun _ _ => by simp⟩⟩
+
 /-- Signed thermal voltage for a primary ion of charge number z. -/
 def nernstFactor (R T F : ℝ) (z : ℤ) : ℝ := R * T / ((z : ℝ) * F)
 

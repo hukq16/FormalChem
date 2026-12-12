@@ -236,5 +236,9 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
     exact mul_pos (mul_pos (mul_pos M.nA_pos M.nB_pos) M.sigma_pos) hv
   · simp [thresholdRateCoefficient_eq M.k_pos M.T_pos M.mu_pos]
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, zero_lt_one, 1, zero_lt_one, 1, zero_lt_one,
+    1, zero_lt_one, 1, zero_lt_one, 1, zero_lt_one⟩⟩
+
 end
 end ChemPaperLib.Kinetics.CollisionTheory

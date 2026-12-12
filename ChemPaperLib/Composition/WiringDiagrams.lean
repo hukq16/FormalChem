@@ -331,3 +331,11 @@ theorem modelAssumptions_bridge (m : ModelAssumptions I J O) (x : Fin O.inputs)
   exact eval_iff_shape_route _ _ x y
 
 end ChemPaperLib.Composition.WiringDiagrams
+
+namespace ChemPaperLib.Composition.WiringDiagrams
+
+open CategoryTheory in
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions Unit Unit ⟨1, 1⟩) :=
+  ⟨⟨identity _, (), identity _, fun _ => 𝟙 _, fun _ => 𝟙 _⟩⟩
+
+end ChemPaperLib.Composition.WiringDiagrams

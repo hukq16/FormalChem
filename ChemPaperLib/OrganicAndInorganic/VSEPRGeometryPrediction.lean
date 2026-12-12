@@ -480,4 +480,7 @@ theorem octahedral_trans_before_cis :
     octahedral_counts _ _ (by decide : (0 : Fin 4).val + (2 : Fin 4).val ≤ 3)]
   decide
 
+theorem modelAssumptions_nonempty : ModelAssumptions 1 2 :=
+  ⟨zero_lt_one, by norm_num⟩
+
 end ChemPaperLib.OrganicAndInorganic.VSEPRGeometryPrediction

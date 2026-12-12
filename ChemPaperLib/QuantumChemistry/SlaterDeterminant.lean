@@ -215,4 +215,10 @@ theorem modelAssumptions_bridge (M : ModelAssumptions 𝕜 E d n) :
   ⟨orthonormal_normalized M.basis M.orthonormal, overlap_eq_det M.basis M.orbitals⟩
 
 end
+
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions ℂ (EuclideanSpace ℂ (Fin 2)) 2 2) := by
+  let b := EuclideanSpace.basisFun (Fin 2) ℂ
+  exact ⟨⟨b, b, b.orthonormal⟩⟩
+
 end ChemPaperLib.QuantumChemistry.SlaterDeterminant

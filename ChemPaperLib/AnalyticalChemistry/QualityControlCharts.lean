@@ -39,6 +39,12 @@ structure ModelAssumptions (P : Measure Ω) (n : ℕ) where
   law : ∀ i, HasLaw (reading i) (gaussianReal target v) P
   independent : iIndepFun reading P
 
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions (Measure.pi fun _ : Fin 2 => gaussianReal 0 1) 2) := by
+  refine ⟨⟨0, 1, by decide, zero_lt_one, fun i w => w i, fun i => ?_, ?_⟩⟩
+  · exact (measurePreserving_eval (fun _ : Fin 2 => gaussianReal 0 1) i).hasLaw
+  · exact iIndepFun_pi (X := fun _ => id) (fun _ => aemeasurable_id)
+
 theorem subgroupMean_expectation (M : ModelAssumptions P n) :
     ∫ ω, subgroupMean M.reading ω ∂P = M.target := by
   have hn : (n : ℝ) ≠ 0 := Nat.cast_ne_zero.mpr M.size_pos.ne'

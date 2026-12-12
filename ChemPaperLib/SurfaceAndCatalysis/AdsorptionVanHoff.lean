@@ -190,5 +190,8 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
     isobarCoverage_strictAntiOn M.gasConstant_pos M.exothermic M.pressure_pos,
     fun _ ht _ hT => isostericHeat_eq_neg_enthalpy M.gasConstant_pos ht.1 ht.2 hT⟩
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨-1, -1, 1, 1, by norm_num, one_pos, one_pos⟩⟩
+
 end
 end ChemPaperLib.SurfaceAndCatalysis.AdsorptionVanHoff

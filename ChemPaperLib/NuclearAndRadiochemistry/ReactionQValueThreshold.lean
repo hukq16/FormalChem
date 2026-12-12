@@ -191,4 +191,18 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
     releasedEnergy_pos_iff_exothermic M.c_pos.ne', releasedEnergy_eq_massDifference ..⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨{
+    mInit := 1
+    mFinal := 1
+    c := 1
+    c_pos := zero_lt_one
+    ma := 1
+    ma_pos := zero_lt_one
+    mA := 1
+    mA_pos := zero_lt_one
+    v := 1
+    v_pos := zero_lt_one }⟩
+
 end ChemPaperLib.NuclearAndRadiochemistry.ReactionQValueThreshold

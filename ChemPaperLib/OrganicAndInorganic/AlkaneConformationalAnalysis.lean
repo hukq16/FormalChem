@@ -257,4 +257,17 @@ theorem modelAssumptions_bridge (m : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨{
+    ethaneBarrier := 1
+    barrier_pos := zero_lt_one
+    torqueScale := 2
+    splitting := 1
+    splitting_pos := zero_lt_one
+    splitting_lt := by norm_num
+    gasConstant := 1
+    gasConstant_pos := zero_lt_one
+    temperature := 1
+    temperature_pos := zero_lt_one }⟩
+
 end ChemPaperLib.OrganicAndInorganic.AlkaneConformationalAnalysis

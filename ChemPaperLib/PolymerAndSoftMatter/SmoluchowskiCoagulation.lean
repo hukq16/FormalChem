@@ -350,4 +350,22 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
   exact ⟨he, hs.2.1, hs.2.2, (halfTime_characterization hK M.initialNumber_pos ht.le).2.mpr rfl⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨{
+    kB := 1
+    kB_pos := zero_lt_one
+    temperature := 1
+    temperature_pos := zero_lt_one
+    viscosity := 1
+    viscosity_pos := zero_lt_one
+    radius := 1
+    radius_pos := zero_lt_one
+    trap := 1
+    trap_pos := zero_lt_one
+    initialNumber := 1
+    initialNumber_pos := zero_lt_one
+    sticking := 1
+    sticking_mem := ⟨zero_le_one, le_rfl⟩ }⟩
+
 end ChemPaperLib.PolymerAndSoftMatter.SmoluchowskiCoagulation

@@ -389,6 +389,9 @@ structure ModelAssumptions where
   modes : ℝ → ℝ
   continuum : ∀ ν > 0, modes ν = modeDensity c ν
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, 1, 1, 1, one_pos, one_pos, one_pos, one_pos, modeDensity 1, fun _ _ => rfl⟩⟩
+
 /-- Integrating the supplied cavity mode count against the canonical mean mode
 energy gives the Stefan-Boltzmann density. -/
 theorem modelAssumptions_bridge (M : ModelAssumptions) :

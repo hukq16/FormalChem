@@ -180,6 +180,27 @@ structure ModelAssumptions where
   caloric_regular : DifferentiableAt ℝ caloric (entropyProfile k count (energy level))
   caloric_inverse : caloric ∘ entropyProfile k count =ᶠ[𝓝 (energy level)] id
 
+/-- The two-oscillator shell at unit excitation has a smooth inverse caloric coordinate. -/
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  refine ⟨{
+    State := ℕ × ℕ
+    shells := oscillatorShell
+    energy := Nat.cast
+    level := 1
+    occupied := Finset.card_pos.mp (by simp [oscillator_shell_card])
+    k := 1
+    k_pos := one_pos
+    count := fun E => E + 1
+    interpolates := fun n => by simp [oscillator_shell_card]
+    slope := 1
+    count_deriv := (hasDerivAt_id _).add_const 1
+    growth := one_pos
+    caloric := oscillatorEnergy 1
+    caloric_regular := by unfold oscillatorEnergy; fun_prop
+    caloric_inverse := ?_ }⟩
+  filter_upwards [lt_mem_nhds (show (0 : ℝ) < (1 : ℕ) by norm_num)] with x hx
+  simp [Function.comp_apply, oscillatorEnergy, entropyProfile, Real.exp_log (by linarith : 0 < x + 1)]
+
 theorem modelAssumptions_bridge (M : ModelAssumptions) :
     shellEntropy M.k (M.shells M.level) = entropyProfile M.k M.count (M.energy M.level) ∧
     0 < temperature M.caloric (shellEntropy M.k (M.shells M.level)) := by

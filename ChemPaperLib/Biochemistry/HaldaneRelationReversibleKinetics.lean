@@ -380,4 +380,9 @@ theorem firstPrinciples_haldane_witness :
     norm_num [elementaryKeq, Matrix.cons_val_succ', Matrix.cons_val_zero']
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, zero_lt_one, 1, zero_lt_one, 1, zero_lt_one,
+    1, zero_lt_one, 1, zero_lt_one, 1, zero_lt_one⟩⟩
+
 end ChemPaperLib.Biochemistry.HaldaneRelationReversibleKinetics

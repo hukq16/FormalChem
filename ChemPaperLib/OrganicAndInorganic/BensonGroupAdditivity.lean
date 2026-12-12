@@ -231,4 +231,13 @@ theorem modelAssumptions_bridge [Fintype G] [DecidableEq G] (M : ModelAssumption
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions Unit Unit) :=
+  ⟨{
+    groups := fun _ => [()]
+    increments := fun _ => 1
+    offset := fun _ => 0
+    observed := fun _ => 1
+    radius := fun _ => 0
+    withinRadius := fun _ => by simp [estimate] }⟩
+
 end ChemPaperLib.OrganicAndInorganic.BensonGroupAdditivity

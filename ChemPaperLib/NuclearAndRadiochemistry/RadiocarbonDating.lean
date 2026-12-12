@@ -224,4 +224,7 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, zero_lt_one, 1, zero_lt_one, 1, zero_lt_one⟩⟩
+
 end ChemPaperLib.NuclearAndRadiochemistry.RadiocarbonDating

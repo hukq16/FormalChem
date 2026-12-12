@@ -216,6 +216,11 @@ theorem modelAssumptions_bridge {eps thermal e np nm zp zm : ℝ} {c : ι → �
     exact log_meanActivity hp hm hzp hzm hn (Real.exp_pos _) (Real.exp_pos _)
       (log_singleIonActivity eps thermal e zp _) (log_singleIonActivity eps thermal e zm _)
 
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions 1 1 1 1 1 1 (-1) (fun _ : Fin 2 => 1)) :=
+  ⟨⟨one_pos, one_pos, one_pos, fun _ => zero_le_one, one_pos, one_pos, one_pos,
+    by norm_num, by norm_num⟩⟩
+
 end
 
 end ChemPaperLib.Electrochemistry.DebyeHuckelActivity

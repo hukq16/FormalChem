@@ -321,4 +321,9 @@ theorem modelAssumptions_bridge [FiniteDimensional ℂ V] [Nontrivial V] (M : Mo
     exact b.bottom_killed
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions ℂ) := by
+  refine ⟨⟨0, 0, 0, ⟨by simp, by simp, by simp⟩, ?_⟩⟩
+  exact fun S hS _ _ _ => (eq_bot_or_eq_top S).resolve_left hS
+
 end ChemPaperLib.QuantumChemistry.AngularMomentum

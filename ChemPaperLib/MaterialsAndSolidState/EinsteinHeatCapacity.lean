@@ -269,4 +269,8 @@ theorem modelAssumptions_bridge (a : ModelAssumptions s) {T : ℝ} (hT : 0 < T) 
   ⟨heatCapacity_pos a hT, heatCapacity_lt_classical a hT, heatCapacity_strictMonoOn a⟩
 
 end
+
+theorem modelAssumptions_nonempty : ModelAssumptions ⟨1, 1, 1, 1⟩ :=
+  ⟨Nat.zero_lt_one, zero_lt_one, zero_lt_one, zero_lt_one⟩
+
 end ChemPaperLib.MaterialsAndSolidState.EinsteinHeatCapacity

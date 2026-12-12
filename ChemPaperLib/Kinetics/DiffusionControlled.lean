@@ -239,5 +239,15 @@ theorem modelAssumptions_bridge (m : ModelAssumptions) :
         (m.reactivity * m.radius / (m.diffusion + m.reactivity * m.radius)) :=
   collinsKimball_rate m.exterior m.radius_pos m.diffusion_pos m.bulk_pos m.reactivity_nonneg m.boundary
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  refine ⟨{ radius := 1, diffusion := 1, bulkConcentration := 2, reactivity := 1
+            concentration := fun x => 2 - 1 / x, slope := fun x => 1 / x ^ 2
+            radius_pos := zero_lt_one, diffusion_pos := zero_lt_one
+            bulk_pos := by norm_num
+            reactivity_nonneg := zero_le_one
+            exterior := exterior_solution_exists zero_lt_one 1
+            boundary := ?_ }⟩
+  norm_num [RadiationBoundary]
+
 end
 end ChemPaperLib.Kinetics.DiffusionControlled

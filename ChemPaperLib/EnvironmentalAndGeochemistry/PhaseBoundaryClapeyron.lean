@@ -210,4 +210,15 @@ theorem modelAssumptions_bridge (h : ModelAssumptions ph P T) :
     pressure_slope_pos_iff h⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions
+    ⟨Prod.snd, fun z => z.2 + z.2 - z.1⟩ id 1) := by
+  let A := ContinuousLinearMap.snd ℝ ℝ ℝ
+  let B := A + A - ContinuousLinearMap.fst ℝ ℝ ℝ
+  refine ⟨⟨⟨A.differentiableAt, B.differentiableAt, differentiableAt_id,
+    Filter.Eventually.of_forall fun t => by simp⟩, zero_lt_one, ?_⟩⟩
+  change fderiv ℝ (⇑B) (1, 1) (0, 1) - fderiv ℝ (⇑A) (1, 1) (0, 1) ≠ 0
+  rw [A.fderiv, B.fderiv]
+  norm_num [A, B]
+
 end ChemPaperLib.EnvironmentalAndGeochemistry.PhaseBoundaryClapeyron

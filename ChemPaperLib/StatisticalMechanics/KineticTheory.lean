@@ -49,6 +49,9 @@ structure ModelAssumptions where
   density_pos : 0 < density
   diameter_pos : 0 < diameter
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, 1, 1, 1, 1, one_pos, one_pos, one_pos, one_pos, one_pos⟩⟩
+
 private theorem amplitude_pos {b : ℝ} (hb : 0 < b) : 0 < amplitude b :=
   inv_pos.mpr (pow_pos (gaussZ_pos hb) _)
 

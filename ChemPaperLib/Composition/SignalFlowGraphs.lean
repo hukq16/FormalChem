@@ -843,4 +843,12 @@ theorem semanticsFunctor_eval (f : SFG K m n) :
 end SFG
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions ℚ 1 1) := by
+  refine ⟨⟨.id 1, ?_⟩⟩
+  let D : Matrix (Fin 0) (Fin 0) ℚ := (realize (SFG.id (K := ℚ) 1)).D
+  change IsUnit (1 - D).det
+  rw [Matrix.det_fin_zero]
+  exact isUnit_one
+
 end ChemPaperLib.Composition.SignalFlowGraphs

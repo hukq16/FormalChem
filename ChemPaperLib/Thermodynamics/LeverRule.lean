@@ -50,6 +50,9 @@ structure ModelAssumptions where
   hxL : xL ≤ x
   hxV : x ≤ xV
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨0, 1, 1 / 2, one_pos, by norm_num, by norm_num⟩⟩
+
 theorem leverFractions_sum {x xL xV : ℝ} (h : xV ≠ xL) :
     leverFractionL x xL xV + leverFractionV x xL xV = 1 := by
   unfold leverFractionL leverFractionV

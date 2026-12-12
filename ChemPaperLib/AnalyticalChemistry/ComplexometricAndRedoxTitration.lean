@@ -217,6 +217,14 @@ structure ModelAssumptions where
   redox : RedoxMixture formalA formalB slope
   equivalence : AtEquivalence redox
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  let edta : EDTAEquilibrium :=
+    ⟨2, 2, 1, 1, 1, 1, 1, by norm_num, by norm_num, le_rfl, by norm_num,
+      by norm_num, by norm_num, by norm_num⟩
+  let redox : RedoxMixture 1 1 1 :=
+    ⟨1, 1, 1, 1, 1, zero_lt_one, zero_lt_one, rfl, zero_lt_one, by simp, by simp⟩
+  exact ⟨⟨edta, rfl, 1, 1, 1, zero_lt_one, redox, rfl⟩⟩
+
 theorem modelAssumptions_bridge (m : ModelAssumptions) :
     conditionalK m.edta = m.edta.absoluteK * (m.edta.active / m.edta.ligand) ∧
     (999 / 1000 ≤ m.edta.bound / m.edta.metalTotal ↔ 999000 ≤ conditionalK m.edta * m.edta.metalTotal) ∧

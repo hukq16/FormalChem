@@ -336,4 +336,8 @@ theorem modelAssumptions_bridge {a b V h eh2 eh e : ℝ}
     peak_lt_intrinsic m.first_pos m.second_pos m.scale_pos⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 1 1 1 1 1 1) :=
+  ⟨⟨zero_lt_one, zero_lt_one, zero_lt_one, zero_lt_one, zero_lt_one, rfl, rfl⟩⟩
+
 end ChemPaperLib.Biochemistry.PHRateProfile

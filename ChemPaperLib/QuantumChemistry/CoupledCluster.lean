@@ -883,4 +883,8 @@ theorem cisd_size_failure :
   fin_cases i <;> simp [d] <;> linarith [P.positive]
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 2) :=
+  ⟨⟨{0}, 0, 0, Matrix.isHermitian_zero, Cluster.zero⟩⟩
+
 end ChemPaperLib.QuantumChemistry.CoupledCluster

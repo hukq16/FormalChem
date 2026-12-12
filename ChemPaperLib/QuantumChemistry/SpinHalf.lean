@@ -243,4 +243,8 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
   exact blochVector_dot_self M.pure
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨![1, 0], by norm_num [IsPureState, Fin.sum_univ_two]⟩⟩
+
 end ChemPaperLib.QuantumChemistry.SpinHalf

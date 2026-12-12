@@ -218,5 +218,19 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
     reverse_branch_strictAnti_overpotential M.i0_pos M.alpha_lt_one hf⟩
   rw [tafelLog_eq_affine M.i0_pos zero_lt_one, div_one, mul_zero, add_zero]
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  exact ⟨{
+    i0 := 1
+    alpha := 1 / 2
+    F := 1
+    R := 1
+    T := 1
+    i0_pos := one_pos
+    alpha_pos := by norm_num
+    alpha_lt_one := by norm_num
+    F_pos := one_pos
+    R_pos := one_pos
+    T_pos := one_pos }⟩
+
 end
 end ChemPaperLib.Electrochemistry.TafelKinetics

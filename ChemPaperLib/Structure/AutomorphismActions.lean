@@ -398,4 +398,8 @@ theorem modelAssumptions_bridge {V L : Type*} [Fintype V] [DecidableEq V]
     orbit_card_dvd_group M.v, vertexOrbitCount_eq_one_iff_vertexTransitive M.Gr⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions (Fin 6) Unit) :=
+  ⟨⟨MolecularGraph.C6, fun _ => (), fun _ _ _ => rfl, 0⟩⟩
+
 end ChemPaperLib.Structure.AutomorphismActions

@@ -362,5 +362,8 @@ theorem firstPrinciples_langmuir_witness :
   unfold adsorptionField coverage langmuirK
   norm_num [Real.exp_log]
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, one_pos, 1, one_pos, 1, one_pos, 1, one_pos⟩⟩
+
 end
 end ChemPaperLib.SurfaceAndCatalysis.LangmuirIsotherm

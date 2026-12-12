@@ -194,4 +194,9 @@ theorem nitrogen_rule (atom : V → OrganicAtom) (extra : Sym2 V → ℕ)
   omega
 
 end
+
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions (⊥ : SimpleGraph (Fin 1)) (fun _ => 4)) :=
+  ⟨⟨fun v => by simp [degreeSequence]⟩⟩
+
 end ChemPaperLib.Structure.ValenceConstraints

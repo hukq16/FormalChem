@@ -339,4 +339,7 @@ theorem modelAssumptions_bridge (m : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, 1, zero_lt_one, zero_lt_one⟩⟩
+
 end ChemPaperLib.Dynamics.Brusselator

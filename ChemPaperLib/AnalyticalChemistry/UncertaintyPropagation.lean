@@ -68,6 +68,9 @@ structure ModelAssumptions where
   x : Fin n → ℝ
   x_pos : ∀ i, 0 < x i
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨2, fun _ => 1, fun _ => 1, fun _ => zero_le_one, fun _ => 1, fun _ => zero_lt_one⟩⟩
+
 theorem linearizedDeviation_sq_eq_double_sum {n : ℕ} (g delta : Fin n → ℝ) :
     linearizedDeviation g delta ^ 2 = ∑ i, ∑ j, (g i * delta i) * (g j * delta j) := by
   rw [linearizedDeviation, pow_two, Finset.sum_mul_sum]

@@ -358,4 +358,8 @@ theorem modelAssumptions_bridge {R : Type u} (A : ModelAssumptions X Y Z R) :
     rw [← Finsupp.mapDomain_comp, show k ∘ rightPlace A.first A.second = A.labelSecond from funext hr]
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions Unit Unit Unit Unit) :=
+  ⟨⟨identity Unit, identity Unit, id, id, fun _ => rfl⟩⟩
+
 end ChemPaperLib.Composition.OpenNetworks

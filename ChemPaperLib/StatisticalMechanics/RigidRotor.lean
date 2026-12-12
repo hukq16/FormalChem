@@ -96,6 +96,9 @@ structure ModelAssumptions where
   R : ℝ
   R_pos : 0 < R
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, one_pos, 1, one_pos, 1, one_pos, 1, one_pos⟩⟩
+
 theorem rotorLevel_zero (theta : ℝ) : rotorLevel theta 0 = 0 := by
   simp [rotorLevel]
 

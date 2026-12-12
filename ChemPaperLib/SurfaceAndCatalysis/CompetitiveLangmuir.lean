@@ -189,5 +189,8 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
     coverage1_div_coverage2_eq_coverageRatio M.K1_pos M.K2_pos M.p1_pos M.p2_pos,
     normalizedSelectivity_eq_henryRatio M.K1_pos M.K2_pos M.p1_pos M.p2_pos⟩
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, one_pos, 2, by norm_num, 1, one_pos, 1, one_pos⟩⟩
+
 end
 end ChemPaperLib.SurfaceAndCatalysis.CompetitiveLangmuir

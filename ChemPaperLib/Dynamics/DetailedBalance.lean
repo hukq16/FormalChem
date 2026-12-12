@@ -491,4 +491,10 @@ theorem transition_tendsto (m : ModelAssumptions Q π) (hn : ∑ i, μ i = 1) :
 
 end
 
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions (0 : Matrix Unit Unit ℝ) (fun _ => 1)) := by
+  refine ⟨⟨⟨fun _ => by simp, fun _ => le_rfl⟩, ?_, fun _ => zero_lt_one, by simp, fun _ _ => rfl⟩⟩
+  rintro ⟨⟩ ⟨⟩
+  exact ⟨.nil (), by simp [Walk.Positive]⟩
+
 end ChemPaperLib.Dynamics.DetailedBalance

@@ -432,6 +432,24 @@ structure ModelAssumptions (P : Measure Ω) where
   independent_variances :
     (fun w => sampleVariance (first w)) ⟂ᵢ[P] (fun w => sampleVariance (second w))
 
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions ((normalCoordinates 2).prod (normalCoordinates 2))) := by
+  let ν := normalCoordinates 2
+  have normal (X : Sample 2 × Sample 2 → Sample 2) (hX : HasLaw X ν (ν.prod ν)) :
+      NormalSample X 0 1 (ν.prod ν) := by
+    have law (i : Fin 2) : HasLaw (fun w => X w i) (gaussianReal 0 1) (ν.prod ν) :=
+      (measurePreserving_eval _ i).fun_comp_hasLaw hX
+    refine ⟨(iIndepFun_iff_hasLaw_pi_pi law).2 hX, fun i => ?_⟩
+    have hv : (⟨(1 : ℝ) ^ 2, sq_nonneg _⟩ : NNReal) = 1 := by ext; norm_num
+    rw [hv]
+    exact law i
+  have measurableVariance : Measurable (@sampleVariance 1) := by
+    unfold sampleVariance residualSS sampleMean
+    fun_prop
+  exact ⟨⟨1, 1, by decide, by decide, Prod.fst, Prod.snd, 0, 0, 1, zero_lt_one,
+    normal _ measurePreserving_fst.hasLaw, normal _ measurePreserving_snd.hasLaw,
+    indepFun_prod measurableVariance measurableVariance⟩⟩
+
 theorem modelAssumptions_bridge (a : ModelAssumptions P) :
     HasLaw (fun w => tStatistic a.certified (a.first w)) (studentT a.k) P ∧
     HasLaw (fun w => sampleVariance (a.first w) / sampleVariance (a.second w))

@@ -185,5 +185,22 @@ theorem modelAssumptions_bridge (run : ModelAssumptions z M I a b) :
   exact (run.rate_integrable.const_mul _).congr
     ((current_eq_faraday_mul_rate run).symm.mono uIoc_subset_uIcc)
 
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions 1 1 (fun _ => faradayConstant.value) 0 1) := by
+  refine ⟨{
+    electronNumber_pos := by decide
+    molarMass_pos := one_pos
+    productRate := fun _ => 1
+    electronRate := fun _ => 1
+    rate_integrable := intervalIntegrable_const
+    stoich_balance := ?_
+    current_balance := fun _ _ => by simp [faradayConstant_value_eq, mul_comm] }⟩
+  intro _ _
+  rw [stoichSubspace_eq_span_cols]
+  apply Submodule.subset_span
+  refine ⟨0, ?_⟩
+  ext i
+  fin_cases i <;> norm_num [Matrix.col, electrodeColumn]
+
 end
 end ChemPaperLib.Electrochemistry.FaradayLaws

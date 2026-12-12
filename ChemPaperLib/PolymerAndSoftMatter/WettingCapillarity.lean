@@ -195,4 +195,24 @@ theorem modelAssumptions_bridge (m : ModelAssumptions) :
      m.wall_projection m.hydrostatic⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨{
+    sv := 1
+    sl := 1
+    lv := 1
+    density := 1
+    gravity := 1
+    radius := 1
+    height := 0
+    pressureJump := 0
+    curvature := 0
+    tension_pos := zero_lt_one
+    density_pos := zero_lt_one
+    gravity_pos := zero_lt_one
+    radius_pos := zero_lt_one
+    wall_projection := by simp [contactAngle]
+    hydrostatic := by norm_num
+    stationary := (youngLaplace_iff_stationary ..).2 (by norm_num) }⟩
+
 end ChemPaperLib.PolymerAndSoftMatter.WettingCapillarity

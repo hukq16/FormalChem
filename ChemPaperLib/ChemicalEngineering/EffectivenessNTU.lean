@@ -297,5 +297,8 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
   exact ⟨(effectiveness_bounds hn hr.le hle).1.1, parallel_lt_counter hn hr hle,
     (effectiveness_bounds hn hr.le hle).2.2⟩
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, 1, 1, 2, zero_lt_one, zero_lt_one, zero_lt_one, by norm_num⟩⟩
+
 end
 end ChemPaperLib.ChemicalEngineering.EffectivenessNTU

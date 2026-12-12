@@ -265,4 +265,11 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
     (M.conservation.trans htotal.symm) M.equilibrium hk he.symm).symm
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  refine ⟨⟨⟨1, 1, 1⟩, 3, 1, ?_, by norm_num, ?_, zero_lt_one, ?_⟩⟩
+  · norm_num [Pool.Nonnegative]
+  · norm_num [Pool.total]
+  · norm_num [Pool.AtEquilibrium]
+
 end ChemPaperLib.Biochemistry.EnergyChargeCoupling

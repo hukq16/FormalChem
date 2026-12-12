@@ -159,3 +159,12 @@ theorem modelAssumptions_bridge (A : ModelAssumptions P T) :
   ⟨weightedMass_reachable A.balance A.reachable, reachable_place_le A.positive A.balance A.reachable⟩
 
 end ChemPaperLib.Composition.PlaceInvariants
+
+namespace ChemPaperLib.Composition.PlaceInvariants
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions Unit Unit) := by
+  refine ⟨⟨⟨0, 0⟩, 0, 0, ⟨[], .nil _⟩, fun _ => 1, fun _ => zero_lt_one, ?_⟩⟩
+  funext t
+  simp [Matrix.vecMul, dotProduct, rationalIncidence, PetriNet.incidence]
+
+end ChemPaperLib.Composition.PlaceInvariants

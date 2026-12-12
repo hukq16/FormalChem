@@ -303,4 +303,8 @@ theorem modelAssumptions_bridge (h : ModelAssumptions M D) (ht : 0 < t) (x : ℝ
     tendsto_local_mass h.mass_pos h.diffusivity_pos hε⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 1) :=
+  ⟨⟨zero_lt_one, zero_lt_one⟩⟩
+
 end ChemPaperLib.EnvironmentalAndGeochemistry.TransientDiffusion

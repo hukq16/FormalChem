@@ -269,4 +269,18 @@ theorem firstPrinciples_stokesEinstein_witness :
   · simpa [trapVariance] using trapVariance_of_equipartition zero_lt_one zero_lt_one zero_lt_one
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨{
+    k := 1
+    k_pos := zero_lt_one
+    T := 1
+    T_pos := zero_lt_one
+    eta := 1
+    eta_pos := zero_lt_one
+    a := 1
+    a_pos := zero_lt_one
+    kappa := 1
+    kappa_pos := zero_lt_one }⟩
+
 end ChemPaperLib.PolymerAndSoftMatter.StokesEinstein

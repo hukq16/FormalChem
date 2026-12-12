@@ -740,5 +740,20 @@ theorem modelAssumptions_bridge (m : ModelAssumptions) :
     m.heatingRate_pos m.gasConstant_pos m.initialTemp_pos hT hp,
     kissinger_line m.energy_pos m.prefactor_pos m.heatingRate_pos m.gasConstant_pos hT hp⟩
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  exact ⟨{
+    energy := 1
+    prefactor := 1
+    heatingRate := 1
+    gasConstant := 1
+    initialTemp := 1
+    initialCoverage := 1 / 2
+    energy_pos := one_pos
+    prefactor_pos := one_pos
+    heatingRate_pos := one_pos
+    gasConstant_pos := one_pos
+    initialTemp_pos := one_pos
+    initialCoverage_mem := by norm_num [Set.mem_Ioc] }⟩
+
 end
 end ChemPaperLib.SurfaceAndCatalysis.ThermalDesorption

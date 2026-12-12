@@ -275,4 +275,23 @@ theorem modelAssumptions_bridge (m : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨{
+    madelung := 1
+    valence := 1
+    chargeUnit := 1
+    permittivity := 1
+    avogadro := 1
+    repulsion := 1
+    exponent := 2
+    volumeFactor := 1
+    madelung_pos := zero_lt_one
+    valence_ne_zero := one_ne_zero
+    chargeUnit_pos := zero_lt_one
+    permittivity_pos := zero_lt_one
+    avogadro_pos := zero_lt_one
+    repulsion_pos := zero_lt_one
+    exponent_gt_one := by norm_num
+    volumeFactor_pos := zero_lt_one }⟩
+
 end ChemPaperLib.MaterialsAndSolidState.BornLandeLattice

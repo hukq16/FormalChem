@@ -218,5 +218,8 @@ theorem relaxation_time_bound (M : ModelAssumptions) :
   one_div_le_one_div_of_le (mul_pos (by norm_num) (Real.sqrt_pos.2
     (mul_pos M.forward_pos M.reverse_pos))) (relaxation_rate_bound M).1
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨2, 1, by norm_num, zero_lt_one⟩⟩
+
 end
 end ChemPaperLib.Kinetics.ReversibleFirstOrder

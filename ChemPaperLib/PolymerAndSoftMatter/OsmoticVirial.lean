@@ -177,4 +177,18 @@ theorem modelAssumptions_bridge :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨{
+    R := 1
+    T := 1
+    Mn := 1
+    V1 := 1
+    vBar := 1
+    χ := 0
+    R_pos := zero_lt_one
+    T_pos := zero_lt_one
+    Mn_pos := zero_lt_one
+    V1_pos := zero_lt_one
+    vBar_pos := zero_lt_one }⟩
+
 end ChemPaperLib.PolymerAndSoftMatter.OsmoticVirial

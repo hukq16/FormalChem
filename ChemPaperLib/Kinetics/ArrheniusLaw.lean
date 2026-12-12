@@ -486,5 +486,8 @@ theorem firstPrinciples_arrhenius_witness :
       (by simp [Real.exp_pos])
     exact ⟨Real.exp (-3), fun x _ => hflux x, by simpa using h.2, div_one _⟩
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨⟨1, zero_lt_one, 3, by norm_num, 1, zero_lt_one, 1, zero_lt_one⟩⟩
+
 end
 end ChemPaperLib.Kinetics.ArrheniusLaw

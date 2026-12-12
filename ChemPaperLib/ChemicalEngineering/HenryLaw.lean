@@ -195,5 +195,30 @@ theorem modelAssumptions_bridge (m : ModelAssumptions) :
   exact m.gas_model.symm.trans (((stationary_iff_equal_potentials m.U m.z).mp
     hstationary).trans m.liquid_model)
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  let z : State Bool := (1, 1, fun _ => 1)
+  let rest := ContinuousLinearMap.snd ℝ ℝ (ℝ × (Bool → ℝ))
+  let base := ContinuousLinearMap.fst ℝ ℝ (ℝ × (Bool → ℝ)) -
+    (ContinuousLinearMap.fst ℝ ℝ (Bool → ℝ)).comp rest
+  let gasAmount := (ContinuousLinearMap.proj (R := ℝ) (φ := fun _ : Bool => ℝ) true).comp
+    ((ContinuousLinearMap.snd ℝ ℝ (Bool → ℝ)).comp rest)
+  let energy := fun q => base q + (gasAmount q - 1) ^ 2
+  have hd : HasFDerivAt energy base z := by
+    have hg := gasAmount.hasFDerivAt (x := z) |>.sub_const 1
+    simpa [energy, pow_two, gasAmount, rest, z] using base.hasFDerivAt.fun_add (hg.fun_mul hg)
+  refine ⟨{ U := energy, z := z
+            differentiable := hd.differentiableAt
+            minimum := ?_
+            R := 1, T := 1, pRef := 1, p := 1, x := 1 / 2
+            gas := 0, liq := -Real.log (1 / 2)
+            R_pos := zero_lt_one, T_pos := zero_lt_one, pRef_pos := zero_lt_one
+            p_pos := zero_lt_one, x_pos := by norm_num
+            gas_model := ?_, liquid_model := ?_ }⟩
+  · apply Filter.Eventually.of_forall
+    intro e
+    simpa [energy, base, gasAmount, rest, z, transferDirection] using sq_nonneg e
+  · simp [intensiveVariables, hd.fderiv, base, rest, chemicalPotential]
+  · simp [intensiveVariables, hd.fderiv, base, rest, chemicalPotential]
+
 end
 end ChemPaperLib.ChemicalEngineering.HenryLaw

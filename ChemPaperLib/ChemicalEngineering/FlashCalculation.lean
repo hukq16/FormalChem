@@ -322,5 +322,11 @@ theorem transfer_increases_vapor_fraction (m : ModelAssumptions z K) {i j : ι} 
     by_contra! h
     linarith [anti hmem hb h]
 
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions (fun _ : Fin 2 => 1 / 2) ![2, 1 / 2]) := by
+  refine ⟨⟨fun _ => by norm_num, by norm_num [Fin.sum_univ_two], ?_⟩⟩
+  intro i
+  fin_cases i <;> norm_num
+
 end
 end ChemPaperLib.ChemicalEngineering.FlashCalculation

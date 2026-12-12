@@ -35,6 +35,24 @@ structure ModelAssumptions : Prop where
     P.workBy (P.append p q) = P.workBy p + P.workBy q
   cycle_balance : ∀ {a} (p : P.Path a a), P.heat p = P.workBy p
 
+/-- A real-valued process records work in addition to the endpoint energy change. -/
+noncomputable def energyChangeProcess : ProcessData ℝ where
+  Path _ _ := ℝ
+  append p q := p + q
+  heat {a b} p := (b - a) + p
+  workBy p := p
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions energyChangeProcess) := by
+  refine ⟨⟨fun _ _ => ⟨(0 : ℝ)⟩, ?_, fun _ _ => rfl, ?_⟩⟩
+  · intro a b c p q
+    change ℝ at p q
+    change (c - a) + (p + q) = ((b - a) + p) + ((c - b) + q)
+    ring
+  · intro a p
+    change ℝ at p
+    change a - a + p = p
+    simp
+
 variable {a b c : State}
 
 /-- Heat absorbed less work delivered to the surroundings on this path. -/

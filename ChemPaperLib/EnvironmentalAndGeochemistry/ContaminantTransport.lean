@@ -372,4 +372,16 @@ theorem stepSolution_sharp_front (C₀ v x : ℝ) {R t : ℝ} (hR : 0 < R) (ht :
     simpa [stepDatum, hn.not_gt, hn.ne'] using scaled_erfc_right C₀ hn tendsto_const_nhds hz hp
 
 end
+
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions (1 / 2) 1 1 1 1 (fun _ _ => 1) (fun _ _ => 1)) := by
+  refine ⟨⟨by norm_num, zero_le_one, zero_le_one, zero_lt_one, fun _ _ => by simp,
+    fun _ _ _ => differentiableAt_const _, fun _ _ _ => differentiableAt_const _, ?_, ?_⟩⟩
+  · intro x _ _
+    simp
+  · intro x _ _
+    rw [neg_flux_deriv (g := 0) (h := 0) zero_lt_one (hasDerivAt_const x (1 : ℝ))
+      (by simpa using hasDerivAt_const x (0 : ℝ))]
+    simp
+
 end ChemPaperLib.EnvironmentalAndGeochemistry.ContaminantTransport

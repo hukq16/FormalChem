@@ -195,5 +195,22 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
       ⟨le_rfl, zero_le_one⟩ (Set.Ico_subset_Icc_self ht) hpos).trans_eq
         (ensembleRate_endpoints M.sites_pos).1
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  exact ⟨{
+    adsorption := fun _ => 1
+    desorption := fun _ => 1
+    pressure := fun _ => 1
+    coverage := fun _ => 1 / 3
+    vacant := 1 / 3
+    cleanRate := 1
+    sites := 2
+    adsorption_pos := fun _ => one_pos
+    desorption_pos := fun _ => one_pos
+    pressure_pos := fun _ => one_pos
+    site_balance := by norm_num [Fin.sum_univ_two]
+    flux_balance := fun _ => by norm_num
+    cleanRate_pos := one_pos
+    sites_pos := by decide }⟩
+
 end
 end ChemPaperLib.SurfaceAndCatalysis.SiteBlocking

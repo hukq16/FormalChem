@@ -259,6 +259,34 @@ structure ModelAssumptions (U s v : Field) (q : State → State) (x : State) : P
   entropyPressure : ChartAt (sp U) (fromSP v) x
   temperaturePressure : ChartAt (tp U) q x
 
+/-- A quadratic energy makes all three thermodynamic coordinate maps the identity. -/
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions (fun x => (x.1 ^ 2 - x.2 ^ 2) / 2)
+      Prod.fst Prod.snd id (1, 1)) := by
+  let U : Field := fun x => (x.1 ^ 2 - x.2 ^ 2) / 2
+  have hs (x : State) : DifferentiableAt ℝ U x := by unfold U; fun_prop
+  have ht (x : State) : temperature U x = x.1 := by
+    rw [temperature, firstPartial_eq_deriv U x (hs x)]
+    have h := ((((hasDerivAt_id x.1).pow 2).sub_const (x.2 ^ 2)).div_const 2).deriv
+    convert h using 1 <;> simp [U, id, Pi.pow_apply]
+  have hp (x : State) : pressure U x = x.2 := by
+    change -secondPartial U x = x.2
+    rw [secondPartial_eq_deriv U x (hs x)]
+    have h := ((((hasDerivAt_id x.2).pow 2).const_sub (x.1 ^ 2)).div_const 2).deriv
+    change -deriv (fun v : ℝ => (x.1 ^ 2 - v ^ 2) / 2) x.2 = x.2
+    apply neg_eq_iff_eq_neg.mpr
+    convert h using 1 <;> simp [id, Pi.pow_apply]
+    ring
+  have chart : ChartAt id id ((1, 1) : State) := ⟨rfl, contDiffAt_id, .rfl⟩
+  change Nonempty (ModelAssumptions U _ _ _ _)
+  refine ⟨⟨by unfold U; fun_prop, ?_, ?_, ?_⟩⟩
+  · rw [show tv U = id by funext x; simp [tv, ht]]
+    exact chart
+  · rw [show sp U = id by funext x; simp [sp, hp]]
+    exact chart
+  · rw [show tp U = id by funext x; simp [tp, ht, hp]]
+    exact chart
+
 /-- All four response identities at the same state, in their own natural coordinates. -/
 theorem modelAssumptions_bridge {U s v : Field} {q : State → State} {x : State}
     (m : ModelAssumptions U s v q x) :

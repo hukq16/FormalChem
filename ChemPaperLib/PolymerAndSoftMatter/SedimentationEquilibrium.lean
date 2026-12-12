@@ -353,4 +353,21 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨{
+    n0 := 1
+    n0_pos := zero_lt_one
+    kT := 1
+    kT_pos := zero_lt_one
+    dm := 1
+    dm_pos := zero_lt_one
+    g := 1
+    g_pos := zero_lt_one
+    eta := 1
+    eta_pos := zero_lt_one
+    a := 1
+    a_pos := zero_lt_one
+    kappa := 1
+    kappa_pos := zero_lt_one }⟩
+
 end ChemPaperLib.PolymerAndSoftMatter.SedimentationEquilibrium

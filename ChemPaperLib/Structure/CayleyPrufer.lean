@@ -440,4 +440,8 @@ theorem modelAssumptions_bridge {n : ℕ} {d : Fin n → ℕ} (h : ModelAssumpti
   prescribed_degree_factorial h.order_ge_two d h.degree_positive h.excess_sum
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions (fun _ : Fin 2 => 1)) :=
+  ⟨⟨by decide, fun _ => by decide, by simp⟩⟩
+
 end ChemPaperLib.Structure.CayleyPrufer
