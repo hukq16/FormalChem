@@ -189,3 +189,11 @@ theorem modelAssumptions_bridge (h : ModelAssumptions A u v) :
 end RankOne
 
 end ChemPaperLib.Foundations.MatrixInversionUpdate
+
+namespace ChemPaperLib.Foundations.MatrixInversionUpdate
+
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions (1 : Matrix Unit Unit ℚ) (fun _ => 1) (fun _ => 1)) :=
+  ⟨identity_model⟩
+
+end ChemPaperLib.Foundations.MatrixInversionUpdate

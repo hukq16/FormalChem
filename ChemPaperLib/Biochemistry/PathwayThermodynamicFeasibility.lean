@@ -351,4 +351,8 @@ theorem modelAssumptions_bridge (M : ModelAssumptions I J) (m : ℝ) :
     concentrationMargin_iff_le_mdf _ _ _ _ M.lower_pos M.ordered⟩
 
 end
+
+theorem modelAssumptions_nonempty_witness : Nonempty (ModelAssumptions Unit Unit) :=
+  modelAssumptions_nonempty
+
 end ChemPaperLib.Biochemistry.PathwayThermodynamicFeasibility

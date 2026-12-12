@@ -197,3 +197,12 @@ theorem modelAssumptions_bridge {p d m a : ℝ} (h : ModelAssumptions p d m a) :
     ultrarelativistic_mean h.strength_pos _, nonrelativistic_mean h.strength_pos _⟩
 
 end ChemPaperLib.NuclearAndRadiochemistry.BetaDecayEnergetics
+
+end
+
+namespace ChemPaperLib.NuclearAndRadiochemistry.BetaDecayEnergetics
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 5 2 1 1) :=
+  ⟨assumptions_witness⟩
+
+end ChemPaperLib.NuclearAndRadiochemistry.BetaDecayEnergetics

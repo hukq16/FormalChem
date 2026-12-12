@@ -225,4 +225,7 @@ theorem modelAssumptions_bridge {E surface stress a : ℝ} (h : ModelAssumptions
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 1 1 1) :=
+  ⟨unit_model⟩
+
 end ChemPaperLib.MaterialsAndSolidState.GriffithFracture

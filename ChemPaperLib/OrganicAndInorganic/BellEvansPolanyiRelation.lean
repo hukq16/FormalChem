@@ -162,4 +162,7 @@ theorem modelAssumptions_bridge (m : ModelAssumptions) (g q : ℝ)
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  model_inhabited
+
 end ChemPaperLib.OrganicAndInorganic.BellEvansPolanyiRelation

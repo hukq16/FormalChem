@@ -199,4 +199,7 @@ theorem modelAssumptions_bridge (m : ModelAssumptions Q M B) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions Unit Unit Unit) :=
+  ⟨⟨fun _ => 1, fun _ => 3, fun _ => 1, fun _ => rfl⟩⟩
+
 end ChemPaperLib.ComputationalChemistry.QMMMEnergyPartitioning

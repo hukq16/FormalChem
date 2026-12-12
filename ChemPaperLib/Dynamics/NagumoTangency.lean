@@ -305,3 +305,11 @@ theorem modelAssumptions_bridge (h : ModelAssumptions S F) :
   ⟨invariant_iff_boundary_tangent h.closed h.regular, invariant_iff_support h.closed h.convex h.regular⟩
 
 end ChemPaperLib.Dynamics.NagumoTangency
+
+namespace ChemPaperLib.Dynamics.NagumoTangency
+
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions (Set.Iic (0 : ℝ)) (fun _ => (1 : ℝ))) :=
+  ⟨⟨isClosed_Iic, convex_Iic _, LocallyLipschitz.const _⟩⟩
+
+end ChemPaperLib.Dynamics.NagumoTangency

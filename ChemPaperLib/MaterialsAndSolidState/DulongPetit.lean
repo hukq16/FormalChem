@@ -818,4 +818,8 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
   · exact einsteinFactor_pos (div_pos M.theta_pos M.T_pos)
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨sampleModel⟩
+
 end ChemPaperLib.MaterialsAndSolidState.DulongPetit

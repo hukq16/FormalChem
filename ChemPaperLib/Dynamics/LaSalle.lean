@@ -486,4 +486,8 @@ theorem quadratic_exponential_decay {A P Q : Matrix n n ℝ} (hP : P.PosDef) (hQ
 
 end Linear
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions (1 : Matrix Unit Unit ℝ).mulVec) :=
+  ⟨linearModel 1⟩
+
 end ChemPaperLib.Dynamics.LaSalle

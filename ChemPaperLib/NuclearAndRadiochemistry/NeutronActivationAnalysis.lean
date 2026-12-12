@@ -204,4 +204,9 @@ theorem modelAssumptions_bridge {N sigma flux lam : ℝ} {irr : ℝ → ℝ} {co
 
 end
 
+theorem modelAssumptions_nonempty :
+    ∃ irr cool, Nonempty (ModelAssumptions 1 1 1 1 irr cool) := by
+  obtain ⟨irr, cool, h⟩ := modelAssumptions_exists zero_le_one zero_le_one zero_le_one one_pos
+  exact ⟨irr, cool, ⟨h⟩⟩
+
 end ChemPaperLib.NuclearAndRadiochemistry.NeutronActivationAnalysis

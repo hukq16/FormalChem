@@ -325,4 +325,7 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  quadratic_model_exists
+
 end ChemPaperLib.Foundations.SeparationAndTangent

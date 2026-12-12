@@ -224,4 +224,7 @@ theorem modelAssumptions_bridge (M : ModelAssumptions ι) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions Unit) :=
+  assumptions_inhabited
+
 end ChemPaperLib.EnvironmentalAndGeochemistry.LiebigMinimum

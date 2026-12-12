@@ -218,4 +218,7 @@ theorem modelAssumptions_bridge (m : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  ⟨idealTurnover 1 1 1 1 1 one_pos one_pos one_pos one_pos zero_le_one (by norm_num [molarPhotonEnergy])⟩
+
 end ChemPaperLib.Biochemistry.PhotosyntheticQuantumRequirement

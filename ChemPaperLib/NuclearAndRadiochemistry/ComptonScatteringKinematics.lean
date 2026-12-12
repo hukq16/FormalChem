@@ -144,3 +144,12 @@ theorem modelAssumptions_bridge (m : ModelAssumptions E R s u px py) (k : ℝ) :
     recoil_energy_transfer m, recoil_strictMonoOn m⟩
 
 end ChemPaperLib.NuclearAndRadiochemistry.ComptonScatteringKinematics
+
+namespace ChemPaperLib.NuclearAndRadiochemistry.ComptonScatteringKinematics
+
+theorem modelAssumptions_nonempty :
+    ∃ s u px py, Nonempty (ModelAssumptions 1 1 s u px py) := by
+  obtain ⟨s, u, px, py, h⟩ := model_exists (E := 1) (R := 1) one_pos one_pos
+  exact ⟨s, u, px, py, ⟨h⟩⟩
+
+end ChemPaperLib.NuclearAndRadiochemistry.ComptonScatteringKinematics

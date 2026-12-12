@@ -161,4 +161,8 @@ theorem model_nonempty (n m : ℕ) : Nonempty (ModelAssumptions n m) := by
     exact hasDerivAt_const 0 0
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 1) :=
+  model_nonempty 1 1
+
 end ChemPaperLib.QuantumChemistry.BrillouinTheorem

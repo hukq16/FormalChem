@@ -290,4 +290,8 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  obtain ⟨M, _⟩ := modelAssumptions_realizable 1 1 1
+  exact ⟨M⟩
+
 end ChemPaperLib.NuclearAndRadiochemistry.RadioactiveCountingStatistics

@@ -180,4 +180,8 @@ end Geometry
 
 end
 
+theorem modelAssumptions_nonempty :
+    ∃ b : Basis (Fin 2) ℝ (EuclideanSpace ℝ (Fin 2)), Nonempty (ModelAssumptions b b 1) :=
+  ⟨_, ⟨basis_model (EuclideanSpace.basisFun (Fin 2) ℝ).toBasis⟩⟩
+
 end ChemPaperLib.Foundations.CauchyBinet

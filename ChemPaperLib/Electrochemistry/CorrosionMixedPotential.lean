@@ -189,4 +189,8 @@ theorem modelAssumptions_bridge (m : ModelAssumptions) :
   exact ⟨E, ⟨h, partialCurrent_pos m.ia_pos⟩, fun x hx => hu x hx.1⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  model_inhabited
+
 end ChemPaperLib.Electrochemistry.CorrosionMixedPotential

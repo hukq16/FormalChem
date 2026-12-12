@@ -310,4 +310,9 @@ private theorem low_current_counterexample :
   exact ⟨M, low_current_ohmic_dominates M.toKinetics (R := M.length / M.conductivity) (by norm_num [M])⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  obtain ⟨M, _⟩ := low_current_counterexample
+  exact ⟨M⟩
+
 end ChemPaperLib.Electrochemistry.OverpotentialDecomposition

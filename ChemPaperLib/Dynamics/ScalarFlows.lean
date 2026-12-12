@@ -466,4 +466,7 @@ theorem modelAssumptions_bridge {D : Set ℝ} {f : ℝ → ℝ} {a d : ℝ}
 private theorem linear_model : ModelAssumptions univ (id : ℝ → ℝ) 0 1 :=
   ⟨univ_mem, continuous_id.continuousOn, rfl, hasDerivAt_id 0, one_ne_zero⟩
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions univ (id : ℝ → ℝ) 0 1) :=
+  ⟨linear_model⟩
+
 end ChemPaperLib.Dynamics.ScalarFlows

@@ -538,3 +538,14 @@ theorem modelAssumptions_bridge {R k₀ μ ℏ : ℝ} (h : ModelAssumptions R k�
   rw [heκ]
 
 end ChemPaperLib.NuclearAndRadiochemistry.DeuteronBoundState
+
+end
+
+namespace ChemPaperLib.NuclearAndRadiochemistry.DeuteronBoundState
+
+theorem modelAssumptions_nonempty :
+    ∃ R k₀, Nonempty (ModelAssumptions R k₀ 1 1) := by
+  obtain ⟨R, k₀, _, _, h, _⟩ := model_exists (μ := 1) (ℏ := 1) one_pos one_pos
+  exact ⟨R, k₀, ⟨h⟩⟩
+
+end ChemPaperLib.NuclearAndRadiochemistry.DeuteronBoundState

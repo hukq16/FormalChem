@@ -263,3 +263,12 @@ theorem modelAssumptions_bridge {K : ℝ → ℝ} {k Z d : ℝ}
   exact kinetic_limit_from_rest h.energy_conserved h.starts_at_rest
 
 end ChemPaperLib.NuclearAndRadiochemistry.NuclearFissionEnergetics
+
+end
+
+namespace ChemPaperLib.NuclearAndRadiochemistry.NuclearFissionEnergetics
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions (fun r => 1 - 1 / r) 1 2 1) :=
+  ⟨assumptions_realized⟩
+
+end ChemPaperLib.NuclearAndRadiochemistry.NuclearFissionEnergetics

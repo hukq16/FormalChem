@@ -439,4 +439,8 @@ theorem kuhn_chain_limit {p : ℝ} (hp : 0 < p) :
   ring
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions ℝ Unit (1 / 2)) :=
+  ⟨planarChain (by constructor <;> norm_num)⟩
+
 end ChemPaperLib.PolymerAndSoftMatter.PersistenceLength

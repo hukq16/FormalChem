@@ -208,4 +208,8 @@ theorem modelAssumptions_bridge {k : ℝ} {a : ℝ → ℝ} (h : ModelAssumption
     (firstOrder_halfLife_iff h hk (div_nonneg (Real.log_nonneg (by norm_num)) hk.le)).mpr rfl⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 (fun t => Real.exp (-1 * t))) :=
+  ⟨firstOrder_exp_solution 1⟩
+
 end ChemPaperLib.SurfaceAndCatalysis.Deactivation

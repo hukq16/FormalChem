@@ -299,4 +299,9 @@ theorem modelAssumptions_bridge {l n : ℕ} {a origin : ℝ} {energy : ℕ → �
       ((half_filled_level l hl _).mp he).symm)).elim⟩
   · simpa [not_le.mpr hgt] using hund_third_above h hgt
 
+theorem modelAssumptions_nonempty :
+    ∃ a origin energy, Nonempty (ModelAssumptions 1 1 a origin energy) := by
+  obtain ⟨a, origin, energy, h⟩ := modelAssumptions_satisfiable 1 1
+  exact ⟨a, origin, energy, ⟨h⟩⟩
+
 end ChemPaperLib.OrganicAndInorganic.HundsRulesTermSymbols

@@ -638,4 +638,8 @@ theorem damped_newton_wolfe_not_quadratic (a : ℝ) (ha : 0 < a) :
     nlinarith [mul_lt_mul_of_pos_right hsmall (hx n)]
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions ℝ) :=
+  assumptions_inhabited
+
 end ChemPaperLib.ComputationalChemistry.GeometryOptimization

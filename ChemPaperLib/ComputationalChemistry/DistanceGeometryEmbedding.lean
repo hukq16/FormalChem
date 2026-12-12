@@ -289,3 +289,13 @@ theorem modelAssumptions_bridge [Fintype ι] {D : Matrix ι ι ℝ} {B : Bounds 
   exact h.enclosed i j
 
 end ChemPaperLib.ComputationalChemistry.DistanceGeometryEmbedding
+
+end
+
+namespace ChemPaperLib.ComputationalChemistry.DistanceGeometryEmbedding
+
+theorem modelAssumptions_nonempty :
+    ∃ (D : Matrix Unit Unit ℝ) (B : Bounds Unit), Nonempty (ModelAssumptions D B ()) :=
+  ⟨_, _, ⟨exact_configuration_model (fun _ : Unit => (0 : Point)) ()⟩⟩
+
+end ChemPaperLib.ComputationalChemistry.DistanceGeometryEmbedding

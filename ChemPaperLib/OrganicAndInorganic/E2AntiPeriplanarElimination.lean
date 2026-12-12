@@ -265,4 +265,7 @@ theorem modelAssumptions_bridge (m : ModelAssumptions) (front back : Site)
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  assumptions_inhabited
+
 end ChemPaperLib.OrganicAndInorganic.E2AntiPeriplanarElimination

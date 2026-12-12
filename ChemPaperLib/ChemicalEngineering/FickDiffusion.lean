@@ -194,4 +194,8 @@ theorem slowerFilm_larger_drop (hf : FilmsInSeries n k s q) (hk : ∀ i < n, 0 <
   exact mul_le_mul_of_nonneg_left (one_div_le_one_div_of_le (hk i hi) hij) hq
 
 end
+
+theorem modelAssumptions_nonempty : ∃ c J, Nonempty (ModelAssumptions 1 1 1 0 c J) :=
+  ⟨_, _, ⟨affineSolution one_pos one_pos⟩⟩
+
 end ChemPaperLib.ChemicalEngineering.FickDiffusion

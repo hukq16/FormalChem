@@ -771,4 +771,8 @@ theorem lattice_critical_isotherm {J k h : ℝ} {q : ℕ} (hJ : 0 < J) (hq : 0 <
   exact critical_isotherm_solution (div_pos hh hK) m
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 1 1 1) :=
+  ⟨admissible_temperatures one_pos⟩
+
 end ChemPaperLib.StatisticalMechanics.MeanFieldMagnetization

@@ -533,3 +533,12 @@ theorem controls :
 end TwoEnzyme
 
 end ChemPaperLib.Kinetics.SensitivityControl
+
+end
+
+namespace ChemPaperLib.Kinetics.SensitivityControl
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions (Fin 2) (Fin 1)) :=
+  ⟨TwoEnzyme.model ⟨1, 1, 1, 1, 1, 1, one_pos, one_pos, one_pos, one_pos, one_pos, one_pos⟩⟩
+
+end ChemPaperLib.Kinetics.SensitivityControl

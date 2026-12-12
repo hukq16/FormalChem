@@ -371,4 +371,7 @@ private theorem assumptions_nonempty (n : ℕ) : Nonempty (ModelAssumptions n) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 2) :=
+  assumptions_nonempty 2
+
 end ChemPaperLib.Foundations.Majorization

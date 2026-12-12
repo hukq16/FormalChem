@@ -266,4 +266,7 @@ theorem modelAssumptions_bridge (m : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions := by
+  refine ⟨⟨1, 1, 1, 1, 1, ⟨0, 2⟩, ⟨0, 1⟩, ?_, ?_, ?_, ?_, ?_, ?_⟩⟩ <;> norm_num
+
 end ChemPaperLib.OrganicAndInorganic.LigandSubstitutionMechanisms

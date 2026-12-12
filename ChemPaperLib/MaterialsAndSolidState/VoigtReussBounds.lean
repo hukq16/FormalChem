@@ -321,4 +321,8 @@ theorem modelAssumptions_bridge {p : Phases} (h : ModelAssumptions p)
     reuss_le_effective μ ν h ha, effective_le_voigt μ ν h ha⟩
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions ⟨1 / 2, 1, 4⟩) := by
+  refine ⟨⟨?_, ?_, ?_, ?_⟩⟩ <;> norm_num
+
 end ChemPaperLib.MaterialsAndSolidState.VoigtReussBounds

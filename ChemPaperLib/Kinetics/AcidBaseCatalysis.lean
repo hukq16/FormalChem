@@ -283,4 +283,7 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  model_inhabited
+
 end ChemPaperLib.Kinetics.AcidBaseCatalysis

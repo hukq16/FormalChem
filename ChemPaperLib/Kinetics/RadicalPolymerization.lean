@@ -202,4 +202,8 @@ theorem modelAssumptions_bridge (M : ModelAssumptions) :
     exact div_nonneg (mul_nonneg (mul_nonneg M.kp_pos.le M.m_nonneg) hr) hi.le
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  model_inhabited
+
 end ChemPaperLib.Kinetics.RadicalPolymerization

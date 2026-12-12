@@ -392,3 +392,14 @@ theorem modelAssumptions_bridge {energy rate : ι → ℝ} {N : ι → ℝ → �
     ((le_div_iff₀ hP).mpr end_bound).trans hl, hu.trans ((div_le_iff₀ hP).mpr start_bound)⟩
 
 end ChemPaperLib.NuclearAndRadiochemistry.DecayHeat
+
+end
+
+namespace ChemPaperLib.NuclearAndRadiochemistry.DecayHeat
+
+theorem modelAssumptions_nonempty :
+    ∃ N : Unit → ℝ → ℝ, Nonempty (ModelAssumptions (fun _ => 1) (fun _ => 1) N) := by
+  obtain ⟨N, h, _⟩ := firstHour_fraction_arbitrary (q := 1) one_pos
+  exact ⟨N, ⟨h⟩⟩
+
+end ChemPaperLib.NuclearAndRadiochemistry.DecayHeat

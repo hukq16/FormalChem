@@ -260,4 +260,7 @@ theorem modelAssumptions_bridge {R kr q : ℝ} {G S : ℝ → ℝ} (h : ModelAss
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 1 1 (fun _ => -1) (fun _ => 0)) :=
+  ⟨modelAssumptions_example⟩
+
 end ChemPaperLib.ChemicalEngineering.EquilibriumConversion

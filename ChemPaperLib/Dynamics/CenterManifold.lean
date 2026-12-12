@@ -2014,3 +2014,12 @@ theorem threeBlock_cutoff_pullback [CompleteSpace E] [CompleteSpace S] [Complete
 end Trichotomy
 
 end ChemPaperLib.Dynamics.CenterManifold
+
+end
+
+namespace ChemPaperLib.Dynamics.CenterManifold
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions ℝ ℝ) :=
+  ⟨linearExample.model⟩
+
+end ChemPaperLib.Dynamics.CenterManifold

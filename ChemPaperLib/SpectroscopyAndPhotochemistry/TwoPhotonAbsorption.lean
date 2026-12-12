@@ -650,4 +650,7 @@ end ThreeLevelAssumptions
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions (Fin 3)) :=
+  ⟨ThreeLevelAssumptions.exampleLevels.model⟩
+
 end ChemPaperLib.SpectroscopyAndPhotochemistry.TwoPhotonAbsorption

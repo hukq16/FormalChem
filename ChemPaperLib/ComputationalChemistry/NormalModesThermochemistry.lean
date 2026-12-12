@@ -454,3 +454,14 @@ theorem modelAssumptions_bridge {m : Fin N → ℝ} {r : Fin N → Vec} {K : Car
     simpa only [he] using vibrational_hasSum h.temperature w hw
 
 end ChemPaperLib.ComputationalChemistry.NormalModesThermochemistry
+
+end
+
+namespace ChemPaperLib.ComputationalChemistry.NormalModesThermochemistry
+
+theorem modelAssumptions_nonempty :
+    ∃ (r : Fin 3 → Vec) (K : Cart 3 →ₗ[ℝ] Cart 3), Nonempty (ModelAssumptions (fun _ => 1) r K 1) := by
+  obtain ⟨r, K, h⟩ := model_realized
+  exact ⟨r, K, ⟨h⟩⟩
+
+end ChemPaperLib.ComputationalChemistry.NormalModesThermochemistry

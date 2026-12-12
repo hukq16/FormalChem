@@ -599,3 +599,11 @@ private theorem assumptions_realised :
   exact ⟨G, ⟨hc, hb, hc, hb⟩, rfl⟩
 
 end ChemPaperLib.ComputationalChemistry.GraphCanonicalization
+
+namespace ChemPaperLib.ComputationalChemistry.GraphCanonicalization
+
+theorem modelAssumptions_nonempty : ∃ G : Molecule (Fin 2), Nonempty (ModelAssumptions G G) := by
+  obtain ⟨G, hG, _⟩ := assumptions_realised
+  exact ⟨G, ⟨hG⟩⟩
+
+end ChemPaperLib.ComputationalChemistry.GraphCanonicalization

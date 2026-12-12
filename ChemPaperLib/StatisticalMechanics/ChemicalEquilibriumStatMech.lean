@@ -248,4 +248,8 @@ theorem modelAssumptions_bridge (s : ModelAssumptions) :
     s.actionUnit_pos) _)
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  model_nonempty
+
 end ChemPaperLib.StatisticalMechanics.ChemicalEquilibriumStatMech

@@ -210,4 +210,7 @@ theorem modelAssumptions_bridge (M : ModelAssumptions ι) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions ℕ) :=
+  model_nonempty
+
 end ChemPaperLib.NuclearAndRadiochemistry.IsochronDating

@@ -548,4 +548,8 @@ theorem modelAssumptions_bridge {n : ℕ} {g muB k T L : ℝ}
   · convert nonzero_equilibrium_iff n hn hmu hk hT hL using 2; ring
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 1 1 1 1 1) :=
+  ⟨admissible_example⟩
+
 end ChemPaperLib.MaterialsAndSolidState.CurieWeiss

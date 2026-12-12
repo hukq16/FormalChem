@@ -285,4 +285,7 @@ theorem modelAssumptions_bridge (a : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  modelAssumptions_inhabited
+
 end ChemPaperLib.SpectroscopyAndPhotochemistry.StarkEffect

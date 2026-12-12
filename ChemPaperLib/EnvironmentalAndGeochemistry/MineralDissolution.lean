@@ -243,4 +243,7 @@ theorem fixedAffinity_deriv_pos_eventually {C R T E : ℝ} (hC : 0 < C) (hR : 0 
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 1 1) :=
+  ⟨⟨one_pos, one_pos, one_pos, (one_mul 1).symm⟩⟩
+
 end ChemPaperLib.EnvironmentalAndGeochemistry.MineralDissolution

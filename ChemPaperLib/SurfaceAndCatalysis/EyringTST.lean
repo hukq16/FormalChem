@@ -267,3 +267,12 @@ theorem modelAssumptions_bridge [Nonempty A] [Nonempty B] [Nonempty S] (m : Mode
   exact populationRatio_pos (one_div_pos.mpr (mul_pos m.kB_pos m.T_pos)) _ _ _ _
 
 end ChemPaperLib.SurfaceAndCatalysis.EyringTST
+
+end
+
+namespace ChemPaperLib.SurfaceAndCatalysis.EyringTST
+
+theorem modelAssumptions_nonempty_witness : Nonempty (ModelAssumptions Unit Unit Unit) :=
+  modelAssumptions_nonempty Unit Unit Unit
+
+end ChemPaperLib.SurfaceAndCatalysis.EyringTST

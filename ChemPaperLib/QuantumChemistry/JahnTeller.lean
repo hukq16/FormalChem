@@ -2886,3 +2886,14 @@ theorem real_vibration_decomposition (g : Td) :
 
 end Tetrahedral
 end ChemPaperLib.QuantumChemistry.JahnTeller
+
+end
+
+namespace ChemPaperLib.QuantumChemistry.JahnTeller
+
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions Structure.CharacterTables.C3v (Fin 2 → ℂ)
+      (Triangle.shape (k := ℂ)).range 2) :=
+  ⟨Triangle.molecule 0 1 1 one_pos one_pos⟩
+
+end ChemPaperLib.QuantumChemistry.JahnTeller

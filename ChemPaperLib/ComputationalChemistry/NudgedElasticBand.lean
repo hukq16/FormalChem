@@ -460,4 +460,8 @@ theorem modelAssumptions_bridge [CompleteSpace E] {V : E → ℝ} {t x : E} {kL 
   constructor <;> intro h <;> linarith
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions (fun x : ℝ => x ^ 2) 0 1 1 2) :=
+  ⟨model_witness⟩
+
 end ChemPaperLib.ComputationalChemistry.NudgedElasticBand

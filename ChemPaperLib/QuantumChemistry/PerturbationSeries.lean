@@ -295,4 +295,8 @@ theorem projection_complement {V : Type*} [AddCommGroup V] [Module ℂ V]
 
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1) :=
+  model_nonempty 1
+
 end ChemPaperLib.QuantumChemistry.PerturbationSeries

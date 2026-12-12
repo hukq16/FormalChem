@@ -306,4 +306,9 @@ theorem modelAssumptions_bridge (h : ModelAssumptions P E D) :
 
 end Bordered
 end
+
+theorem modelAssumptions_nonempty :
+    Nonempty (ModelAssumptions (1 : Matrix Unit Unit ℝ) 1 (-1 : Matrix Unit Unit ℝ)) :=
+  ⟨identity_model⟩
+
 end ChemPaperLib.Foundations.SchurComplement

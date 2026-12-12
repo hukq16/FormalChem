@@ -238,4 +238,7 @@ theorem modelAssumptions_bridge (m : ModelAssumptions) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty ModelAssumptions :=
+  assumptions_nonempty
+
 end ChemPaperLib.OrganicAndInorganic.RadicalHalogenationSelectivity

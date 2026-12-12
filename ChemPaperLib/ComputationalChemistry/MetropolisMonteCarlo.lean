@@ -417,4 +417,7 @@ theorem modelAssumptions_bridge (M : ModelAssumptions S) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions Bool) :=
+  ⟨twoStateModel⟩
+
 end ChemPaperLib.ComputationalChemistry.MetropolisMonteCarlo

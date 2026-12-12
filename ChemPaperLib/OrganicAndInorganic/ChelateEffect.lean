@@ -215,3 +215,12 @@ theorem modelAssumptions_bridge {R T : ℝ} {n q σ linear cyclic : ℕ}
       hq h.has_mode hl h.has_conformer).2 h.preorganized⟩
 
 end ChemPaperLib.OrganicAndInorganic.ChelateEffect
+
+end
+
+namespace ChemPaperLib.OrganicAndInorganic.ChelateEffect
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 1 1 2 2 1 2 1) :=
+  ⟨assumptions_realizable⟩
+
+end ChemPaperLib.OrganicAndInorganic.ChelateEffect

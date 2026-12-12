@@ -630,4 +630,8 @@ theorem unit_pressure_jump :
   exact h
 
 end
+
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions 4 2 1 1 1) := by
+  refine ⟨⟨by decide, ?_, ?_, ?_, ?_⟩⟩ <;> norm_num
+
 end ChemPaperLib.StatisticalMechanics.LatticeGas

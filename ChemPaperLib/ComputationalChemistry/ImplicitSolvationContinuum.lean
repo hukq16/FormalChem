@@ -455,4 +455,7 @@ theorem modelAssumptions_bridge (m : ModelAssumptions ι) :
 
 end
 
+theorem modelAssumptions_nonempty : Nonempty (ModelAssumptions Bool) :=
+  assumptions_inhabited
+
 end ChemPaperLib.ComputationalChemistry.ImplicitSolvationContinuum
