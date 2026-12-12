@@ -109,10 +109,10 @@
 | `M5-W24-TikhonovReduction` | `Dynamics/TikhonovReduction.lean` | 20 | Tikhonov 奇异摄动与边界层 |
 | `M5-W30-PoincareBendixson` | `Dynamics/PoincareBendixson.lean` | 41 | 平面流的 Poincaré-Bendixson 定理 |
 | `M5-W30-GlobalAttractor` | `Dynamics/GlobalAttractor.lean` | 16 | 耗散半流的全局吸引子存在性 |
-| `M5-W30-GenericConvergence` | `Dynamics/GenericConvergence.lean` | 28 | 不可约合作系统的 Hirsch 通用收敛性 |
+| `M5-W30-GenericConvergence` | `Dynamics/GenericConvergence.lean` | 28 | 不可约合作系统的 Hirsch 通有收敛性（几乎处处准收敛） |
 | `M5-W32-StableManifold` | `Dynamics/StableManifold.lean` | 17 | 稳定流形与不稳定流形定理 |
 | `M5-W36-CenterManifold` | `Dynamics/CenterManifold.lean` | 36 | 中心流形约化及其近似 |
-| `M5-W38-HopfBifurcation` | `Dynamics/HopfBifurcation.lean` | 38 | 一对纯虚特征值情形下的 Hopf 分岔定理 |
+| `M5-W38-HopfBifurcation` | `Dynamics/HopfBifurcation.lean` | 38 | 一对简单纯虚特征值情形下的 Hopf 分岔定理 |
 
 *假设。* 前向解谓词针对给定初态的自治向量场；不内建光滑性，因为下游结论会把光滑性作为假设传入。Horn–Jackson 能量是正卦限上的有限维构造。Logistic 相关结论假设内禀增长率为正、承载容量为正，并在该区制下成立。
 
@@ -180,7 +180,7 @@
 | `M4-W8-CayleyPrufer` | `Structure/CayleyPrufer.lean` | 15 | 树的 Cayley 公式与 Prüfer 序列 |
 | `M4-W8-WienerIndex` | `Structure/WienerIndex.lean` | 15 | 树的 Wiener 指数与极值 |
 | `M4-W9-PolyaEnumeration` | `Structure/PolyaEnumeration.lean` | 15 | Pólya 计数定理与循环指数多项式 |
-| `M4-W4-AutomorphismActions` | `Structure/AutomorphismActions.lean` | 15 | 自同构群、轨道-稳定子定理与分子轨道的轨道结构 |
+| `M4-W4-AutomorphismActions` | `Structure/AutomorphismActions.lean` | 15 | 自同构群、轨道-稳定子定理与分子图自同构轨道结构 |
 | `M4-W18-Planarity` | `Structure/Planarity.lean` | 15 | 组合平面性：Euler 界、细分障碍与直线嵌入 |
 | `M5-W19-AdjacencySpectrum` | `Structure/AdjacencySpectrum.lean` | 21 | 分子邻接矩阵的谱半径界 |
 | `M5-W19-PointGroupOperations` | `Structure/PointGroupOperations.lean` | 26 | 作为正交变换的点群操作 |
@@ -435,7 +435,7 @@
 | `M4-W7-AlkaneConformationalAnalysis` | `OrganicAndInorganic/AlkaneConformationalAnalysis.lean` | 15 | 烷烃旋转异构体的扭转势与 Boltzmann 布居 |
 | `M4-W8-BensonGroupAdditivity` | `OrganicAndInorganic/BensonGroupAdditivity.lean` | 15 | 理想气体热化学的 Benson 基团加和法 |
 | `M4-W8-CarbocationHyperconjugationStability` | `OrganicAndInorganic/CarbocationHyperconjugationStability.lean` | 15 | 碳正离子稳定性、超共轭与取代基排序 |
-| `M4-W8-VSEPRGeometryPrediction` | `OrganicAndInorganic/VSEPRGeometryPrediction.lean` | 15 | 价层电子对互斥理论：空间构型数分类与孤对电子排布 |
+| `M4-W8-VSEPRGeometryPrediction` | `OrganicAndInorganic/VSEPRGeometryPrediction.lean` | 15 | 价层电子对互斥理论：中心原子电子域数分类与孤对电子排布 |
 | `M4-W4-CurtinHammettPrinciple` | `OrganicAndInorganic/CurtinHammettPrinciple.lean` | 15 | Curtin-Hammett 原理：构象预平衡与产物比 |
 | `M4-W14-CyclohexaneConformersAndAValues` | `OrganicAndInorganic/CyclohexaneConformersAndAValues.lean` | 15 | 环己烷构象、环翻转与直立-平伏自由能差 |
 | `M4-W14-ProchiralityAndStereotopicFaces` | `OrganicAndInorganic/ProchiralityAndStereotopicFaces.lean` | 15 | 立位关系与由取代试验判定的前手性 |
@@ -541,7 +541,7 @@
 | `M4-W2-RadiocarbonDating` | `NuclearAndRadiochemistry/RadiocarbonDating.lean` | 15 | 放射性碳活度的衰减、年龄由平均寿命乘活度比对数给出（含半衰期特例）、破坏单射性的校正曲线平台，以及年龄不确定度的线性传播 |
 | `M4-W7-PositronAnnihilationPairProduction` | `NuclearAndRadiochemistry/PositronAnnihilationPairProduction.lean` | 15 | 正电子湮没与电子对产生阈值 |
 | `M4-W7-RadiationAttenuation` | `NuclearAndRadiochemistry/RadiationAttenuation.lean` | 15 | 指数衰减、半值层与平均自由程 |
-| `M4-W7-RadiationDoseShielding` | `NuclearAndRadiochemistry/RadiationDoseShielding.lean` | 15 | 辐射剂量量与被屏蔽估计量 |
+| `M4-W7-RadiationDoseShielding` | `NuclearAndRadiochemistry/RadiationDoseShielding.lean` | 15 | 辐射剂量学量与屏蔽效应估算 |
 | `M4-W7-RadiochemicalYield` | `NuclearAndRadiochemistry/RadiochemicalYield.lean` | 15 | 放射化学产额、载体与比活度 |
 | `M4-W13-BetaDecayEnergetics` | `NuclearAndRadiochemistry/BetaDecayEnergetics.lean` | 15 | β 衰变的能量学及其与电子俘获的竞争 |
 | `M4-W13-ComptonScatteringKinematics` | `NuclearAndRadiochemistry/ComptonScatteringKinematics.lean` | 15 | Compton 散射的运动学与能量转移 |
@@ -727,7 +727,7 @@
 | `M5-W19-GaussianChainSpring` | `PolymerAndSoftMatter/GaussianChainSpring.lean` | 18 | Gaussian 链的熵弹性 |
 | `M5-W20-RadiusOfGyration` | `PolymerAndSoftMatter/RadiusOfGyration.lean` | 12 | 理想链的回转半径 |
 | `M5-W23-PersistenceLength` | `PolymerAndSoftMatter/PersistenceLength.lean` | 17 | 蠕虫状链的持续长度 |
-| `M5-W23-DepletionInteraction` | `PolymerAndSoftMatter/DepletionInteraction.lean` | 19 | 胶体-聚合物混合物中的耗散相互作用 |
+| `M5-W23-DepletionInteraction` | `PolymerAndSoftMatter/DepletionInteraction.lean` | 19 | 胶体-聚合物混合物中的耗尽相互作用 |
 | `M5-W25-DLVOColloids` | `PolymerAndSoftMatter/DLVOColloids.lean` | 25 | Derjaguin-Landau-Verwey-Overbeek 胶体稳定性 |
 | `M5-W25-OnsagerNematic` | `PolymerAndSoftMatter/OnsagerNematic.lean` | 27 | 各向同性-向列相变的 Onsager 理论 |
 | `M5-W25-ManningCondensation` | `PolymerAndSoftMatter/ManningCondensation.lean` | 32 | 聚电解质上的 Manning 反离子凝聚 |
